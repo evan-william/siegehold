@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="docs/media/mc-siege.png" alt="MC Siege castle gate crest" width="144">
+  <img src="docs/media/siegehold.png" alt="Siegehold castle gate crest" width="144">
 </p>
 
-<h1 align="center">MC Siege</h1>
+<h1 align="center">Siegehold</h1>
 
 <p align="center">Defend the castle through 100 waves of monsters and faction raids in Minecraft Java.</p>
 
 <p align="center">
-  <strong><a href="https://github.com/evan-william/mc-siege/releases/latest">Download the latest release</a></strong>
+  <strong><a href="https://github.com/evan-william/siegehold/releases/latest">Download the latest release</a></strong>
   &nbsp;·&nbsp; <a href="docs/PLAY.md">Setup and controls</a>
   &nbsp;·&nbsp; <a href="MODS.md">Required mods</a>
   &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a>
@@ -26,8 +26,8 @@
 
 ## Get into the game
 
-1. Download the **Play Pack ZIP** from [Releases](https://github.com/evan-william/mc-siege/releases/latest) and extract it.
-2. Set up **Minecraft Java 1.20.1, Forge 47.4.20, Java 17, and Python 3.11+**. Download the exact third-party mods listed in [MODS.md](MODS.md). The Play Pack includes the arena, datapack, and MC Siege custom mods.
+1. Download the **Play Pack ZIP** from [Releases](https://github.com/evan-william/siegehold/releases/latest) and extract it.
+2. Set up **Minecraft Java 1.20.1, Forge 47.4.20, Java 17, and Python 3.11+**. Download the exact third-party mods listed in [MODS.md](MODS.md). The Play Pack includes the arena, datapack, and Siegehold custom mods.
 3. Follow the [installation guide](docs/PLAY.md#install). Open **Singleplayer → MC Siege** or launch the dedicated server, then run these in order with operator permissions.
 
 ```mcfunction
@@ -55,4 +55,4 @@ Optional music and external skin packs are distributed separately when available
 
 ## License
 
-Original MC Siege code and documentation are licensed under the [MIT License](LICENSE). Minecraft and third-party mods and assets remain under their respective terms.
+Original Siegehold code and documentation are licensed under the [MIT License](LICENSE). Minecraft and third-party mods and assets remain under their respective terms.

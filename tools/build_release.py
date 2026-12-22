@@ -1,4 +1,4 @@
-"""Build and verify a self-contained MC Siege installer bundle."""
+"""Build and verify a self-contained Siegehold installer bundle."""
 import argparse
 import hashlib
 import json
@@ -65,7 +65,7 @@ def notes(tag):
         raise ValueError(f"Missing changelog entry for {tag}")
     return (match.group(1).strip() + "\n\n"
             "Download the **Play Pack ZIP**, extract it, and follow the "
-            "[setup guide](https://github.com/evan-william/mc-siege/blob/" + tag + "/docs/PLAY.md). "
+            "[setup guide](https://github.com/evan-william/siegehold/blob/" + tag + "/docs/PLAY.md). "
             "Third-party mods are listed in MODS.md. The SHA-256 file verifies the download.\n")
 
 def main():
@@ -79,7 +79,7 @@ def main():
     verify_payload(payload)
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
-    prefix = f"MC-Siege-{args.tag}"
+    prefix = f"Siegehold-{args.tag}"
     archive = dist / f"{prefix}-Play-Pack.zip"
     with ZipFile(archive, "w") as bundle:
         for name, file in sorted(payload.items()):

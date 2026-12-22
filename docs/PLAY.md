@@ -1,4 +1,4 @@
-# Install and play MC Siege
+# Install and play Siegehold
 
 ## Requirements
 
@@ -9,16 +9,16 @@
 
 ## Install
 
-Download the Play Pack from [GitHub Releases](https://github.com/evan-william/mc-siege/releases/latest) and extract it. Run the installer from the extracted folder. Replace the example paths with your actual Forge folders.
+Download the Play Pack from [GitHub Releases](https://github.com/evan-william/siegehold/releases/latest) and extract it. Run the installer from the extracted folder. Replace the example paths with your actual Forge folders.
 
 ```powershell
-python install.py client "C:/Minecraft/MC Siege"
-python install.py server "C:/Minecraft/MC Siege Server"
+python install.py client "C:/Minecraft/Siegehold"
+python install.py server "C:/Minecraft/Siegehold Server"
 ```
 
 Run only the command for the instance you are setting up. The installer lists missing JARs and checks SHA-256 against `mods.lock.json`. Place the exact versions in the instance's `mods` directory and rerun the installer. With all dependencies present, it copies the world, datapack, custom JARs, and required settings.
 
-For solo play, select **MC Siege** under **Singleplayer**. For LAN, teammates need the client mod set. For a dedicated server, accept Mojang's EULA in your Forge server folder and start the Forge-generated `run.bat` or `run.sh`. Keep `level-name=world` and online authentication enabled.
+For solo play, select the **MC Siege** world under **Singleplayer**. For LAN, teammates need the client mod set. For a dedicated server, accept Mojang's EULA in your Forge server folder and start the Forge-generated `run.bat` or `run.sh`. Keep `level-name=world` and online authentication enabled.
 
 ## First wave
 

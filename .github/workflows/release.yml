@@ -26,7 +26,7 @@ jobs:
           RELEASE_TAG: ${{ github.ref_name }}
         run: |
           gh release create "$RELEASE_TAG" \
-            "dist/MC-Siege-$RELEASE_TAG-Play-Pack.zip" \
-            "dist/MC-Siege-$RELEASE_TAG-Play-Pack.sha256" \
-            --verify-tag --latest --title "MC Siege ${RELEASE_TAG#v}" \
+            "dist/Siegehold-$RELEASE_TAG-Play-Pack.zip" \
+            "dist/Siegehold-$RELEASE_TAG-Play-Pack.sha256" \
+            --verify-tag --latest --title "Siegehold ${RELEASE_TAG#v}" \
             --notes-file dist/RELEASE-NOTES.md

@@ -11,7 +11,7 @@ def checksum(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 def main():
-    parser = argparse.ArgumentParser(description="Verify and install MC Siege into a fresh Forge instance.")
+    parser = argparse.ArgumentParser(description="Verify and install Siegehold into a fresh Forge instance.")
     parser.add_argument("side", choices=["client", "server"])
     parser.add_argument("instance", type=Path)
     args = parser.parse_args()
@@ -62,7 +62,7 @@ def main():
             shutil.copy2(source, destination)
     shutil.copytree(ROOT / "map/MC Siege", world)
     shutil.copytree(ROOT / "datapack/Recruit PVE", world / "datapacks/Recruit PVE")
-    print(f"Installed MC Siege into {world}")
+    print(f"Installed Siegehold into {world}")
 
 if __name__ == "__main__":
     main()
