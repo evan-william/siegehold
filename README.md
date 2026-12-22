@@ -1,36 +1,33 @@
-# MC Siege
+<p align="center">
+  <img src="docs/media/mc-siege.png" alt="MC Siege castle gate crest" width="144">
+</p>
 
-Defend a Minecraft castle against 100 waves of monsters and faction raids. Recruit defenders, build siege defenses, and level up a class in solo or co-op play.
+<h1 align="center">MC Siege</h1>
 
-- Choose Warrior, Archer, Mage, Rogue, or Creature and unlock subclasses, gearboxes, and skills.
-- Hold the gate, protect the King, and spend emeralds on troops, traps, towers, and equipment.
-- Open **F7** to deploy an AI companion and inspect its gear, skills, and shopping goals.
+<p align="center">Defend the castle through 100 waves of monsters and faction raids in Minecraft Java.</p>
 
-## Requirements
+<p align="center">
+  <strong><a href="https://github.com/evan-william/mc-siege/releases/latest">Download the latest release</a></strong>
+  &nbsp;·&nbsp; <a href="docs/PLAY.md">Setup and controls</a>
+  &nbsp;·&nbsp; <a href="MODS.md">Required mods</a>
+  &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a>
+</p>
 
-- Minecraft Java Edition **1.20.1**
-- **Forge 47.4.20** and **Java 17**
-- **Python 3.11+** for the setup script
-- A fresh modded client instance or a fresh dedicated Forge server folder
+<p align="center"><strong>Minecraft Java 1.20.1</strong> · Forge 47.4.20 · Solo, LAN, or dedicated server</p>
 
-## Install and play
+## The siege
 
-1. Download this repository using **Code → Download ZIP** and extract it.
-2. Create a Forge 47.4.20 client instance or install the matching Forge dedicated server. Open a terminal in this repository's extracted folder.
-3. Run the command for your platform. Replace the last argument with the actual instance or server folder.
+| | |
+| --- | --- |
+| **Hold the castle** | Protect the King and keep the gate standing through waves, faction raids, and siege events. Spend emeralds on recruits, traps, and towers. |
+| **Build your class** | Start as a Warrior, Archer, Mage, Rogue, or Creature. Unlock subclasses, equip skills, and claim tiered gearboxes. |
+| **Bring reinforcements** | Play with friends or deploy AI companions in F7. Inspect their gear, skill tree, and shopping goals. |
 
-   ```text
-   python install.py client "C:/Minecraft/MC Siege"
-   python install.py server "C:/Minecraft/MC Siege Server"
-   ```
+## Get into the game
 
-4. The script prints any missing or mismatched mod filenames before installing files. Get the exact versions listed in [MODS.md](MODS.md), place them in the instance's `mods` folder, then rerun the command. The **Client** and **Server** columns show which installation needs each mod. Some mods may have been renamed locally. Use the listed SHA-256 to identify the exact JAR.
-5. **Solo or LAN:** Launch the Forge instance, open **Singleplayer → MC Siege**. For LAN co-op, teammates need the client mod set.
-6. **Dedicated server:** Accept Mojang's EULA in your Forge server folder and run its generated `run.bat` or `run.sh`. The installer uses `level-name=world`. Give operator access only to players who should run setup commands, and keep the default online authentication enabled.
-
-## Start the siege
-
-Run these commands once in the installed world to initialize the arena and start the preparation countdown. On a dedicated server, run them as an operator or omit the leading slash in the server console.
+1. Download the **Play Pack ZIP** from [Releases](https://github.com/evan-william/mc-siege/releases/latest) and extract it.
+2. Set up **Minecraft Java 1.20.1, Forge 47.4.20, Java 17, and Python 3.11+**. Download the exact third-party mods listed in [MODS.md](MODS.md). The Play Pack includes the arena, datapack, and MC Siege custom mods.
+3. Follow the [installation guide](docs/PLAY.md#install). Open **Singleplayer → MC Siege** or launch the dedicated server, then run these in order with operator permissions.
 
 ```mcfunction
 /reload
@@ -38,22 +35,19 @@ Run these commands once in the installed world to initialize the arena and start
 /function rb:start_game
 ```
 
-Use **L** to choose a class and claim a starting gearbox. Place and open the box. Buy defenders and supplies from arena merchants, then use the contracts on the ground near the defense. Check the sidebar for the wave counter and gate health. Use **Y** for the Character Ledger and **F7** for companions. Check Minecraft's Controls menu for ability bindings and conflicts.
+| Key | Action |
+| --- | --- |
+| **L** | Choose a class and claim gear |
+| **Y** | Open the Character Ledger |
+| **F7** | Manage companions |
 
-Run `/function rb:start_game_guide` to show the in-game setup and difficulty guide. Use `/function rb:pve/status` if the siege sidebar is hidden. Existing arena spawn markers and merchants are included. The tools in `/function rb:pve/tools/get_all_tools` are for editing or building a new arena.
-
-## Repository contents
+## Repository
 
 | Path | Contents |
 | --- | --- |
-| `map/MC Siege` | Arena terrain, merchant and spawn entities, and selected world configuration |
-| `datapack/Recruit PVE` | Wave logic, events, merchants, and administration functions |
-| `runtime/` | Project JARs and selected mod settings |
-| `mods-source/` | Source snapshots for the project's main Forge modules |
-| `mods.lock.json` | Exact client and server filenames, checksums, and available publisher links |
+| [map](map), [datapack](datapack) | Arena and gameplay rules |
+| [runtime](runtime), [mods.lock.json](mods.lock.json) | Custom JARs, configuration, and exact dependency checksums |
+| [mods-source](mods-source) | Forge module source snapshots |
+| [install.py](install.py), [tools](tools) | Installer and Play Pack builder |
 
-The installer copies the datapack into the new world. The source snapshots retain their Forge Gradle setup and depend on the matching local dependencies. The included prebuilt JARs are the easiest way to play.
-
-Third-party mod JARs are obtained separately under their publishers' terms. The optional Extended Battle Music and external skin resource packs from the development setup are not included. The repository includes the project's mod assets packaged inside its custom JARs.
-
-The public datapack uses vanilla substitutes for the Ancient Golems, Creatures of Petrichor, and Opposing Force enemies because those three mods are outside the verified mod set.
+Optional music and external skin packs are distributed separately when available from their respective creators. The public datapack substitutes vanilla enemies for Ancient Golems, Creatures of Petrichor, and Opposing Force. See [release notes](CHANGELOG.md) for the public build scope.

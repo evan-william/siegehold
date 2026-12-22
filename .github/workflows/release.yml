@@ -1,0 +1,32 @@
+name: Play Pack release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build and verify ZIP
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: python3 tools/build_release.py "$RELEASE_TAG"
+      - name: Publish the versioned Play Pack
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$RELEASE_TAG" \
+            "dist/MC-Siege-$RELEASE_TAG-Play-Pack.zip" \
+            "dist/MC-Siege-$RELEASE_TAG-Play-Pack.sha256" \
+            --verify-tag --latest --title "MC Siege ${RELEASE_TAG#v}" \
+            --notes-file dist/RELEASE-NOTES.md

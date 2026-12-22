@@ -13,3 +13,5 @@ level.dat_old
 .env*
 api.txt
 api2..txt
+
+/dist/
