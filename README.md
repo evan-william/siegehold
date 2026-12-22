@@ -11,6 +11,7 @@
   &nbsp;·&nbsp; <a href="docs/PLAY.md">Setup and controls</a>
   &nbsp;·&nbsp; <a href="MODS.md">Required mods</a>
   &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a>
+  &nbsp;·&nbsp; <a href="LICENSE">MIT License</a>
 </p>
 
 <p align="center"><strong>Minecraft Java 1.20.1</strong> · Forge 47.4.20 · Solo, LAN, or dedicated server</p>
@@ -51,3 +52,7 @@
 | [install.py](install.py), [tools](tools) | Installer and Play Pack builder |
 
 Optional music and external skin packs are distributed separately when available from their respective creators. The public datapack substitutes vanilla enemies for Ancient Golems, Creatures of Petrichor, and Opposing Force. See [release notes](CHANGELOG.md) for the public build scope.
+
+## License
+
+Original MC Siege code and documentation are licensed under the [MIT License](LICENSE). Minecraft and third-party mods and assets remain under their respective terms.

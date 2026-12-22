@@ -8,7 +8,7 @@ import stat
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("README.md", "MODS.md", "CHANGELOG.md", "install.py", "mods.lock.json")
+FILES = ("LICENSE", "README.md", "MODS.md", "CHANGELOG.md", "install.py", "mods.lock.json")
 DIRS = ("map", "datapack", "runtime", "docs")
 REQUIRED = (
     "map/MC Siege/level.dat",
