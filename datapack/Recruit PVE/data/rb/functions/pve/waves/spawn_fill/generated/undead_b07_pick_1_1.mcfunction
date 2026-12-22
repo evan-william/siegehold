@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_unleashed:dreadknight ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEUndeadUnleashed"],CustomName:'{"text":"Dreadknight","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

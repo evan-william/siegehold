@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.rabpitz.classskilltree.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "RecruitSkinMixin",
+    "RecruitCorpseSkinRenderMixin",
+    "CompanionPlayerSkinMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "RecruitCorpseSkinCaptureMixin",
+    "RecruitDelayedExecutorMixin"
+  ]
+}

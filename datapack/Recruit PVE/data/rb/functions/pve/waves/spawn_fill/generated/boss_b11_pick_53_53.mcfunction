@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:theimmortal ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVEUndeadRevamped"],CustomName:'{"text":"The Immortal","color":"gold","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}

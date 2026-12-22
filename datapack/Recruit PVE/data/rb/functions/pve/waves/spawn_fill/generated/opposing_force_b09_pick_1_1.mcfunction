@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:spider ~ ~4 ~ {Tags:["PVEEnemy","PVEMelee","PVEFlying","PVESiege","PVEOpposingForce","PVEReferenceNew"],CustomName:'{"text":"Ladybug","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

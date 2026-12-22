@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:equestrian ~ ~ ~ {Tags:["PVEEnemy","PVESiege"],CustomName:'{"text":"Equestrian","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

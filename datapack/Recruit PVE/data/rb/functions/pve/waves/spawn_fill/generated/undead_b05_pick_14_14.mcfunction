@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:theswarmer ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEUndeadRevamped"],CustomName:'{"text":"The Swarmer","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon knights_and_castles:phoenix ~ ~8 ~ {Tags:["PVEEnemy","PVEFlying"],CustomName:'{"text":"Phoenix","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexsmobs:komodo_dragon ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEAlexmobs","PVEReferenceNew"],CustomName:'{"text":"Komodo Dragon","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

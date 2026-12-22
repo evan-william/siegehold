@@ -1,0 +1,17 @@
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 as @e[tag=PVEWarbrandCommander,tag=!SECAllianceCommander,limit=1] at @s run playsound minecraft:block.grindstone.use master @a ~ ~ ~ 10000 0.6
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 as @e[tag=PVEWarbrandCommander,tag=!SECAllianceCommander,limit=1] at @s run playsound minecraft:block.anvil.land master @a ~ ~ ~ 10000 0.45
+kill @e[type=irons_spellbooks:earthquake_aoe,tag=PVEWarbrandQuake]
+kill @e[type=arrow,tag=PVEWarbrandQuakeArrow,nbt={inGround:1b}]
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 as @e[tag=PVEWarbrandCommander,tag=!SECAllianceCommander,limit=1] at @s run particle minecraft:large_smoke ~ ~1 ~ 4 1 4 0.04 36 force @a
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 as @e[tag=PVEWarbrandCommander,tag=!SECAllianceCommander,limit=1] at @s run particle minecraft:ash ~ ~1 ~ 5 1 5 0.05 90 force @a
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 at @e[type=armor_stand,tag=PVEWarbrandQuakeZone] run summon irons_spellbooks:earthquake_aoe ~ ~ ~ {Tags:["PVEWarbrandQuake"],CustomName:'{"text":"Warbrand Earthquake","color":"dark_red","bold":true}',CustomNameVisible:0b}
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 at @e[type=armor_stand,tag=PVEWarbrandQuakeZone] run particle minecraft:crit ~ ~0.2 ~ 1.2 0.2 1.2 0.12 18 force @a
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 at @e[type=armor_stand,tag=PVEWarbrandQuakeZone] run particle minecraft:block minecraft:deepslate ~ ~0.2 ~ 1.4 0.2 1.4 0.1 36 force @a
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 at @e[type=armor_stand,tag=PVEWarbrandQuakeZone] run effect give @e[team=Defender,distance=..3] minecraft:nausea 2 0 true
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 at @e[type=armor_stand,tag=PVEWarbrandQuakeZone] run effect give @e[team=Defender,distance=..3] minecraft:slowness 2 1 true
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 at @e[type=armor_stand,tag=PVEWarbrandQuakeZone] as @e[team=Defender,distance=..3,sort=nearest,limit=6] at @s run summon arrow ~ ~5 ~ {Tags:["PVEWarbrandQuakeArrow"],pickup:0b,damage:2.5d,Motion:[0.0d,-1.5d,0.0d],crit:1b}
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 at @e[type=armor_stand,tag=PVEWarbrandQuakeZone] as @e[team=Defender,distance=..3,sort=nearest,limit=6] at @s run particle minecraft:block minecraft:deepslate ~ ~1 ~ 0.4 0.25 0.4 0.08 24 force @a
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 run scoreboard players remove #WarbrandUltStep PVE 1
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 if score #WarbrandUltStep PVE matches 1.. run schedule function rb:pve/waves/recruit_raid/commanders/warbrand/ultimate_tick 10t replace
+execute if score #RecruitRaidActive PVE matches 1 if score #WarbrandUltActive PVE matches 1 unless score #WarbrandUltStep PVE matches 1.. run function rb:pve/waves/recruit_raid/commanders/warbrand/ultimate_end
+execute unless score #RecruitRaidActive PVE matches 1 run function rb:pve/waves/recruit_raid/commanders/cleanup

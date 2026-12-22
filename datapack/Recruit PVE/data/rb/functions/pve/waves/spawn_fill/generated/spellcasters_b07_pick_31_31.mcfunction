@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon ias_spellbooks:extended_kaboomer_entity ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESpellcaster","PVEReferenceNew"],PersistenceRequired:1b}

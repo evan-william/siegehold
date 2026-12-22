@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexsmobs:rhinoceros ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEAlexmobs","PVEReferenceNew"],CustomName:'{"text":"Rhinoceros","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.gradle/
+**/build/
+**/run/
+logs/
+crash-reports/
+session.lock
+level.dat_old
+**/playerdata/
+**/stats/
+**/siege-admin.properties
+.env*
+api.txt
+api2..txt

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon illagerrevolutionmod:mauler ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEIllagerRevolution","PVEMelee"],CustomName:'{"text":"Mauler","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

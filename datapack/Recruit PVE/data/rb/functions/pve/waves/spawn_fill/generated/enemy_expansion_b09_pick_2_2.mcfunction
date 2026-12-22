@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:wasp ~ ~5 ~ {Tags:["PVEEnemy","PVEFlying"],CustomName:'{"text":"Wasp","color":"yellow"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,2 @@
+execute if score #RouteTierT18 RNG matches 13..13 run function rb:pve/waves/spawn_fill/generated/tier_t18_pick_13_13
+execute if score #RouteTierT18 RNG matches 14..14 run function rb:pve/waves/spawn_fill/generated/tier_t18_pick_14_14

@@ -1,0 +1,4 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:sprinter ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Sprinter","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:crawler ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Crawler","color":"dark_gray"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:starved ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Starved","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:spectral_skeleton ~ ~ ~ {Tags:["PVEEnemy","PVERanged"],CustomName:'{"text":"Spectral Minion","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

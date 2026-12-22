@@ -1,0 +1,4 @@
+execute as @p[team=Defender,distance=..7,limit=1] run scoreboard players add @s PVE_EmeraldSpent 11
+execute at @s run summon recruits:recruit ~ ~ ~ {CustomName:'{"text":"Pikeman","color":"gold"}',CustomNameVisible:1b,Team:"Defender",Tags:["PVEDefender","PVEBoughtUnit","PVEPikeman"],PersistenceRequired:1b,ArmorItems:[{id:"magistuarmoryaddon:pikeman_boots",Count:1b},{},{id:"magistuarmoryaddon:pikeman_chestplate",Count:1b},{id:"magistuarmoryaddon:morion",Count:1b}],HandItems:[{id:"magistuarmory:iron_pike",Count:1b},{id:"magistuarmory:wood_target",Count:1b}],Attributes:[{Name:"generic.max_health",Base:31.0d},{Name:"generic.attack_damage",Base:5.0d},{Name:"generic.movement_speed",Base:0.28d},{Name:"generic.knockback_resistance",Base:0.18d},{Name:"generic.follow_range",Base:36.0d}]}
+execute as @e[tag=PVEPikeman,sort=nearest,limit=1] at @s run data merge entity @s {Health:31f}
+kill @s

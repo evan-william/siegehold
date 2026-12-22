@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon illagerrevolutionmod:zombified ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEIllagerRevolution","PVEMelee"],CustomName:'{"text":"Zombified Illager","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon traveloptics:summoned_void_tome ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVETraveloptics","PVEReferenceNew"],CustomName:'{"text":"Summoned Void Tome","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

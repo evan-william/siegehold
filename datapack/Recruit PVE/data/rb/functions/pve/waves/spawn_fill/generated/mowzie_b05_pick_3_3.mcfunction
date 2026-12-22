@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon mowziesmobs:umvuthana_crane_player ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEMowzie","PVEMowzieEarly","PVEModdedVariety"],CustomName:'{"text":"Crane Duelist","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

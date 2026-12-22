@@ -1,0 +1,7 @@
+tellraw @a ["",{"text":"========================================","color":"dark_gray"}]
+tellraw @a [{"text":"        SIEGE PVE COMBAT REPORT","color":"gold","bold":true}]
+tellraw @a [{"text":"Waves Reached: ","color":"gray"},{"score":{"name":"#Wave","objective":"PVE"},"color":"yellow","bold":true},{"text":" / ","color":"dark_gray"},{"score":{"name":"#MaxWave","objective":"PVE"},"color":"yellow"},{"text":"   Threat: ","color":"gray"},{"score":{"name":"#Threat","objective":"PVE"},"color":"red","bold":true}]
+tellraw @a [{"text":"Team Bank Remaining: ","color":"gray"},{"score":{"name":"#TeamEmeralds","objective":"PVE_Bank"},"color":"green","bold":true},{"text":" emerald value","color":"dark_green"}]
+tellraw @a [{"text":"----------------------------------------","color":"dark_gray"}]
+execute as @a[team=Defender] run tellraw @a [{"selector":"@s","color":"aqua","bold":true},{"text":" | Kills ","color":"gray"},{"score":{"name":"@s","objective":"PVE_MobKills"},"color":"red","bold":true},{"text":" | Deaths ","color":"gray"},{"score":{"name":"@s","objective":"PVE_DeathTotal"},"color":"dark_red","bold":true},{"text":" | Revives ","color":"gray"},{"score":{"name":"@s","objective":"PVE_Revives"},"color":"green","bold":true},{"text":" | Earned ","color":"gray"},{"score":{"name":"@s","objective":"PVE_EmeraldGained"},"color":"gold","bold":true},{"text":" | Spent ","color":"gray"},{"score":{"name":"@s","objective":"PVE_EmeraldSpent"},"color":"yellow","bold":true}]
+tellraw @a [{"text":"========================================","color":"dark_gray"}]

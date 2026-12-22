@@ -1,0 +1,2 @@
+data modify entity @s Offers.Recipes append value {rewardExp:0b,maxUses:9999999,buy:{id:"minecraft:emerald_block",Count:11b},buyB:{id:"minecraft:emerald",Count:1b},sell:{id:"minecraft:armor_stand",Count:1b,tag:{display:{Name:'{"text":"Life Saver Pedestal","color":"aqua","italic":false}',Lore:['{"text":"500 HP. Bind and charge with 300 emeralds or 2 totems.","color":"gray","italic":false}']},EntityTag:{Tags:["PVELifeSaverPedestal_Item"],Invisible:1b,Marker:1b,NoGravity:1b}}}}
+tag @s add PVE_PedestalShopV1

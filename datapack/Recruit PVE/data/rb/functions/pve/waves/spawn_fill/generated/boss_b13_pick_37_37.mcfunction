@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon savage_and_ravage:iceologer ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESavageRavage","PVERanged","PVEBoss","PVERare"],CustomName:'{"text":"Iceologer","color":"aqua","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon savage_and_ravage:griefer ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESavageRavage","PVEMelee"],CustomName:'{"text":"Griefer","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

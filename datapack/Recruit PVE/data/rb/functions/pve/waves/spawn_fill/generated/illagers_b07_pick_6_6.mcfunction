@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon takesapillage:legioner ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVETakesAPillage","PVEMelee"],CustomName:'{"text":"Legioner","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

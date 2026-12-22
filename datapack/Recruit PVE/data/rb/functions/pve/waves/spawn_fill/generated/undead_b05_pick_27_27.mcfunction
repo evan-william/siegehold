@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:bomber ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEUndeadRevamped"],CustomName:'{"text":"The Bomber","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

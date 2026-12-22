@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon ias_spellbooks:summoned_chagrin_sentry ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVERare","PVERanged","PVESpellcaster","PVEReferenceNew"],PersistenceRequired:1b}

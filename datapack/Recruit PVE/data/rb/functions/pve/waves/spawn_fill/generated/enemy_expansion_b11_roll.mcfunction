@@ -1,0 +1,5 @@
+# Uniform binary rejection sampler for 3 entries.
+scoreboard players set #FillEnemyExpansionB11 RNG 1
+execute if predicate rb:chance_50 run scoreboard players add #FillEnemyExpansionB11 RNG 1
+execute if predicate rb:chance_50 run scoreboard players add #FillEnemyExpansionB11 RNG 2
+execute if score #FillEnemyExpansionB11 RNG matches 4.. run function rb:pve/waves/spawn_fill/generated/enemy_expansion_b11_roll

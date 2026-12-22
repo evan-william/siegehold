@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm_spellbooks:summoned_koboldiator ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVECataclysmSpellbooks","PVEReferenceNew"],CustomName:'{"text":"Summoned Koboldiator","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

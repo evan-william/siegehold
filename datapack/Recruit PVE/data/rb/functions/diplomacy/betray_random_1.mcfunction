@@ -1,0 +1,1 @@
+siegeeventcard diplomacy betray_random

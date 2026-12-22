@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:watcher ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEAlexcaves","PVEReferenceNew"],CustomName:'{"text":"Watcher","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

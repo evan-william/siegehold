@@ -1,0 +1,1593 @@
+{
+  "kits": {
+    "holy_knight": [
+      {
+        "name": "Sevenfold Purification",
+        "duration": 30,
+        "cooldown": 18,
+        "aim": "SELF",
+        "shape": "RING",
+        "color": "GOLD",
+        "program": "holy_fire",
+        "description": "For 30s, burn nearby undead. Melee hits on any undead share a counter. Every seventh hit deals 777%, 888%, 999%, or 1110% of that hit's damage at skill levels 1-4."
+      },
+      {
+        "name": "Heaven's Judgment",
+        "duration": 5,
+        "cooldown": 24,
+        "aim": "SELF",
+        "shape": "SEAL",
+        "color": "GOLD",
+        "program": "heaven",
+        "description": "Lift nearby light enemies and slam them down. Burn enemies in a 16x16 area and strike 80% of those still inside with lightning. Upgrades increase the field to 22x22 and coverage to 95%. Requires two clear blocks above you."
+      },
+      {
+        "name": "Final Benediction",
+        "duration": 15,
+        "cooldown": 55,
+        "aim": "SELF",
+        "shape": "HALO",
+        "color": "GOLD",
+        "program": "benediction",
+        "description": "Become immune to damage from undead for 15s. Each landed melee hit fires a forward slash that damages and knocks back enemies up to 10 blocks away. It executes undead whose current HP is lower than yours. The original melee target takes no extra slash damage unless executed. Upgrades extend the slash to 16 blocks."
+      }
+    ],
+    "dark_knight": [
+      {
+        "name": "Grave Crescent",
+        "duration": 3,
+        "cooldown": 20,
+        "aim": "LINE",
+        "shape": "CRESCENT",
+        "color": "VIOLET",
+        "program": "grave",
+        "description": "Apply Death Mark to up to six enemies in front of you. Applying a second mark before the first expires executes the target, including bosses."
+      },
+      {
+        "name": "Black Mass",
+        "duration": 6,
+        "cooldown": 24,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "VIOLET",
+        "program": "black_mass",
+        "description": "Pull nearby enemies toward the area you aim at, then apply Death Mark to up to six enemies in the area. A second mark before the first expires executes the target."
+      },
+      {
+        "name": "Raven Eclipse",
+        "duration": 12,
+        "cooldown": 58,
+        "aim": "SELF",
+        "shape": "HALO",
+        "color": "VIOLET",
+        "program": "last_toll",
+        "description": "For 12s, landed melee hits release wide slashes with a 20% Death Mark chance per enemy hit. Every fifth hit launches you upward into a diving slash. A second Death Mark executes the target. Upgrades extend the stance to 18s."
+      }
+    ],
+    "great_knight": [
+      {
+        "name": "Royal Aegis",
+        "duration": 10,
+        "cooldown": 24,
+        "aim": "SELF",
+        "shape": "SEAL",
+        "color": "GOLD",
+        "program": "warrior_aegis",
+        "description": "Give every player in your dimension three orbiting shields for 10/12/14/16s. You take 50/60/75/85% less incoming damage and other players take 25/30/35/40% less. Only the strongest Aegis applies. 24s cooldown."
+      },
+      {
+        "name": "Kingdom in Ruin",
+        "duration": 3,
+        "cooldown": 30,
+        "aim": "AIM",
+        "shape": "BLADES",
+        "color": "GOLD",
+        "program": "warrior_royal_dive",
+        "description": "Aim at an enemy within 16 blocks. Charge, cut across the target twice in the air, then dive. Your four strikes deal {first}%, {second}%, {third}% and {main}% of Physical Attack Damage. The dive stuns for 5s. 30s cooldown.",
+        "damage": {
+          "first": [
+            100,
+            120,
+            140,
+            160
+          ],
+          "second": [
+            120,
+            150,
+            180,
+            200
+          ],
+          "third": [
+            220,
+            250,
+            280,
+            300
+          ],
+          "main": [
+            800,
+            1200,
+            1500,
+            2000
+          ]
+        }
+      },
+      {
+        "name": "Crowned Catastrophe",
+        "duration": 14,
+        "cooldown": 56,
+        "aim": "SELF",
+        "shape": "CROWN",
+        "color": "GOLD",
+        "program": "warrior_crown",
+        "description": "Your next 10 landed melee hits unleash fiery arcs for {arc}% of Physical Attack Damage and ignite enemies. The 10th hit lifts you for 3s and launches three giant swords at separate enemies for {main}% of Physical Attack Damage each.",
+        "damage": {
+          "arc": [
+            110,
+            155,
+            210,
+            280
+          ],
+          "main": [
+            300,
+            400,
+            500,
+            600
+          ]
+        }
+      }
+    ],
+    "sword_saint": [
+      {
+        "name": "Lunar Dash",
+        "duration": 2,
+        "cooldown": 12,
+        "aim": "SELF",
+        "shape": "CRESCENT",
+        "color": "SILVER",
+        "program": "warrior_lunar_dash",
+        "description": "Flash forward and slash enemies in your path for {main}% damage once per enemy.",
+        "damage": {
+          "main": [
+            300,
+            400,
+            500,
+            600
+          ]
+        }
+      },
+      {
+        "name": "Mirror Form",
+        "duration": 4,
+        "cooldown": 18,
+        "aim": "SELF",
+        "shape": "BLADES",
+        "color": "SILVER",
+        "program": "sword_guard",
+        "description": "Block an attack with your shield to counterattack around the attacker. The counter opens with a cleave and follows with two more cuts."
+      },
+      {
+        "name": "Beneath the Moonlight",
+        "duration": 6,
+        "cooldown": 90,
+        "aim": "AIM",
+        "shape": "PETAL",
+        "color": "PINK",
+        "program": "warrior_moon",
+        "description": "Aim at an enemy within 10 blocks. Rise above a spectral moon and stun the target until your slash splits the moon for {main}% damage.",
+        "damage": {
+          "main": [
+            800,
+            1000,
+            1500,
+            2000
+          ]
+        }
+      }
+    ],
+    "polearm_master": [
+      {
+        "name": "Blood Offering",
+        "duration": 2,
+        "cooldown": 14,
+        "aim": "SELF",
+        "shape": "FISSURE",
+        "color": "CYAN",
+        "program": "warrior_offering",
+        "description": "Sacrifice 15% of your current HP and release a wave for {main}% damage. Gain 10/12/16/20% to 20/24/32/50% Attack Speed and Physical Damage for 6s, based on missing health.",
+        "damage": {
+          "main": [
+            240,
+            330,
+            450,
+            600
+          ]
+        }
+      },
+      {
+        "name": "Crimson Cleave",
+        "duration": 3,
+        "cooldown": 18,
+        "aim": "SELF",
+        "shape": "RING",
+        "color": "CYAN",
+        "program": "warrior_crimson",
+        "description": "Shove nearby enemies with a {first}% sweep. Follow with a {main}% cleave that heals you for 15% of damage dealt. Spend full Bloodlust to detonate existing Bleed for {bleed}% damage.",
+        "damage": {
+          "first": [
+            110,
+            145,
+            190,
+            250
+          ],
+          "main": [
+            290,
+            400,
+            530,
+            700
+          ],
+          "bleed": [
+            150,
+            220,
+            305,
+            420
+          ]
+        }
+      },
+      {
+        "name": "Rite of the Blood Moon",
+        "duration": 30,
+        "cooldown": 50,
+        "aim": "SELF",
+        "shape": "HALO",
+        "color": "CYAN",
+        "program": "warrior_frenzy",
+        "description": "Reduce a random other player in this dimension to 1 HP, or sacrifice your own health if alone. For 30s, landed melee hits cleave for {main}% Basic Attack Damage. Gain 20% lifesteal, 30% critical damage, slow immunity and 20/30/40/55% movement speed.",
+        "damage": {
+          "main": [
+            300,
+            400,
+            500,
+            750
+          ]
+        }
+      }
+    ],
+    "landsknecht": [
+      {
+        "name": "Dead or Alive",
+        "duration": 4,
+        "cooldown": 16,
+        "aim": "AIM",
+        "shape": "RING",
+        "color": "GOLD",
+        "program": "warrior_chain",
+        "description": "Hook an enemy within 16 blocks for {first}% damage and pull light enemies. Recast to dash past it and cut it and enemies behind it for {main}% damage.",
+        "damage": {
+          "first": [
+            180,
+            240,
+            300,
+            360
+          ],
+          "main": [
+            250,
+            330,
+            420,
+            520
+          ]
+        }
+      },
+      {
+        "name": "Iron Company",
+        "duration": 5,
+        "cooldown": 18,
+        "aim": "SELF",
+        "shape": "FISSURE",
+        "color": "GOLD",
+        "program": "warrior_company",
+        "description": "Lead two moving ranks of mercenaries. They push enemies to the center for {main}% damage once per enemy. Allies and Recruits you pass gain Resistance for 4s.",
+        "damage": {
+          "main": [
+            220,
+            300,
+            380,
+            480
+          ]
+        }
+      },
+      {
+        "name": "The Last Contract",
+        "duration": 6,
+        "cooldown": 50,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "GOLD",
+        "program": "warrior_contract",
+        "description": "Aim at an enemy within 18 blocks. Two cannon shots each deal {first}% area damage, then the final salvo deals {main}% damage. Recast while aiming to redirect the final salvo.",
+        "damage": {
+          "first": [
+            200,
+            275,
+            350,
+            450
+          ],
+          "main": [
+            700,
+            950,
+            1250,
+            1600
+          ]
+        }
+      }
+    ],
+    "monster_hunter": [
+      {
+        "name": "Carve the Weak Point",
+        "duration": 7,
+        "cooldown": 16,
+        "aim": "AIM",
+        "shape": "BLADES",
+        "color": "ORANGE",
+        "program": "carve",
+        "description": "Pick out one enemy in the aimed area. Melee and projectile hits on that enemy strengthen the finishing strike against it."
+      },
+      {
+        "name": "Bait and Break",
+        "duration": 6,
+        "cooldown": 18,
+        "aim": "AIM",
+        "shape": "RING",
+        "color": "ORANGE",
+        "program": "1:pull,3:snare,6:slam",
+        "description": "Pull enemies toward the area you aim at, slow them, then slam the area to damage and scatter them."
+      },
+      {
+        "name": "Titan Hunt",
+        "duration": 6,
+        "cooldown": 53,
+        "aim": "AIM",
+        "shape": "FISSURE",
+        "color": "GOLD",
+        "program": "warrior_hunt",
+        "description": "Chain a visible enemy within 16 blocks. Your first six melee hits raise pillars that deal 100/150/200/250/300/400% Physical Attack Damage in order. The sixth hit launches a slam for {main}% in a 5-block radius. Bosses can move while chained.",
+        "damage": {
+          "main": [
+            500,
+            700,
+            900,
+            1100
+          ]
+        }
+      }
+    ],
+    "packmaster": [
+      {
+        "name": "Pack Fang",
+        "duration": 3,
+        "cooldown": 16,
+        "aim": "AIM",
+        "shape": "CRESCENT",
+        "color": "GREEN",
+        "program": "warrior_fang",
+        "description": "Aim at an enemy within 16 blocks. Two wolves flank it, pulling light enemies together and dealing {main}% damage in the pounce area.",
+        "damage": {
+          "main": [
+            265,
+            375,
+            510,
+            690
+          ]
+        }
+      },
+      {
+        "name": "Recall Whistle",
+        "duration": 4,
+        "cooldown": 18,
+        "aim": "SELF",
+        "shape": "FISSURE",
+        "color": "GREEN",
+        "program": "warrior_whistle",
+        "description": "Call back your wolves for {first}% damage and knockback. Leap into a closing sweep for {main}% damage.",
+        "damage": {
+          "first": [
+            135,
+            185,
+            250,
+            340
+          ],
+          "main": [
+            220,
+            310,
+            420,
+            565
+          ]
+        }
+      },
+      {
+        "name": "Wild Hunt",
+        "duration": 8,
+        "cooldown": 52,
+        "aim": "AIM",
+        "shape": "CROSS",
+        "color": "GREEN",
+        "program": "warrior_wild",
+        "description": "Mark an enemy within 20 blocks. Wolf waves deal {first}% damage. Recast to redirect the closing pack for {main}% damage. Fenrir then charges through the lane for {fenrir}% and freezes enemies for 2-3.5s. Bosses slow instead of being rooted.",
+        "damage": {
+          "first": [
+            185,
+            260,
+            360,
+            490
+          ],
+          "main": [
+            600,
+            820,
+            1100,
+            1450
+          ],
+          "fenrir": [
+            500,
+            600,
+            800,
+            1000
+          ]
+        }
+      }
+    ],
+    "drake_rider": [
+      {
+        "name": "Dragonwake",
+        "duration": 3,
+        "cooldown": 14,
+        "aim": "SELF",
+        "shape": "WINGS",
+        "color": "ORANGE",
+        "program": "warrior_wake",
+        "description": "Glide forward and drive enemies aside. A drake head breathes fire down your path for {main}% damage and ignites the targets hit.",
+        "damage": {
+          "main": [
+            290,
+            410,
+            560,
+            750
+          ]
+        }
+      },
+      {
+        "name": "Scale Shelter",
+        "duration": 5,
+        "cooldown": 20,
+        "aim": "SELF",
+        "shape": "BLADES",
+        "color": "ORANGE",
+        "program": "warrior_scales",
+        "description": "Take 40% less damage while guarding. Recast or let the guard expire to release a fan for {main}% damage, increased by up to 75% by incoming hits.",
+        "damage": {
+          "main": [
+            220,
+            320,
+            450,
+            620
+          ]
+        }
+      },
+      {
+        "name": "Sky Tyrant",
+        "duration": 12,
+        "cooldown": 55,
+        "aim": "SELF",
+        "shape": "WINGS",
+        "color": "ORANGE",
+        "program": "warrior_tyrant",
+        "description": "For 12s, landed melee hits launch a blue drake. Its breath hits once per enemy in a 10-block lane for {first}% damage and burns for 3s. Every fifth hit lands a claw for {claw}%. Aim at the ground and recast for a scorch burst dealing {main}%.",
+        "damage": {
+          "first": [
+            125,
+            180,
+            250,
+            350
+          ],
+          "claw": [
+            330,
+            460,
+            620,
+            840
+          ],
+          "main": [
+            610,
+            840,
+            1130,
+            1500
+          ]
+        }
+      }
+    ],
+    "sapper": [
+      {
+        "name": "Fuse Line",
+        "duration": 6,
+        "cooldown": 15,
+        "aim": "LINE",
+        "shape": "FISSURE",
+        "color": "ORANGE",
+        "program": "2:burn,4:cross,6:slam",
+        "description": "Ignite enemies in the targeted lane, strike across it, then finish with a damaging knockback blast."
+      },
+      {
+        "name": "Fault Charge",
+        "duration": 8,
+        "cooldown": 20,
+        "aim": "AIM",
+        "shape": "CROSS",
+        "color": "ORANGE",
+        "program": "2:strike,4:cross,6:strike,8:slam",
+        "description": "Bombard the aimed area with repeated blasts and a crossing strike. Finish with a heavier blast that knocks enemies back."
+      },
+      {
+        "name": "Black Powder Orchestra",
+        "duration": 10,
+        "cooldown": 56,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "ORANGE",
+        "program": "warrior_ordnance",
+        "description": "Bombard the targeted area for 10s. Initial blasts deal 85% Physical Attack Damage, then a knockback blast deals 165%. Melee hits inside the area drop a flaming anvil for {anvil}% damage. Anvils trigger at most once every 0.4s.",
+        "damage": {
+          "anvil": [
+            120,
+            160,
+            220,
+            300
+          ]
+        }
+      }
+    ],
+    "iron_engineer": [
+      {
+        "name": "Rivet Guard",
+        "duration": 6,
+        "cooldown": 18,
+        "aim": "LINE",
+        "shape": "BLADES",
+        "color": "SILVER",
+        "program": "plating",
+        "description": "Take 40% less damage while the guard is active. Damage you take charges a final shove that strikes enemies in the lane."
+      },
+      {
+        "name": "Magnetic Ram",
+        "duration": 4,
+        "cooldown": 20,
+        "aim": "AIM",
+        "shape": "PYLONS",
+        "color": "CYAN",
+        "program": "warrior_magnetic",
+        "description": "Pull, shove, then pull nearby enemies for 100% Physical Attack Damage each. The ram lunges up to 10 blocks, hitting enemies in a wide lane for {ram}% and leaving a visual spike trail for 6s.",
+        "damage": {
+          "ram": [
+            400,
+            550,
+            700,
+            900
+          ]
+        }
+      },
+      {
+        "name": "Foundry Colossus",
+        "duration": 12,
+        "cooldown": 56,
+        "aim": "AIM",
+        "shape": "GATE",
+        "color": "ORANGE",
+        "program": "warrior_foundry",
+        "description": "Detonate five expanding blasts for {blast_one}%, {blast_two}%, {blast_three}%, {blast_four}%, then {blast_five}%. The final 20 x 20 blast deals full damage near center and 40% at the outer edge.",
+        "damage": {
+          "blast_one": [
+            100,
+            150,
+            200,
+            300
+          ],
+          "blast_two": [
+            200,
+            250,
+            350,
+            400
+          ],
+          "blast_three": [
+            300,
+            400,
+            500,
+            600
+          ],
+          "blast_four": [
+            500,
+            650,
+            750,
+            800
+          ],
+          "blast_five": [
+            1000,
+            1200,
+            1800,
+            3000
+          ]
+        }
+      }
+    ],
+    "blood_reaver": [
+      {
+        "name": "Gore Tide",
+        "duration": 6,
+        "cooldown": 16,
+        "aim": "SELF",
+        "shape": "CRESCENT",
+        "color": "RED",
+        "program": "reave",
+        "description": "For 6s, landed melee hits carve for 160% Physical Attack Damage and refresh Bleed for 80% per second for 3s. Striking different enemies also charges a final burst that heals based on damage dealt."
+      },
+      {
+        "name": "Scarlet Anchor",
+        "duration": 7,
+        "cooldown": 18,
+        "aim": "AIM",
+        "shape": "RING",
+        "color": "RED",
+        "program": "anchor",
+        "description": "Plant an anchor that damages enemies when it erupts. Stay within six blocks to pull enemies inward, or move away to knock them back."
+      },
+      {
+        "name": "Blood Moon Rampage",
+        "duration": 25,
+        "cooldown": 56,
+        "aim": "SELF",
+        "shape": "HALO",
+        "color": "RED",
+        "program": "warrior_blood_rampage",
+        "description": "Gain 30% Attack Speed for 25s. Every 7s, blink between up to 3/5/8/10 enemies by tier, striking each for {blink}% damage.",
+        "damage": {
+          "blink": [
+            600,
+            800,
+            1000,
+            1200
+          ]
+        }
+      }
+    ],
+    "dread_breaker": [
+      {
+        "name": "Ruin Fist",
+        "duration": 3,
+        "cooldown": 12,
+        "aim": "LINE",
+        "shape": "CROSS",
+        "color": "ORANGE",
+        "program": "3:slam",
+        "description": "Slam enemies in the aimed lane, dealing damage and knocking them back."
+      },
+      {
+        "name": "Break the Siege",
+        "duration": 5,
+        "cooldown": 18,
+        "aim": "LINE",
+        "shape": "GATE",
+        "color": "ORANGE",
+        "program": "1:shove,3:strike,5:guardbreak",
+        "description": "Shove enemies in the targeted lane, then strike them and apply Weakness."
+      },
+      {
+        "name": "End of the Line",
+        "duration": 10,
+        "cooldown": 57,
+        "aim": "AIM",
+        "shape": "GATE",
+        "color": "ORANGE",
+        "program": "warrior_dread_end",
+        "description": "Raise a spectral execution blade for 10s. Every 3s, sweep enemies within 8 blocks for {sweep}% damage and knockback. A final aftershock deals 232.2% of Skill Power at Lv.1.",
+        "damage": {
+          "sweep": [
+            200,
+            400,
+            600,
+            1000
+          ]
+        }
+      }
+    ],
+    "sharpshooter": [
+      {
+        "name": "Horizon Nail",
+        "duration": 30,
+        "cooldown": 15,
+        "aim": "SELF",
+        "shape": "PYLONS",
+        "color": "ORANGE",
+        "program": "ranger_horizon",
+        "description": "For 30s, every two Deadeye procs charge a crossbow that tracks the highest-health enemy within 40 blocks. The bolt pierces and explodes for {main}% Arrow Damage, once per enemy.",
+        "damage": {
+          "main": [
+            200,
+            400,
+            600,
+            800
+          ]
+        }
+      },
+      {
+        "name": "Far Sight",
+        "duration": 30,
+        "cooldown": 20,
+        "aim": "SELF",
+        "shape": "CROSS",
+        "color": "CYAN",
+        "program": "ranger_far",
+        "description": "For 30s, every second shot fires a bonus magic arrow from your bow. It deals 100/150/200/300% Arrow Damage and pierces up to 9 blocks past the first enemy. Solid blocks stop it."
+      },
+      {
+        "name": "Skyline Sever",
+        "duration": 25,
+        "cooldown": 75,
+        "aim": "SELF",
+        "shape": "RING",
+        "color": "RED",
+        "program": "ranger_skyline",
+        "description": "For 25s, arrows explode in a 6x6 area. The blast deals 40/60/80/120% Arrow Damage, plus 4/5/6/9 percentage points per block beyond 10, capped at 40 blocks."
+      }
+    ],
+    "volley_captain": [
+      {
+        "name": "Signal Volley",
+        "duration": 2,
+        "cooldown": 15,
+        "aim": "SELF",
+        "shape": "PYLONS",
+        "color": "GOLD",
+        "program": "ranger_signal",
+        "description": "Call three 3x3 arrow waves on up to 12 Vulnerable enemies within 40 blocks. Each wave deals {main}% Arrow Damage once per enemy.",
+        "damage": {
+          "main": [
+            40,
+            60,
+            80,
+            100
+          ]
+        }
+      },
+      {
+        "name": "Echo Draw",
+        "duration": 30,
+        "cooldown": 20,
+        "aim": "SELF",
+        "shape": "BLADES",
+        "color": "CYAN",
+        "program": "ranger_echo",
+        "description": "For 30s, fully draw supported bows in 3 ticks and load crossbows in 4. Each original shot adds two shadow arrows, each for 50% Arrow Damage. Shadow arrows can apply Vulnerable."
+      },
+      {
+        "name": "Iron Salute",
+        "duration": 4,
+        "cooldown": 70,
+        "aim": "SELF",
+        "shape": "SEAL",
+        "color": "ORANGE",
+        "program": "ranger_salute",
+        "description": "Fire at up to 12 Vulnerable enemies within 45 blocks. Each shell deals {main}% Arrow Damage to its target and half damage to nearby enemies. Shrapnel hits a foe up to three times.",
+        "damage": {
+          "main": [
+            200,
+            300,
+            350,
+            400
+          ]
+        }
+      }
+    ],
+    "siege_marksman": [
+      {
+        "name": "Bastion Breaker",
+        "duration": 1,
+        "cooldown": 14,
+        "aim": "LINE",
+        "shape": "BLADES",
+        "color": "ORANGE",
+        "program": "redesign_siege_marksman_0",
+        "description": "Wind up and fire a piercing bolt up to 40 blocks for 260/420/640/950% Arrow Damage and Weakness. Brace adds 40% damage and slows heavy targets."
+      },
+      {
+        "name": "Pin the Gate",
+        "duration": 8,
+        "cooldown": 16,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "ORANGE",
+        "program": "redesign_siege_marksman_1",
+        "description": "Place a slowing gate pin for 8 seconds. Shoot it while Braced to drive it twice for 180/260/360/520% Arrow Damage. Its final burst deals 140/200/280/400%."
+      },
+      {
+        "name": "Ballista Convergence",
+        "duration": 8,
+        "cooldown": 70,
+        "aim": "AIM",
+        "shape": "PYLONS",
+        "color": "ORANGE",
+        "program": "redesign_siege_marksman_2",
+        "description": "Three ballistae send three piercing volleys through the target area. Each bolt deals 150/220/320/450% Arrow Damage. Aim before the final lock to redirect the double-damage volley."
+      }
+    ],
+    "arcane_artillerist": [
+      {
+        "name": "Rune Relay",
+        "duration": 10,
+        "cooldown": 12,
+        "aim": "AIM",
+        "shape": "PYLONS",
+        "color": "VIOLET",
+        "program": "redesign_arcane_artillerist_0",
+        "description": "Place a rune that redirects up to six arrows into piercing shots for 80/115/160/230% Arrow Damage. Recast to move the rune."
+      },
+      {
+        "name": "Prism Barrage",
+        "duration": 8,
+        "cooldown": 15,
+        "aim": "AIM",
+        "shape": "CROSS",
+        "color": "CYAN",
+        "program": "redesign_arcane_artillerist_1",
+        "description": "Place a prism that splits up to ten arrows into two beams for 70/100/140/200% Arrow Damage each. Recast to widen the split."
+      },
+      {
+        "name": "Celestial Battery",
+        "duration": 10,
+        "cooldown": 65,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "VIOLET",
+        "program": "redesign_arcane_artillerist_2",
+        "description": "Raise four star nodes that fire timed beams. Shoot through the center to mark an enemy for Starfall. The final burst deals 800/1150/1650/2400% Arrow Damage."
+      }
+    ],
+    "windblade": [
+      {
+        "name": "Slalom Cut",
+        "duration": 5,
+        "cooldown": 12,
+        "aim": "SELF",
+        "shape": "BLADES",
+        "color": "CYAN",
+        "program": "redesign_windblade_0",
+        "description": "Dash 6 blocks sideways. Your next four shots within 5 seconds count as Crosswind and release a gust for 70/100/140/200% Arrow Damage. Recast once to dash back and double the next gust."
+      },
+      {
+        "name": "Slipstream",
+        "duration": 8,
+        "cooldown": 16,
+        "aim": "SELF",
+        "shape": "BLADES",
+        "color": "CYAN",
+        "program": "redesign_windblade_1",
+        "description": "Dash up to 10 blocks, cutting enemies for 120/180/260/360% Arrow Damage. Your tailwind gives allies Speed II and Resistance I while cutting enemies up to four times for 75/110/155/220%. Recast to burst the lane for 260/380/530/740% and scatter nearby enemies."
+      },
+      {
+        "name": "Typhoon Circuit",
+        "duration": 12,
+        "cooldown": 65,
+        "aim": "SELF",
+        "shape": "RING",
+        "color": "CYAN",
+        "program": "redesign_windblade_2",
+        "description": "Gain movement speed and fire Crosswind shots for 12 seconds. Close up to two 18-block loops to deal 700/1000/1400/2000% Arrow Damage. A smaller gale forms if no loop closes."
+      }
+    ],
+    "trailwarden": [
+      {
+        "name": "Bloom Call",
+        "duration": 1,
+        "cooldown": 14,
+        "aim": "SELF",
+        "shape": "RING",
+        "color": "GREEN",
+        "program": "redesign_trailwarden_0",
+        "description": "Bloom each seed for 110/160/220/320% Arrow Damage and briefly root enemies. An enemy can be hit twice. With no seeds, plant three weaker seeds ahead."
+      },
+      {
+        "name": "Greenwalk",
+        "duration": 9,
+        "cooldown": 16,
+        "aim": "SELF",
+        "shape": "RING",
+        "color": "GREEN",
+        "program": "redesign_trailwarden_1",
+        "description": "Move faster and seed your trail for 8 seconds. Recast or wait to bloom the trail for 90/130/180/260% Arrow Damage per seed."
+      },
+      {
+        "name": "Wild Frontier",
+        "duration": 10,
+        "cooldown": 65,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "GREEN",
+        "program": "redesign_trailwarden_2",
+        "description": "Grow a 10-block Frontier that protects allies and slows enemies. Arrow hits launch thorns for 90/130/180/260% Arrow Damage. Finish with a Giant Bloom for 700/1000/1400/2100%."
+      }
+    ],
+    "pyrostorm": [
+      {
+        "name": "Cinder Circuit",
+        "duration": 6,
+        "cooldown": 16,
+        "aim": "AIM",
+        "shape": "CRESCENT",
+        "color": "ORANGE",
+        "program": "charge_fire",
+        "description": "Land Fire or Lightning damage to charge an area attack. The area burns enemies once charged, then finishes with the element of the last qualifying hit."
+      },
+      {
+        "name": "Thunder Kiln",
+        "duration": 7,
+        "cooldown": 20,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "ORANGE",
+        "program": "charge_kiln",
+        "description": "Land Fire or Lightning damage to power burning pulses and a final burst at the aimed point. The last qualifying element determines whether the final burst burns or shocks."
+      },
+      {
+        "name": "Solar Thunderhead",
+        "duration": 12,
+        "cooldown": 58,
+        "aim": "AIM",
+        "shape": "CROWN",
+        "color": "ORANGE",
+        "program": "2:burn,5:shock,8:burn,12:slam",
+        "description": "Burn enemies in the aimed area, hit them with lightning and finish with a knockback slam. Skill level 3 adds a damaging meteor to the finale."
+      }
+    ],
+    "tidefrost": [
+      {
+        "name": "Tidal Mirror",
+        "duration": 6,
+        "cooldown": 16,
+        "aim": "LINE",
+        "shape": "FISSURE",
+        "color": "CYAN",
+        "program": "charge_ice",
+        "description": "Chill and slow enemies in the targeted lane with repeated bursts. Land Ice or Aqua damage to strengthen the bursts."
+      },
+      {
+        "name": "Glacier Undertow",
+        "duration": 7,
+        "cooldown": 20,
+        "aim": "LINE",
+        "shape": "GATE",
+        "color": "CYAN",
+        "program": "1:chill,3:pull,5:chill,7:shove",
+        "description": "Chill and slow enemies in the aimed area, pull them together, then chill them again before knocking them back."
+      },
+      {
+        "name": "Whitewater Crown",
+        "duration": 12,
+        "cooldown": 57,
+        "aim": "AIM",
+        "shape": "WAVES",
+        "color": "CYAN",
+        "program": "2:shove,5:chill,8:strike,12:slam",
+        "description": "Shove enemies in the aimed area, chill and slow them, then follow with a burst and a knockback slam."
+      }
+    ],
+    "lightweaver": [
+      {
+        "name": "Lantern Thread",
+        "duration": 7,
+        "cooldown": 14,
+        "aim": "ALLY",
+        "shape": "RAIL",
+        "color": "GOLD",
+        "program": "thread",
+        "description": "Aim at an ally to heal allies and Recruits around them. If no ally is targeted, center the heal on yourself."
+      },
+      {
+        "name": "Radiant Procession",
+        "duration": 8,
+        "cooldown": 20,
+        "aim": "LINE",
+        "shape": "PYLONS",
+        "color": "GOLD",
+        "program": "1:cleanse,4:heal,8:ward",
+        "description": "Remove Poison, Wither and Slowness from allies and Recruits near the targeted lane. Heal them and grant Resistance."
+      },
+      {
+        "name": "Cathedral of Dawn",
+        "duration": 12,
+        "cooldown": 58,
+        "aim": "AIM",
+        "shape": "GATE",
+        "color": "GOLD",
+        "program": "2:heal,5:holy,8:heal,12:ward",
+        "description": "Heal allies and Recruits around the aimed point twice, strike undead in the area with Holy damage, and grant allies Resistance."
+      }
+    ],
+    "wildspeaker": [
+      {
+        "name": "Bramble Script",
+        "duration": 6,
+        "cooldown": 14,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "GREEN",
+        "program": "brambles",
+        "description": "Create a field that repeatedly damages and slows enemies. Land Nature damage to strengthen the bursts."
+      },
+      {
+        "name": "Grove Pact",
+        "duration": 8,
+        "cooldown": 20,
+        "aim": "AIM",
+        "shape": "PYLONS",
+        "color": "GREEN",
+        "program": "1:ward,4:snare,8:cross",
+        "description": "Grant nearby allies Resistance, then slow enemies in the area and strike across it."
+      },
+      {
+        "name": "Worldseed Eruption",
+        "duration": 12,
+        "cooldown": 54,
+        "aim": "AIM",
+        "shape": "GATE",
+        "color": "GREEN",
+        "program": "2:snare,5:heal,8:shove,12:slam",
+        "description": "Slow enemies and heal allies around the aimed point. Push enemies out of the area, then finish with a stronger knockback slam."
+      }
+    ],
+    "bloodmancer": [
+      {
+        "name": "Crimson Ledger",
+        "duration": 7,
+        "cooldown": 17,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "RED",
+        "program": "ledger",
+        "description": "Land Blood damage to charge a burst that drains health from enemies in the aimed area. Press the skill again during the cast to turn the burst into an allied heal."
+      },
+      {
+        "name": "Vein Cage",
+        "duration": 7,
+        "cooldown": 20,
+        "aim": "AIM",
+        "shape": "PYLONS",
+        "color": "RED",
+        "program": "1:strike,3:cross,5:strike,7:pull",
+        "description": "Strike enemies in the aimed area with repeated bursts and a crossing hit, then pull them toward the center."
+      },
+      {
+        "name": "Red Eclipse",
+        "duration": 12,
+        "cooldown": 56,
+        "aim": "AIM",
+        "shape": "HALO",
+        "color": "RED",
+        "program": "2:orbit,5:drain,8:orbit,12:slam",
+        "description": "Strike nearby enemies repeatedly, drain health from them to heal yourself, then launch a damaging knockback slam."
+      }
+    ],
+    "voidcaller": [
+      {
+        "name": "Pocket Singularity",
+        "duration": 6,
+        "cooldown": 18,
+        "aim": "AIM",
+        "shape": "RING",
+        "color": "VIOLET",
+        "program": "1:pull,3:pull,5:strike,6:slam",
+        "description": "Pull enemies toward the aimed point twice, damage the group, then slam the area and knock survivors away."
+      },
+      {
+        "name": "Event Horizon Gate",
+        "duration": 8,
+        "cooldown": 21,
+        "aim": "LINE",
+        "shape": "PYLONS",
+        "color": "VIOLET",
+        "program": "portal",
+        "description": "Land projectile hits to activate repeated crossing strikes in the targeted lane. Finish with a piercing shot through the lane."
+      },
+      {
+        "name": "Night Without Stars",
+        "duration": 12,
+        "cooldown": 57,
+        "aim": "AIM",
+        "shape": "HALO",
+        "color": "VIOLET",
+        "program": "2:orbit,5:cross,8:orbit,12:slam",
+        "description": "Hit enemies around the aimed point with repeated sweeps and a crossing attack. Finish with a heavy slam that knocks them back."
+      }
+    ],
+    "machinist": [
+      {
+        "name": "Weld Drone",
+        "duration": 8,
+        "cooldown": 16,
+        "aim": "ALLY",
+        "shape": "CROWN",
+        "color": "CYAN",
+        "program": "drone",
+        "description": "Aim at an ally to repeatedly heal allies around them, or center the effect on yourself. Press the skill again to switch the remaining pulses to Lightning damage."
+      },
+      {
+        "name": "Service Bay",
+        "duration": 8,
+        "cooldown": 20,
+        "aim": "AIM",
+        "shape": "RAIL",
+        "color": "CYAN",
+        "program": "1:ward,4:cleanse,8:heal",
+        "description": "Grant allies in the aimed area Resistance, remove Poison, Wither and Slowness, then heal them."
+      },
+      {
+        "name": "Foundry Protocol",
+        "duration": 12,
+        "cooldown": 56,
+        "aim": "AIM",
+        "shape": "GATE",
+        "color": "CYAN",
+        "program": "2:ward,5:shock,8:ward,12:shock",
+        "description": "Grant allies in the aimed area Resistance twice and repeatedly hit enemies there with Lightning damage."
+      }
+    ],
+    "arc_artillerist": [
+      {
+        "name": "Rail Capacitor",
+        "duration": 6,
+        "cooldown": 16,
+        "aim": "LINE",
+        "shape": "RAIL",
+        "color": "CYAN",
+        "program": "rail",
+        "description": "Land projectile hits to charge a final piercing strike down the aimed lane."
+      },
+      {
+        "name": "Switchboard",
+        "duration": 7,
+        "cooldown": 20,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "CYAN",
+        "program": "2:shock,4:cross,7:shock",
+        "description": "Hit enemies in the aimed area with Lightning damage twice and strike across the area between bursts."
+      },
+      {
+        "name": "Zero Hour Array",
+        "duration": 11,
+        "cooldown": 56,
+        "aim": "AIM",
+        "shape": "PYLONS",
+        "color": "CYAN",
+        "program": "2:shock,5:cross,8:shock,11:pierce",
+        "description": "Hit the aimed area with repeated Lightning bursts and a crossing strike, then fire a piercing attack through it."
+      }
+    ],
+    "spellblade": [
+      {
+        "name": "Arcblade Weave",
+        "duration": 7,
+        "cooldown": 17,
+        "aim": "LINE",
+        "shape": "BLADES",
+        "color": "VIOLET",
+        "program": "weave",
+        "description": "Land hits to charge a cleave in the aimed lane. Weapon Masters infuse their melee attacks with their affinity for 25/35/45/55% bonus damage."
+      },
+      {
+        "name": "Element Forge",
+        "duration": 8,
+        "cooldown": 21,
+        "aim": "AIM",
+        "shape": "PYLONS",
+        "color": "GOLD",
+        "program": "forge",
+        "description": "Land hits to charge an area cleave. Weapon Masters deal 25/35/45/55% bonus melee damage and gain Resistance when an infused strike lands."
+      },
+      {
+        "name": "Spellsteel Dominion",
+        "duration": 12,
+        "cooldown": 56,
+        "aim": "AIM",
+        "shape": "BLADES",
+        "color": "VIOLET",
+        "program": "blades",
+        "description": "Land hits to charge crossing strikes and a final cleave. Weapon Masters deal 25/35/45/55% bonus melee damage. Every 0.4s an infused strike can splash twice this bonus to up to six nearby enemies."
+      }
+    ],
+    "invoker": [
+      {
+        "name": "Glyph Court",
+        "duration": 7,
+        "cooldown": 15,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "VIOLET",
+        "program": "glyphs",
+        "description": "Strike enemies across the aimed area. Press the skill again during the cast to replace the strike with Resistance for allies."
+      },
+      {
+        "name": "Call the Conclave",
+        "duration": 8,
+        "cooldown": 20,
+        "aim": "LINE",
+        "shape": "PYLONS",
+        "color": "VIOLET",
+        "program": "2:strike,3:ward,5:cross,8:heal",
+        "description": "Strike enemies, grant Resistance to allies, cut across the targeted lane and finish by healing nearby allies."
+      },
+      {
+        "name": "Grand Invocation",
+        "duration": 12,
+        "cooldown": 57,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "GOLD",
+        "program": "2:snare,5:cross,8:ward,12:slam",
+        "description": "Slow enemies around the aimed point, hit them with a crossing strike, protect allies with Resistance and finish with a damaging slam."
+      }
+    ],
+    "necromancer": [
+      {
+        "name": "Grave Muster",
+        "duration": 25,
+        "cooldown": 20,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "SILVER",
+        "program": "raise",
+        "description": "Aim near a fallen Recruit to raise your own fallen Recruits in a 3 x 3 area around that body for 25s. Unowned Defender Recruits also qualify. At skill levels 1-4, raise up to 12, 14, 16, or 20 undead Recruits."
+      },
+      {
+        "name": "Bone Accord",
+        "duration": 7,
+        "cooldown": 14,
+        "aim": "ALLY",
+        "shape": "RAIL",
+        "color": "SILVER",
+        "program": "orders",
+        "description": "Order your risen Recruits to advance toward the creature you aim at or regroup at your position. Recast once within 7s to redirect them. The order lasts for the rest of the skill."
+      },
+      {
+        "name": "March of the Unquiet",
+        "duration": 25,
+        "cooldown": 52,
+        "aim": "AIM",
+        "shape": "GATE",
+        "color": "SILVER",
+        "program": "march",
+        "description": "For 25s, raise all fallen Recruits from either side in a 30 x 30 area as allies. This also raises Recruits that fall during the storm. Your risen Recruits gain 10/20/30/40% damage, damage reduction, and movement speed. Enemy undead in the area suffer Slowness II and Weakness I."
+      }
+    ],
+    "abyss_warlock": [
+      {
+        "name": "Hunger Sigil",
+        "duration": 7,
+        "cooldown": 16,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "VIOLET",
+        "program": "hunger",
+        "description": "Hit enemies in the sigil to charge a final slam that damages and knocks them back."
+      },
+      {
+        "name": "Borrowed Cataclysm",
+        "duration": 8,
+        "cooldown": 22,
+        "aim": "SELF",
+        "shape": "RING",
+        "color": "VIOLET",
+        "program": "bargain",
+        "description": "Sacrifice up to 4 HP without killing yourself. While you stay near the cast position, your elemental hits deal up to 40% more damage at base level, depending on the health paid."
+      },
+      {
+        "name": "Open the Maw",
+        "duration": 12,
+        "cooldown": 58,
+        "aim": "AIM",
+        "shape": "GATE",
+        "color": "VIOLET",
+        "program": "3:pull,8:pull,12:slam",
+        "description": "Pull enemies toward the aimed point twice, then slam the group to damage and knock enemies back."
+      }
+    ],
+    "assassin": [
+      {
+        "name": "One Breath",
+        "duration": 1,
+        "cooldown": 12,
+        "aim": "LINE",
+        "shape": "CRESCENT",
+        "color": "VIOLET",
+        "program": "redesign_assassin_0",
+        "description": "Dash behind a target within 12 blocks for a guaranteed Silent Hit of 220/320/450/650% Physical Attack Damage. Without a target, dash 5 blocks."
+      },
+      {
+        "name": "Exit Wound",
+        "duration": 3,
+        "cooldown": 14,
+        "aim": "LINE",
+        "shape": "CRESCENT",
+        "color": "VIOLET",
+        "program": "redesign_assassin_1",
+        "description": "Dash through a target with Debt and detonate it for bonus damage. Recast within 3 seconds to return and strike along the path for 90/130/180/260% Physical Attack Damage."
+      },
+      {
+        "name": "Lights Out",
+        "duration": 4,
+        "cooldown": 60,
+        "aim": "SELF",
+        "shape": "HALO",
+        "color": "VIOLET",
+        "program": "redesign_assassin_2",
+        "description": "After a short blackout, hit up to five enemies at once. Release their Debt and add 400/600/900/1400% Physical Attack Damage. Gain Speed II afterward."
+      }
+    ],
+    "shadow_shinobi": [
+      {
+        "name": "Ink Swap",
+        "duration": 4,
+        "cooldown": 12,
+        "aim": "LINE",
+        "shape": "BLADES",
+        "color": "VIOLET",
+        "program": "redesign_shadow_shinobi_0",
+        "description": "Leave a Double and dash up to 8 blocks, cutting for 120/170/240/340% Physical Attack Damage. Recast within 4 seconds to swap back and detonate ink at departure."
+      },
+      {
+        "name": "Shadow Crossing",
+        "duration": 6,
+        "cooldown": 15,
+        "aim": "LINE",
+        "shape": "CROSS",
+        "color": "VIOLET",
+        "program": "redesign_shadow_shinobi_1",
+        "description": "Dash through two ink stones, cutting and slowing enemies. Each stone becomes a Double. Recast within 6 seconds to swap to a stone and strike again."
+      },
+      {
+        "name": "Night Parade",
+        "duration": 12,
+        "cooldown": 65,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "VIOLET",
+        "program": "redesign_shadow_shinobi_2",
+        "description": "Create five Lantern Doubles for 12 seconds. Recast up to three times to swap and strike. Remaining Doubles converge for a final burst."
+      }
+    ],
+    "blade_dancer": [
+      {
+        "name": "Ribbon Slash",
+        "duration": 4,
+        "cooldown": 11,
+        "aim": "LINE",
+        "shape": "CRESCENT",
+        "color": "PINK",
+        "program": "1:dash_cut,4:cleave",
+        "description": "Dash forward with a blade strike, then follow with a second cleave down the same lane."
+      },
+      {
+        "name": "Echo Pirouette",
+        "duration": 6,
+        "cooldown": 17,
+        "aim": "AIM",
+        "shape": "BLADES",
+        "color": "PINK",
+        "program": "warrior_pirouette",
+        "description": "Lock an enemy within 18 blocks. Send 3/4/5/6 echoes by tier. Each echo cuts enemies within 2.6 blocks of the target for {echo}% damage.",
+        "damage": {
+          "echo": [
+            75,
+            100,
+            130,
+            170
+          ]
+        }
+      },
+      {
+        "name": "Hundred Silk Blades",
+        "duration": 15,
+        "cooldown": 50,
+        "aim": "AIM",
+        "shape": "PYLONS",
+        "color": "PINK",
+        "program": "warrior_silk_volley",
+        "description": "Lock an enemy within 20 blocks. For 15 seconds, pierce the target with one silkblade every 0.3 seconds, up to 50 blades. Each deals 12/18/26/36 physical damage at tiers B/A/S/SS. The attack ends if the target dies."
+      }
+    ],
+    "soul_duelist": [
+      {
+        "name": "Soul Slash",
+        "duration": 1,
+        "cooldown": 15,
+        "aim": "SELF",
+        "shape": "CRESCENT",
+        "color": "CYAN",
+        "program": "soul_eater_slash",
+        "description": "Spend 5 souls to send a blue flame slash up to 10 blocks ahead for {main}% Attack Damage. Uses your Attack Damage before paying the cost.",
+        "damage": {
+          "main": [
+            200,
+            300,
+            350,
+            400
+          ]
+        }
+      },
+      {
+        "name": "Soul Reap",
+        "duration": 1,
+        "cooldown": 20,
+        "aim": "SELF",
+        "shape": "BLADES",
+        "color": "CYAN",
+        "program": "soul_eater_reap",
+        "description": "Spend 15 souls to dash up to 8 blocks for {main}% Attack Damage. Add one percentage point per max HP the enemy has above you, up to 500. Kills grant two souls.",
+        "damage": {
+          "main": [
+            300,
+            500,
+            750,
+            1000
+          ]
+        }
+      },
+      {
+        "name": "Soul Feast",
+        "duration": 20,
+        "cooldown": 60,
+        "aim": "SELF",
+        "shape": "HALO",
+        "color": "CYAN",
+        "program": "soul_eater_feast",
+        "description": "Requires at least 50 souls. Spend half your souls, rounded down. For 20s, deal 50% more damage. Soul Slash and Soul Reap each cost 1 soul and have a 1s cooldown."
+      }
+    ],
+    "poisoner": [
+      {
+        "name": "Viper Ink",
+        "duration": 8,
+        "cooldown": 14,
+        "aim": "AIM",
+        "shape": "RING",
+        "color": "GREEN",
+        "program": "redesign_poisoner_0",
+        "description": "Create a Venom pool for 8 seconds. At expiration or on recast, strike up to eight poisoned enemies inside for 120/180/260/380% Physical Attack Damage."
+      },
+      {
+        "name": "Antidote Break",
+        "duration": 5,
+        "cooldown": 16,
+        "aim": "AIM",
+        "shape": "RING",
+        "color": "GREEN",
+        "program": "redesign_poisoner_1",
+        "description": "Create a Venom cloud for 5 seconds. Recast to cash out remaining Venom for damage, heal allies and cleanse Poison, Wither, and Slowness."
+      },
+      {
+        "name": "Garden of Venom",
+        "duration": 12,
+        "cooldown": 65,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "GREEN",
+        "program": "redesign_poisoner_2",
+        "description": "Grow six beds that bloom in sequence inside a slowing Venom garden. Finish with a bloom for 300/450/650/1000% Physical Attack Damage, stronger near poisoned enemies."
+      }
+    ],
+    "trapmaster": [
+      {
+        "name": "Silk Alarm",
+        "duration": 1,
+        "cooldown": 12,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "GOLD",
+        "program": "redesign_trapmaster_0",
+        "description": "Place an alarm for 14 seconds. It triggers at 3.5 blocks for 130/190/270/390% Physical Attack Damage, or detonates for 60% damage when it expires."
+      },
+      {
+        "name": "Crossed Wires",
+        "duration": 1,
+        "cooldown": 16,
+        "aim": "AIM",
+        "shape": "CROSS",
+        "color": "GOLD",
+        "program": "redesign_trapmaster_1",
+        "description": "Place crossed wires for 12 seconds. Crossing either wire triggers both in sequence for 110/160/230/330% Physical Attack Damage each, then an explosion."
+      },
+      {
+        "name": "The Clockwork Floor",
+        "duration": 12,
+        "cooldown": 65,
+        "aim": "AIM",
+        "shape": "SEAL",
+        "color": "GOLD",
+        "program": "redesign_trapmaster_2",
+        "description": "Trigger nearby linked traps and alternate attacks across a 9×9 floor. Step on the center to flip the pattern once. End with a gear slam for 700/1000/1500/2200% Physical Attack Damage."
+      }
+    ]
+  },
+  "armed": [
+    "Last Stand",
+    "Banner of Last War",
+    "Warden's Revenge",
+    "Shield Crush",
+    "Golem Slam",
+    "Blazing Lion",
+    "Golem's Vow",
+    "Mountain Blood",
+    "Heaven Splitter",
+    "Castle Rook",
+    "Kingdom Emperor",
+    "Kingbreaker Duel",
+    "Blade Colossus",
+    "Ice Field",
+    "Hell",
+    "Frost Monarch",
+    "General Quake",
+    "Musou no Hitotachi",
+    "Supershot",
+    "Volley Rhythm",
+    "Windstring",
+    "Trapper's Snare",
+    "Skirmisher Step",
+    "Stormbow Charge",
+    "Needle Rain",
+    "Magic Archer",
+    "Scatter Finish",
+    "Fire Work Show",
+    "Constellation Hunt",
+    "Arrow Domain",
+    "Heavenly Pin",
+    "Royal Formation",
+    "Arrow Cloud",
+    "Pyroclast Overload",
+    "Cryo Lock",
+    "Storm Conduit",
+    "Blood Pact",
+    "Holy Pulse",
+    "Void Echo",
+    "Arcane Surge",
+    "Mana Well",
+    "Spellguard",
+    "Meteor Memory",
+    "Radiant Ward",
+    "Chrono Reversal",
+    "Mana Implosion",
+    "Phoenix Master",
+    "Dire Wolf",
+    "Frost Leviathan",
+    "Crimson Seraph",
+    "Solar Archangel",
+    "Void Reaper",
+    "Worldroot Titan",
+    "Royal Evoker Court",
+    "Ocean Emperor",
+    "Sculk Moon Horror",
+    "Abyss Kraken",
+    "Orbital Cannon",
+    "Grimoire Aegis",
+    "Grand Archivum",
+    "Smoke Veil",
+    "Saboteur's Mark",
+    "Specter Recall",
+    "Final Whisper",
+    "Evasive Dodge",
+    "Kill All At Once",
+    "Executor",
+    "Pirate Armada",
+    "Pirate's Graveyard",
+    "Afterimage Massacre",
+    "Dazzling Cut",
+    "Thorned Rose",
+    "Shadow Theatre",
+    "Time Freeze",
+    "Ninjutsu",
+    "Mirror Self",
+    "Thunder Bite"
+  ]
+}

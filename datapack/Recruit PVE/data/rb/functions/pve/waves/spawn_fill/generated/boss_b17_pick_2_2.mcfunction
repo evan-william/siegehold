@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:silverqueen ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss"],CustomName:'{"text":"Silver Queen","color":"white"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1564 @@
+{
+  "alchemist": [
+    "irons_spellbooks:poison_arrow",
+    "irons_spellbooks:poison_splash",
+    "irons_spellbooks:cloud_of_regeneration",
+    "irons_spellbooks:slow",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "amphithere_skirmisher": [
+    "irons_spellbooks:gust",
+    "irons_spellbooks:angel_wing",
+    "irons_spellbooks:evasion",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "crystal_sentinel": [
+    "irons_spellbooks:magic_missile",
+    "irons_spellbooks:shield",
+    "irons_spellbooks:teleport"
+  ],
+  "gorgon_warden": [
+    "irons_spellbooks:slow",
+    "irons_spellbooks:ice_tomb",
+    "irons_spellbooks:counterspell"
+  ],
+  "holy_lancer": [
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:blessing_of_life",
+    "irons_spellbooks:heal"
+  ],
+  "myrmex_stalker": [
+    "irons_spellbooks:haste",
+    "irons_spellbooks:root",
+    "irons_spellbooks:poison_arrow",
+    "ias_spellbooks:venomous_reborn",
+    "ias_spellbooks:dragline",
+    "ias_spellbooks:silken_breath",
+    "traveloptics:primal_pack"
+  ],
+  "paladin": [
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:sunbeam",
+    "irons_spellbooks:cleanse"
+  ],
+  "spectral_miner": [
+    "irons_spellbooks:spectral_hammer",
+    "irons_spellbooks:touch_dig",
+    "irons_spellbooks:haste",
+    "irons_spellbooks:shield"
+  ],
+  "sunsteel_duelist": [
+    "irons_spellbooks:sunbeam",
+    "irons_spellbooks:guiding_bolt",
+    "irons_spellbooks:heal"
+  ],
+  "trollhide_mauler": [
+    "irons_spellbooks:stomp",
+    "irons_spellbooks:shockwave",
+    "irons_spellbooks:fortify"
+  ],
+  "umvuthana_fury": [
+    "irons_spellbooks:charge",
+    "irons_spellbooks:echoing_strikes",
+    "irons_spellbooks:blood_slash",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "vampire_bane": [
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:guiding_bolt",
+    "irons_spellbooks:cleanse"
+  ],
+  "checkmate_polemarshal": [
+    "irons_spellbooks:charge",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:echoing_strikes"
+  ],
+  "crucible_horn_knight": [
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:lightning_lance",
+    "traveloptics:galena_shatter",
+    "irons_spellbooks:electrocute"
+  ],
+  "dark_metal_juggernaut": [
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:shockwave",
+    "irons_spellbooks:charge"
+  ],
+  "dawn_spark_polearm": [
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:lightning_lance",
+    "traveloptics:galena_shatter",
+    "irons_spellbooks:electrocute"
+  ],
+  "headbiter_brawler": [
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:charge",
+    "irons_spellbooks:echoing_strikes",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "necrotic_cavalier": [
+    "irons_spellbooks:summon_horse",
+    "irons_spellbooks:raise_dead",
+    "irons_spellbooks:wither_skull"
+  ],
+  "old_knight_bulwark": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption",
+    "cataclysm_spellbooks:abyssal_slash"
+  ],
+  "pitborn_gladiator": [
+    "cataclysm_spellbooks:infernal_strike",
+    "irons_spellbooks:fireball",
+    "traveloptics:burning_judgment",
+    "cataclysm_spellbooks:hellish_blade"
+  ],
+  "plague_warden": [
+    "irons_spellbooks:blight",
+    "irons_spellbooks:acid_orb",
+    "irons_spellbooks:poison_breath"
+  ],
+  "redeemer_absolver": [
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:fortify"
+  ],
+  "scorpion_reaver": [
+    "irons_spellbooks:poison_splash",
+    "irons_spellbooks:acid_orb",
+    "irons_spellbooks:charge"
+  ],
+  "silver_lion_lancer": [
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:fortify"
+  ],
+  "silverfish_queen": [
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:cloud_of_regeneration",
+    "irons_spellbooks:counterspell",
+    "ias_spellbooks:venomous_reborn",
+    "ias_spellbooks:dragline",
+    "ias_spellbooks:silken_breath",
+    "traveloptics:primal_pack"
+  ],
+  "sunbird_oracle": [
+    "irons_spellbooks:sunbeam",
+    "irons_spellbooks:angel_wing",
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:blessing_of_life"
+  ],
+  "umvuthana_fear": [
+    "irons_spellbooks:invisibility",
+    "irons_spellbooks:evasion",
+    "irons_spellbooks:slow",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "abyss_hunter": [
+    "irons_spellbooks:abyssal_shroud",
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:sculk_tentacles",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "cataclysm_spellbooks:dimensional_rift",
+    "traveloptics:void_eruption"
+  ],
+  "black_katana_exile": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption",
+    "cataclysm_spellbooks:abyssal_slash"
+  ],
+  "cursed_apostate": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption",
+    "cataclysm_spellbooks:abyssal_slash"
+  ],
+  "dark_cover_hexblade": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption",
+    "cataclysm_spellbooks:abyssal_slash"
+  ],
+  "dark_lord_oathbreaker": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption",
+    "cataclysm_spellbooks:abyssal_slash"
+  ],
+  "dragons_doom_herald": [
+    "cataclysm_spellbooks:infernal_strike",
+    "irons_spellbooks:fireball",
+    "traveloptics:burning_judgment",
+    "cataclysm_spellbooks:hellish_blade"
+  ],
+  "dragonsteel_fire_knight": [
+    "irons_spellbooks:dragon_breath",
+    "irons_spellbooks:flaming_strike",
+    "irons_spellbooks:burning_dash"
+  ],
+  "dragonsteel_ice_knight": [
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:ice_block",
+    "irons_spellbooks:frost_step"
+  ],
+  "dragonsteel_lightning_knight": [
+    "irons_spellbooks:thunderstorm",
+    "irons_spellbooks:ball_lightning",
+    "irons_spellbooks:volt_strike",
+    "traveloptics:galena_shatter",
+    "traveloptics:the_howling_tempest",
+    "traveloptics:skypiercer",
+    "cataclysm_spellbooks:amethyst_puncture"
+  ],
+  "fates_beacon_keeper": [
+    "irons_spellbooks:charge",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:echoing_strikes"
+  ],
+  "feaster_butcher": [
+    "irons_spellbooks:echoing_strikes",
+    "irons_spellbooks:evasion",
+    "traveloptics:gyro_slash",
+    "cataclysm_spellbooks:quick_strike"
+  ],
+  "frostfang_duelist": [
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:ice_spikes",
+    "irons_spellbooks:frostbite",
+    "traveloptics:nullflare",
+    "traveloptics:lingering_strain",
+    "cataclysm_spellbooks:bone_storm",
+    "cataclysm_spellbooks:piercing_bone"
+  ],
+  "golden_horn_reaver": [
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:fortify"
+  ],
+  "hasan_piker": [
+    "irons_spellbooks:lightning_lance",
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:electrocute",
+    "irons_spellbooks:thunderstorm",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "lightning_dragoon": [
+    "irons_spellbooks:lightning_lance",
+    "irons_spellbooks:volt_strike",
+    "irons_spellbooks:electrocute",
+    "irons_spellbooks:ball_lightning",
+    "traveloptics:galena_shatter",
+    "traveloptics:the_howling_tempest",
+    "traveloptics:skypiercer",
+    "cataclysm_spellbooks:amethyst_puncture"
+  ],
+  "ornstein_dragoon": [
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:lightning_lance",
+    "traveloptics:galena_shatter",
+    "irons_spellbooks:electrocute"
+  ],
+  "pumpkin_demolitionist": [
+    "irons_spellbooks:lob_creeper",
+    "irons_spellbooks:chain_creeper",
+    "irons_spellbooks:magma_bomb"
+  ],
+  "ronin_mooncut": [
+    "irons_spellbooks:echoing_strikes",
+    "irons_spellbooks:evasion",
+    "traveloptics:gyro_slash",
+    "cataclysm_spellbooks:quick_strike"
+  ],
+  "storm_aegis": [
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:electrocute",
+    "irons_spellbooks:fortify",
+    "traveloptics:galena_shatter",
+    "traveloptics:the_howling_tempest",
+    "traveloptics:skypiercer",
+    "cataclysm_spellbooks:amethyst_puncture"
+  ],
+  "sunset_wing_vanguard": [
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:fortify"
+  ],
+  "twinned_vowblade": [
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:fortify"
+  ],
+  "void_sentinel": [
+    "irons_spellbooks:black_hole",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:teleport",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "cataclysm_spellbooks:dimensional_rift",
+    "traveloptics:void_eruption"
+  ],
+  "wyrmscale_halberdier": [
+    "cataclysm_spellbooks:infernal_strike",
+    "irons_spellbooks:fireball",
+    "traveloptics:burning_judgment",
+    "cataclysm_spellbooks:hellish_blade"
+  ],
+  "accursed_worm_knight": [
+    "traveloptics:halberd_horizon",
+    "traveloptics:despair",
+    "traveloptics:sticky_steed_summon"
+  ],
+  "blood_champion": [
+    "cataclysm_spellbooks:hemorrhaging_impact",
+    "cataclysm_spellbooks:quick_strike",
+    "cataclysm_spellbooks:final_rend"
+  ],
+  "doomed_wraith_berserker": [
+    "traveloptics:halberd_horizon",
+    "traveloptics:cursed_revenants",
+    "traveloptics:axe_of_the_doomed",
+    "traveloptics:despair"
+  ],
+  "primordial_shellbound_titan": [
+    "traveloptics:primordial_steed",
+    "traveloptics:aerial_collapse",
+    "traveloptics:primal_pack",
+    "traveloptics:stele_cascade"
+  ],
+  "sunscar_desert_emperor": [
+    "traveloptics:summon_desert_dwellers",
+    "traveloptics:nullflare",
+    "traveloptics:sword_of_the_ancients",
+    "traveloptics:stele_cascade"
+  ],
+  "ancient_pharaoh": [
+    "cataclysm_spellbooks:sandstorm",
+    "cataclysm_spellbooks:desert_winds",
+    "cataclysm_spellbooks:monolith_crash",
+    "cataclysm_spellbooks:conjure_koboldiator",
+    "cataclysm_spellbooks:summon_koboleton",
+    "cataclysm_spellbooks:pharaohs_wrath",
+    "cataclysm_spellbooks:thoths_witness"
+  ],
+  "cyberpunk_harbinger": [
+    "cataclysm_spellbooks:atomic_laser",
+    "cataclysm_spellbooks:dos_swarm",
+    "cataclysm_spellbooks:missile_launch",
+    "cataclysm_spellbooks:ddos",
+    "cataclysm_spellbooks:shutdown",
+    "cataclysm_spellbooks:rewire",
+    "cataclysm_spellbooks:hardware_update",
+    "cataclysm_spellbooks:software_update",
+    "cataclysm_spellbooks:flash_bang",
+    "cataclysm_spellbooks:aerial_assault",
+    "cataclysm_spellbooks:intrusion_prevention_system",
+    "cataclysm_spellbooks:overcharged",
+    "cataclysm_spellbooks:parting_shot",
+    "cataclysm_spellbooks:disabling_swipe",
+    "cataclysm_spellbooks:gear_shift",
+    "cataclysm_spellbooks:reboot"
+  ],
+  "flame_annihilator": [
+    "irons_spellbooks:flaming_strike",
+    "traveloptics:meteor_storm",
+    "traveloptics:annihilation",
+    "traveloptics:ignited_onslaught",
+    "traveloptics:burning_judgment"
+  ],
+  "igneel_flame_lord": [
+    "cataclysm_spellbooks:incineration",
+    "cataclysm_spellbooks:infernal_strike",
+    "cataclysm_spellbooks:tectonic_tremble",
+    "cataclysm_spellbooks:ashen_breath",
+    "cataclysm_spellbooks:conjure_ignited_reinforcement",
+    "cataclysm_spellbooks:abyss_fireball",
+    "cataclysm_spellbooks:hellish_blade"
+  ],
+  "mecha_harbinger": [
+    "traveloptics:rapid_laser",
+    "traveloptics:mechanized_predator",
+    "traveloptics:death_laser",
+    "traveloptics:em_pulse",
+    "traveloptics:galena_shatter",
+    "cataclysm_spellbooks:emp_blast"
+  ],
+  "overgrowth_ranger": [
+    "irons_spellbooks:root",
+    "irons_spellbooks:oakskin",
+    "irons_spellbooks:firefly_swarm"
+  ],
+  "amphithere_windblade": [
+    "irons_spellbooks:gust",
+    "irons_spellbooks:ascension",
+    "irons_spellbooks:haste",
+    "irons_spellbooks:shockwave",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "arcane_marksman": [
+    "irons_spellbooks:magic_arrow",
+    "irons_spellbooks:arrow_volley",
+    "irons_spellbooks:evasion",
+    "traveloptics:astral_sense",
+    "traveloptics:psychic_bolt",
+    "traveloptics:reversal",
+    "cataclysm_spellbooks:dimensional_rift"
+  ],
+  "crystal_arbalist": [
+    "irons_spellbooks:magic_arrow",
+    "irons_spellbooks:arrow_volley",
+    "irons_spellbooks:shield"
+  ],
+  "gilded_hunt_ranger": [
+    "irons_spellbooks:charge",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:echoing_strikes"
+  ],
+  "earthquake_monk": [
+    "irons_spellbooks:earthquake",
+    "irons_spellbooks:stomp",
+    "irons_spellbooks:shockwave",
+    "irons_spellbooks:oakskin",
+    "irons_spellbooks:charge"
+  ],
+  "geomancer_breaker": [
+    "irons_spellbooks:earthquake",
+    "irons_spellbooks:stomp",
+    "irons_spellbooks:fortify"
+  ],
+  "plague_doctor": [
+    "irons_spellbooks:poison_arrow",
+    "irons_spellbooks:poison_splash",
+    "irons_spellbooks:cloud_of_regeneration",
+    "irons_spellbooks:slow",
+    "irons_spellbooks:blight"
+  ],
+  "pumpkin_warlock": [
+    "irons_spellbooks:firecracker",
+    "irons_spellbooks:lob_creeper",
+    "irons_spellbooks:chain_creeper",
+    "irons_spellbooks:raise_hell",
+    "irons_spellbooks:scorch"
+  ],
+  "pyromancer": [
+    "irons_spellbooks:fireball",
+    "irons_spellbooks:fire_breath",
+    "irons_spellbooks:wall_of_fire",
+    "irons_spellbooks:flaming_strike",
+    "irons_spellbooks:firecracker",
+    "irons_spellbooks:heat_surge"
+  ],
+  "cryomancer": [
+    "irons_spellbooks:ice_spikes",
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:cone_of_cold",
+    "irons_spellbooks:ray_of_frost",
+    "irons_spellbooks:ice_block",
+    "irons_spellbooks:slow"
+  ],
+  "spellblade": [
+    "irons_spellbooks:fireball",
+    "irons_spellbooks:flaming_strike",
+    "irons_spellbooks:fire_breath",
+    "irons_spellbooks:firecracker",
+    "traveloptics:astral_sense",
+    "traveloptics:psychic_bolt",
+    "traveloptics:reversal",
+    "cataclysm_spellbooks:dimensional_rift"
+  ],
+  "storm_horn_herald": [
+    "irons_spellbooks:thunderstorm",
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:gust",
+    "irons_spellbooks:ascension",
+    "traveloptics:galena_shatter",
+    "traveloptics:the_howling_tempest",
+    "traveloptics:skypiercer",
+    "cataclysm_spellbooks:amethyst_puncture"
+  ],
+  "wasp_alchemist": [
+    "irons_spellbooks:poison_arrow",
+    "irons_spellbooks:acid_orb",
+    "irons_spellbooks:firefly_swarm"
+  ],
+  "battle_medic": [
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:cleanse",
+    "irons_spellbooks:cloud_of_regeneration"
+  ],
+  "bone_imp_binder": [
+    "irons_spellbooks:raise_dead",
+    "irons_spellbooks:summon_vex",
+    "irons_spellbooks:ray_of_siphoning"
+  ],
+  "dread_queen": [
+    "irons_spellbooks:blood_needles",
+    "irons_spellbooks:ray_of_siphoning",
+    "irons_spellbooks:heartstop",
+    "irons_spellbooks:sacrifice",
+    "irons_spellbooks:summon_vex"
+  ],
+  "pyrium_artillery": [
+    "irons_spellbooks:fireball",
+    "irons_spellbooks:magma_bomb",
+    "irons_spellbooks:blaze_storm",
+    "irons_spellbooks:flaming_barrage",
+    "irons_spellbooks:wall_of_fire",
+    "irons_spellbooks:heat_surge",
+    "cataclysm_spellbooks:infernal_strike",
+    "cataclysm_spellbooks:incineration",
+    "traveloptics:burning_judgment"
+  ],
+  "spider_cultist": [
+    "irons_spellbooks:spider_aspect",
+    "irons_spellbooks:root",
+    "irons_spellbooks:poison_arrow",
+    "ias_spellbooks:venomous_reborn",
+    "ias_spellbooks:dragline",
+    "ias_spellbooks:silken_breath"
+  ],
+  "stormcaller": [
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:thunderstorm",
+    "irons_spellbooks:electrocute",
+    "irons_spellbooks:lightning_lance",
+    "irons_spellbooks:ascension"
+  ],
+  "sun_priest": [
+    "irons_spellbooks:sunbeam",
+    "irons_spellbooks:guiding_bolt",
+    "irons_spellbooks:greater_heal",
+    "irons_spellbooks:blessing_of_life",
+    "irons_spellbooks:cleanse"
+  ],
+  "thunder_scribe": [
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:electrocute",
+    "irons_spellbooks:lightning_lance"
+  ],
+  "archevoker_guard": [
+    "irons_spellbooks:fang_strike",
+    "irons_spellbooks:fang_ward",
+    "irons_spellbooks:summon_vex",
+    "traveloptics:astral_sense",
+    "traveloptics:psychic_bolt",
+    "traveloptics:reversal",
+    "cataclysm_spellbooks:dimensional_rift"
+  ],
+  "blood_duelist": [
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:blood_step",
+    "irons_spellbooks:blood_needles",
+    "irons_spellbooks:acupuncture",
+    "irons_spellbooks:heartstop",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "dread_lich": [
+    "irons_spellbooks:raise_dead",
+    "irons_spellbooks:wither_skull",
+    "irons_spellbooks:ray_of_siphoning",
+    "irons_spellbooks:devour",
+    "irons_spellbooks:abyssal_shroud",
+    "irons_spellbooks:summon_vex"
+  ],
+  "naga_venom_dancer": [
+    "irons_spellbooks:poison_arrow",
+    "irons_spellbooks:poison_splash",
+    "irons_spellbooks:spider_aspect",
+    "ias_spellbooks:venomous_reborn",
+    "ias_spellbooks:dragline",
+    "ias_spellbooks:silken_breath",
+    "traveloptics:primal_pack"
+  ],
+  "pixie_trickster": [
+    "irons_spellbooks:heal",
+    "irons_spellbooks:greater_heal",
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:cloud_of_regeneration"
+  ],
+  "siren_caller": [
+    "irons_spellbooks:slow",
+    "irons_spellbooks:gust",
+    "irons_spellbooks:wololo",
+    "irons_spellbooks:cloud_of_regeneration",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "arcanist": [
+    "irons_spellbooks:magic_missile",
+    "irons_spellbooks:firecracker",
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:root",
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:counterspell",
+    "irons_spellbooks:starfall",
+    "traveloptics:astral_sense",
+    "traveloptics:psychic_bolt",
+    "traveloptics:reversal",
+    "cataclysm_spellbooks:dimensional_rift"
+  ],
+  "evoker_fanglord": [
+    "irons_spellbooks:fang_strike",
+    "irons_spellbooks:fang_ward",
+    "irons_spellbooks:summon_vex",
+    "irons_spellbooks:wololo",
+    "irons_spellbooks:shield",
+    "traveloptics:astral_sense",
+    "traveloptics:psychic_bolt",
+    "traveloptics:reversal",
+    "cataclysm_spellbooks:dimensional_rift"
+  ],
+  "frost_lancer": [
+    "irons_spellbooks:ice_spikes",
+    "irons_spellbooks:ray_of_frost",
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:ice_block",
+    "irons_spellbooks:frost_step",
+    "irons_spellbooks:frostbite",
+    "traveloptics:nullflare",
+    "traveloptics:lingering_strain",
+    "cataclysm_spellbooks:bone_storm",
+    "cataclysm_spellbooks:piercing_bone"
+  ],
+  "glacial_battlemage": [
+    "irons_spellbooks:cone_of_cold",
+    "irons_spellbooks:ice_tomb",
+    "irons_spellbooks:ray_of_frost",
+    "traveloptics:nullflare",
+    "traveloptics:lingering_strain",
+    "cataclysm_spellbooks:bone_storm",
+    "cataclysm_spellbooks:piercing_bone"
+  ],
+  "glacial_dragon_priest": [
+    "irons_spellbooks:cone_of_cold",
+    "irons_spellbooks:ice_spikes",
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:ray_of_frost",
+    "cataclysm_spellbooks:cryopiercer",
+    "traveloptics:despair"
+  ],
+  "infernal_dragon_priest": [
+    "irons_spellbooks:dragon_breath",
+    "irons_spellbooks:flaming_strike",
+    "irons_spellbooks:fire_breath",
+    "cataclysm_spellbooks:incineration",
+    "cataclysm_spellbooks:infernal_strike",
+    "traveloptics:lava_bomb"
+  ],
+  "inferno_battlemage": [
+    "irons_spellbooks:magma_bomb",
+    "irons_spellbooks:flaming_barrage",
+    "irons_spellbooks:heat_surge",
+    "cataclysm_spellbooks:infernal_strike",
+    "cataclysm_spellbooks:incineration",
+    "irons_spellbooks:fireball",
+    "traveloptics:burning_judgment"
+  ],
+  "magispeller_legacy_sage": [
+    "ias_spellbooks:restorative_rain",
+    "ias_spellbooks:hellish_horde",
+    "ias_spellbooks:zoom_n_boom",
+    "ias_spellbooks:silken_breath"
+  ],
+  "storm_rapier": [
+    "irons_spellbooks:volt_strike",
+    "irons_spellbooks:electrocute",
+    "irons_spellbooks:chain_lightning"
+  ],
+  "thunder_dragon_priest": [
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:lightning_lance",
+    "irons_spellbooks:electrocute",
+    "irons_spellbooks:thunderstorm",
+    "traveloptics:em_pulse",
+    "traveloptics:rapid_laser"
+  ],
+  "wandering_spellblade": [
+    "irons_spellbooks:charge",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:echoing_strikes",
+    "traveloptics:sword_of_the_ancients"
+  ],
+  "abyssal_gnawer_mancer": [
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:abyssal_predator",
+    "cataclysm_spellbooks:depth_charge",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:void_rune",
+    "cataclysm_spellbooks:void_bulwark"
+  ],
+  "cinderwing_firelord": [
+    "irons_spellbooks:flaming_strike",
+    "traveloptics:meteor_storm",
+    "traveloptics:flames_reborn",
+    "traveloptics:lava_bomb",
+    "cataclysm_spellbooks:meteor_spew"
+  ],
+  "clawdian_rift_mancer": [
+    "cataclysm_spellbooks:conjure_clawdian",
+    "cataclysm_spellbooks:dimensional_rift",
+    "cataclysm_spellbooks:void_beam",
+    "cataclysm_spellbooks:abyssal_slash",
+    "cataclysm_spellbooks:tidal_grab"
+  ],
+  "far_future_technician": [
+    "cataclysm_spellbooks:surveillance_drone",
+    "cataclysm_spellbooks:construct_prowler",
+    "cataclysm_spellbooks:construct_watchers",
+    "cataclysm_spellbooks:emp_blast",
+    "cataclysm_spellbooks:lock_on",
+    "cataclysm_spellbooks:laserbolt",
+    "cataclysm_spellbooks:software_update",
+    "cataclysm_spellbooks:hardware_update"
+  ],
+  "forlorn_bloodmancer": [
+    "traveloptics:vigor_siphon",
+    "traveloptics:blood_howl",
+    "traveloptics:nocturnal_swarm"
+  ],
+  "maelstrom_sovereign": [
+    "traveloptics:aqua_missiles",
+    "traveloptics:bubble_spray",
+    "traveloptics:hydroshot",
+    "traveloptics:jet_steam",
+    "traveloptics:rainfall",
+    "traveloptics:flood_slash",
+    "traveloptics:coral_barrage",
+    "traveloptics:tsunami",
+    "traveloptics:overflow",
+    "traveloptics:floodgate"
+  ],
+  "rime_malice_sovereign": [
+    "cataclysm_spellbooks:conjure_thralls",
+    "cataclysm_spellbooks:cursed_rush",
+    "cataclysm_spellbooks:phantasmal_blade",
+    "cataclysm_spellbooks:forgone_rage",
+    "cataclysm_spellbooks:cryopiercer",
+    "cataclysm_spellbooks:malevolent_battlefield"
+  ],
+  "rlyeh_blast_prophet": [
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:void_bulwark",
+    "cataclysm_spellbooks:gravity_storm",
+    "cataclysm_spellbooks:gravitation_pull",
+    "cataclysm_spellbooks:void_beam",
+    "traveloptics:echo_of_the_abyss"
+  ],
+  "scorched_meteor_archon": [
+    "cataclysm_spellbooks:meteor_spew",
+    "traveloptics:meteor_storm",
+    "cataclysm_spellbooks:scorched_earth",
+    "cataclysm_spellbooks:piercing_bone",
+    "cataclysm_spellbooks:bone_storm"
+  ],
+  "sculk_warlock": [
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:sonic_boom",
+    "irons_spellbooks:planar_sight",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:dimensional_rift",
+    "traveloptics:echo_of_the_abyss"
+  ],
+  "sirocco_amethyst_hierophant": [
+    "cataclysm_spellbooks:amethyst_puncture",
+    "cataclysm_spellbooks:monolith_crash",
+    "cataclysm_spellbooks:desert_winds",
+    "cataclysm_spellbooks:sandstorm",
+    "cataclysm_spellbooks:conjure_amethyst_crab"
+  ],
+  "void_binder": [
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:black_hole",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption",
+    "traveloptics:blink",
+    "cataclysm_spellbooks:dimensional_rift",
+    "traveloptics:the_forgotten_beast"
+  ],
+  "void_obliterator_warlord": [
+    "cataclysm_spellbooks:void_rune",
+    "cataclysm_spellbooks:void_bulwark",
+    "cataclysm_spellbooks:gravity_storm",
+    "cataclysm_spellbooks:gravitation_pull",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption"
+  ],
+  "void_tome_archon": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:eternal_sentinel",
+    "traveloptics:vortex_punch",
+    "traveloptics:conjure_void_tomes",
+    "traveloptics:cursed_minefield",
+    "cataclysm_spellbooks:gravity_storm"
+  ],
+  "abyssal_gravity_guru": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:psychic_bolt",
+    "traveloptics:reversal",
+    "traveloptics:violent_skreech",
+    "traveloptics:vortex_punch"
+  ],
+  "abyssal_tempest_oracle": [
+    "traveloptics:aqua_missiles",
+    "traveloptics:the_howling_tempest",
+    "traveloptics:echo_of_the_abyss",
+    "traveloptics:vortex_of_the_deep",
+    "traveloptics:herald_of_acropolis",
+    "traveloptics:serpentide",
+    "traveloptics:tidal_grasp",
+    "traveloptics:skypiercer"
+  ],
+  "apex_abyss_predator": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:blackout",
+    "traveloptics:abyssal_blast",
+    "traveloptics:spectral_blink",
+    "traveloptics:the_forgotten_beast"
+  ],
+  "supernova_starbinder": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:blink",
+    "traveloptics:astral_sense",
+    "traveloptics:void_eruption",
+    "traveloptics:supernova",
+    "traveloptics:shear_of_the_stars"
+  ],
+  "tide_apprentice": [
+    "traveloptics:hydroshot",
+    "traveloptics:aqua_missiles",
+    "traveloptics:bubble_spray",
+    "traveloptics:rainfall"
+  ],
+  "eldritch_initiate": [
+    "irons_spellbooks:eldritch_blast",
+    "irons_spellbooks:magic_missile",
+    "irons_spellbooks:planar_sight",
+    "irons_spellbooks:abyssal_shroud"
+  ],
+  "abyssal_acolyte": [
+    "cataclysm_spellbooks:void_beam",
+    "cataclysm_spellbooks:abyssal_slash",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:void_rune"
+  ],
+  "scrap_technician": [
+    "cataclysm_spellbooks:laserbolt",
+    "cataclysm_spellbooks:lock_on",
+    "cataclysm_spellbooks:gear_shift",
+    "cataclysm_spellbooks:hardware_update"
+  ],
+  "reef_channeler": [
+    "traveloptics:aqua_missiles",
+    "traveloptics:hydroshot",
+    "traveloptics:bubble_spray",
+    "traveloptics:flood_slash",
+    "traveloptics:rainfall"
+  ],
+  "rain_scribe": [
+    "traveloptics:rainfall",
+    "traveloptics:jet_steam",
+    "traveloptics:tidal_grasp",
+    "traveloptics:coral_barrage",
+    "traveloptics:hydroshot"
+  ],
+  "void_spark_scholar": [
+    "irons_spellbooks:eldritch_blast",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:planar_sight",
+    "irons_spellbooks:shield",
+    "irons_spellbooks:teleport"
+  ],
+  "sculk_hexer": [
+    "irons_spellbooks:eldritch_blast",
+    "irons_spellbooks:sonic_boom",
+    "irons_spellbooks:abyssal_shroud",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:counterspell",
+    "irons_spellbooks:planar_sight"
+  ],
+  "tide_tear_warlock": [
+    "cataclysm_spellbooks:void_beam",
+    "cataclysm_spellbooks:void_rune",
+    "cataclysm_spellbooks:abyssal_slash",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:void_bulwark"
+  ],
+  "depth_rune_binder": [
+    "cataclysm_spellbooks:depth_charge",
+    "cataclysm_spellbooks:abyssal_predator",
+    "cataclysm_spellbooks:gravitation_pull",
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:tidal_grab"
+  ],
+  "laser_tinkerer": [
+    "cataclysm_spellbooks:laserbolt",
+    "cataclysm_spellbooks:lock_on",
+    "cataclysm_spellbooks:emp_blast",
+    "cataclysm_spellbooks:software_update",
+    "cataclysm_spellbooks:gear_shift"
+  ],
+  "drone_mechanic": [
+    "cataclysm_spellbooks:surveillance_drone",
+    "cataclysm_spellbooks:construct_watchers",
+    "cataclysm_spellbooks:reboot",
+    "cataclysm_spellbooks:flash_bang",
+    "cataclysm_spellbooks:hardware_update"
+  ],
+  "coral_barrage_magus": [
+    "traveloptics:aqua_missiles",
+    "traveloptics:bubble_spray",
+    "traveloptics:coral_barrage",
+    "traveloptics:tidal_grasp",
+    "traveloptics:overflow",
+    "traveloptics:flood_slash",
+    "traveloptics:tsunami"
+  ],
+  "floodslash_duelist": [
+    "traveloptics:flood_slash",
+    "traveloptics:hydroshot",
+    "traveloptics:rainfall",
+    "traveloptics:floodgate",
+    "traveloptics:tsunami",
+    "traveloptics:jet_steam"
+  ],
+  "planar_blast_sage": [
+    "irons_spellbooks:eldritch_blast",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:sonic_boom",
+    "irons_spellbooks:planar_sight",
+    "irons_spellbooks:abyssal_shroud",
+    "irons_spellbooks:counterspell"
+  ],
+  "miasma_occultist": [
+    "traveloptics:psychic_bolt",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption",
+    "traveloptics:reversal",
+    "traveloptics:blink"
+  ],
+  "abyssal_rune_mancer": [
+    "cataclysm_spellbooks:void_rune",
+    "cataclysm_spellbooks:void_bulwark",
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:gravitation_pull",
+    "cataclysm_spellbooks:depth_charge"
+  ],
+  "tentacle_lacerator": [
+    "cataclysm_spellbooks:void_beam",
+    "cataclysm_spellbooks:abyssal_slash",
+    "cataclysm_spellbooks:abyssal_predator",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:depth_charge",
+    "cataclysm_spellbooks:abyssal_blast"
+  ],
+  "construct_engineer": [
+    "cataclysm_spellbooks:construct_watchers",
+    "cataclysm_spellbooks:construct_prowler",
+    "cataclysm_spellbooks:surveillance_drone",
+    "cataclysm_spellbooks:rewire",
+    "cataclysm_spellbooks:hardware_update",
+    "cataclysm_spellbooks:software_update"
+  ],
+  "emp_artillerist": [
+    "cataclysm_spellbooks:laserbolt",
+    "cataclysm_spellbooks:emp_blast",
+    "cataclysm_spellbooks:lock_on",
+    "cataclysm_spellbooks:missile_launch",
+    "cataclysm_spellbooks:flash_bang",
+    "cataclysm_spellbooks:gear_shift"
+  ],
+  "assassin": [
+    "irons_spellbooks:invisibility",
+    "irons_spellbooks:shadow_slash",
+    "irons_spellbooks:evasion",
+    "irons_spellbooks:counterspell",
+    "traveloptics:reversal",
+    "traveloptics:psychic_bolt",
+    "cataclysm_spellbooks:dimensional_rift",
+    "ias_spellbooks:snack_attack"
+  ],
+  "gale_worshipper": [
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:lightning_lance",
+    "traveloptics:galena_shatter",
+    "irons_spellbooks:electrocute"
+  ],
+  "pixie_saboteur": [
+    "irons_spellbooks:invisibility",
+    "irons_spellbooks:teleport",
+    "irons_spellbooks:evasion"
+  ],
+  "ranah_dancing_blade": [
+    "irons_spellbooks:echoing_strikes",
+    "irons_spellbooks:evasion",
+    "traveloptics:gyro_slash",
+    "cataclysm_spellbooks:quick_strike"
+  ],
+  "crimson_reaper_acolyte": [
+    "traveloptics:blood_howl",
+    "traveloptics:vigor_siphon",
+    "irons_spellbooks:blood_slash",
+    "cataclysm_spellbooks:hemorrhaging_impact"
+  ],
+  "grave_sentinel_vigil": [
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "traveloptics:void_eruption",
+    "cataclysm_spellbooks:abyssal_slash"
+  ],
+  "maria_bloodstep": [
+    "traveloptics:blood_howl",
+    "traveloptics:vigor_siphon",
+    "irons_spellbooks:blood_slash",
+    "cataclysm_spellbooks:hemorrhaging_impact"
+  ],
+  "phantasm_rogue": [
+    "irons_spellbooks:invisibility",
+    "irons_spellbooks:blood_step",
+    "irons_spellbooks:shadow_slash",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "cataclysm_spellbooks:dimensional_rift",
+    "traveloptics:void_eruption"
+  ],
+  "soul_reaver": [
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:ray_of_siphoning",
+    "irons_spellbooks:shadow_slash",
+    "irons_spellbooks:abyssal_shroud",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "cataclysm_spellbooks:dimensional_rift",
+    "traveloptics:void_eruption"
+  ],
+  "velvet_cutpurse": [
+    "irons_spellbooks:echoing_strikes",
+    "irons_spellbooks:evasion",
+    "traveloptics:gyro_slash",
+    "cataclysm_spellbooks:quick_strike"
+  ],
+  "witch_hunter": [
+    "irons_spellbooks:counterspell",
+    "irons_spellbooks:evasion",
+    "irons_spellbooks:invisibility",
+    "irons_spellbooks:slow",
+    "traveloptics:astral_sense",
+    "traveloptics:psychic_bolt",
+    "traveloptics:reversal",
+    "cataclysm_spellbooks:dimensional_rift"
+  ],
+  "soul_duelist": [
+    "irons_spellbooks:ray_of_siphoning",
+    "irons_spellbooks:devour",
+    "irons_spellbooks:heartstop",
+    "traveloptics:shadowed_miasma",
+    "traveloptics:orbital_void",
+    "cataclysm_spellbooks:dimensional_rift",
+    "traveloptics:void_eruption"
+  ],
+  "voidglass_cutpurse": [
+    "irons_spellbooks:evasion",
+    "irons_spellbooks:invisibility",
+    "irons_spellbooks:blood_step",
+    "traveloptics:spectral_blink",
+    "cataclysm_spellbooks:dimensional_rift"
+  ],
+  "infernal_shadowfire_assassin": [
+    "cataclysm_spellbooks:hellish_blade",
+    "irons_spellbooks:raise_hell",
+    "irons_spellbooks:evasion",
+    "irons_spellbooks:invisibility",
+    "irons_spellbooks:blood_step",
+    "cataclysm_spellbooks:cursed_rush",
+    "cataclysm_spellbooks:infernal_strike",
+    "traveloptics:burning_judgment"
+  ],
+  "somake_ember_spark_reader": [
+    "somakespells:fire_blast",
+    "somakespells:combustion",
+    "somakespells:fire_orbs",
+    "somakespells:eruption"
+  ],
+  "somake_storm_pulse_initiate": [
+    "somakespells:lightning_spark",
+    "somakespells:lightning_ball",
+    "somakespells:lightning_spear",
+    "somakespells:lightning_strike"
+  ],
+  "somake_bloodmark_apprentice": [
+    "somakespells:blood_cut",
+    "somakespells:bloodmark",
+    "somakespells:blood_rush",
+    "irons_spellbooks:blood_slash"
+  ],
+  "somake_dawnlit_acolyte": [
+    "somakespells:blessing",
+    "somakespells:blessed_connection",
+    "somakespells:guardian_connection",
+    "irons_spellbooks:healing_circle"
+  ],
+  "somake_void_corruption_neophyte": [
+    "somakespells:ender_corruption",
+    "somakespells:cursed_connection",
+    "irons_spellbooks:teleport",
+    "irons_spellbooks:black_hole"
+  ],
+  "somake_verdant_sprout_sage": [
+    "somakespells:overgrowth",
+    "somakespells:earthbound",
+    "somakespells:ram_tchum",
+    "irons_spellbooks:root"
+  ],
+  "somake_fang_invoker_novice": [
+    "somakespells:evocation_fortitude",
+    "somakespells:damned_demomans",
+    "irons_spellbooks:fang_strike",
+    "irons_spellbooks:fang_ward"
+  ],
+  "somake_frostvein_apprentice": [
+    "somakespells:permafrost",
+    "irons_spellbooks:ray_of_frost",
+    "irons_spellbooks:ice_spikes",
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:ice_tomb"
+  ],
+  "somake_overgrowth_herbalist": [
+    "somakespells:overgrowth",
+    "somakespells:earthbound",
+    "somakespells:ram_tchum",
+    "irons_spellbooks:root",
+    "irons_spellbooks:poison_arrow"
+  ],
+  "somake_vineheart_mender": [
+    "somakespells:earthbound",
+    "somakespells:ram_tchum",
+    "irons_spellbooks:root",
+    "irons_spellbooks:poison_arrow",
+    "irons_spellbooks:firefly_swarm"
+  ],
+  "somake_evoker_fortitude_scribe": [
+    "somakespells:evocation_fortitude",
+    "somakespells:damned_demomans",
+    "irons_spellbooks:fang_strike",
+    "irons_spellbooks:fang_ward",
+    "irons_spellbooks:summon_vex"
+  ],
+  "somake_crimson_bloodletter": [
+    "somakespells:bloodmark",
+    "somakespells:blood_rush",
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:blood_needles",
+    "irons_spellbooks:ray_of_siphoning"
+  ],
+  "somake_ceraunus_sparkcaller": [
+    "somakespells:lightning_spark",
+    "somakespells:lightning_ball",
+    "somakespells:lightning_spear",
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:thunderstorm"
+  ],
+  "somake_permafrost_channeler": [
+    "somakespells:permafrost",
+    "irons_spellbooks:ray_of_frost",
+    "irons_spellbooks:ice_spikes",
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:ice_tomb",
+    "irons_spellbooks:cone_of_cold"
+  ],
+  "somake_glacial_serpent_adept": [
+    "irons_spellbooks:ray_of_frost",
+    "irons_spellbooks:ice_spikes",
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:ice_tomb",
+    "irons_spellbooks:cone_of_cold",
+    "irons_spellbooks:frostbite"
+  ],
+  "somake_wildroot_warden": [
+    "somakespells:ram_tchum",
+    "irons_spellbooks:root",
+    "irons_spellbooks:poison_arrow",
+    "irons_spellbooks:firefly_swarm",
+    "cataclysm_spellbooks:desert_winds",
+    "cataclysm_spellbooks:sandstorm"
+  ],
+  "somake_phantom_invoker": [
+    "somakespells:damned_demomans",
+    "irons_spellbooks:fang_strike",
+    "irons_spellbooks:fang_ward",
+    "irons_spellbooks:summon_vex",
+    "irons_spellbooks:summon_swords",
+    "traveloptics:sword_of_the_ancients"
+  ],
+  "somake_sanguine_markbinder": [
+    "somakespells:blood_cut",
+    "somakespells:bloodmark",
+    "somakespells:blood_rush",
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:blood_needles",
+    "irons_spellbooks:ray_of_siphoning"
+  ],
+  "somake_crimson_rush_duelist": [
+    "somakespells:blood_rush",
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:blood_needles",
+    "irons_spellbooks:ray_of_siphoning",
+    "irons_spellbooks:heartstop",
+    "somakespells:blood_cut"
+  ],
+  "somake_thundercloud_savant": [
+    "somakespells:lightning_spear",
+    "somakespells:lightning_strike",
+    "somakespells:lightning_cut",
+    "somakespells:lightning_lash",
+    "somakespells:ceraunus_dash",
+    "somakespells:ceraunus_grasp"
+  ],
+  "somake_dawn_guardian_sage": [
+    "somakespells:blessed_connection",
+    "somakespells:guardian_connection",
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:cleanse",
+    "irons_spellbooks:divine_smite"
+  ],
+  "somake_sanguine_testament_archon": [
+    "somakespells:blood_cut",
+    "somakespells:bloodmark",
+    "somakespells:blood_rush",
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:blood_needles",
+    "irons_spellbooks:ray_of_siphoning",
+    "irons_spellbooks:heartstop"
+  ],
+  "somake_cursed_blood_connectionist": [
+    "somakespells:blood_rush",
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:blood_needles",
+    "irons_spellbooks:ray_of_siphoning",
+    "irons_spellbooks:heartstop",
+    "somakespells:blood_cut",
+    "somakespells:bloodmark"
+  ],
+  "somake_voidbound_reaper": [
+    "somakespells:ender_corruption",
+    "somakespells:cursed_connection",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:black_hole",
+    "irons_spellbooks:teleport",
+    "cataclysm_spellbooks:void_rune",
+    "cataclysm_spellbooks:void_bulwark"
+  ],
+  "somake_ender_corruption_archon": [
+    "somakespells:ender_corruption",
+    "somakespells:cursed_connection",
+    "irons_spellbooks:teleport",
+    "irons_spellbooks:black_hole",
+    "cataclysm_spellbooks:void_rune",
+    "cataclysm_spellbooks:void_bulwark",
+    "cataclysm_spellbooks:dimensional_rift"
+  ],
+  "somake_guardian_gospel_warden": [
+    "somakespells:guardian_connection",
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:cleanse",
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:sunbeam",
+    "irons_spellbooks:greater_heal"
+  ],
+  "somake_royal_invoker_canon": [
+    "somakespells:evocation_fortitude",
+    "somakespells:damned_demomans",
+    "irons_spellbooks:fang_strike",
+    "irons_spellbooks:fang_ward",
+    "irons_spellbooks:summon_vex",
+    "irons_spellbooks:summon_swords",
+    "traveloptics:sword_of_the_ancients"
+  ],
+  "somake_verdant_overgrowth_archon": [
+    "somakespells:overgrowth",
+    "somakespells:earthbound",
+    "somakespells:ram_tchum",
+    "irons_spellbooks:root",
+    "irons_spellbooks:poison_arrow",
+    "irons_spellbooks:firefly_swarm",
+    "cataclysm_spellbooks:desert_winds"
+  ],
+  "somake_starless_gambit_warlock": [
+    "somakespells:eldritch_gambit",
+    "somakespells:slumber_melody",
+    "somakespells:reverberation",
+    "somakespells:resonant_pulse",
+    "irons_spellbooks:planar_sight",
+    "somakespells:chain_connection",
+    "irons_spellbooks:eldritch_blast"
+  ],
+  "somake_abyssium_orb_archon": [
+    "somakespells:abyssal_burn",
+    "somakespells:abyssal_orbs",
+    "somakespells:cursed_connection",
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:gravitation_pull",
+    "cataclysm_spellbooks:depth_charge"
+  ],
+  "somake_axiomatic_core_engineer": [
+    "somakespells:chain_connection",
+    "somakespells:resonant_pulse",
+    "cataclysm_spellbooks:laserbolt",
+    "cataclysm_spellbooks:lock_on",
+    "cataclysm_spellbooks:emp_blast",
+    "cataclysm_spellbooks:software_update",
+    "cataclysm_spellbooks:hardware_update"
+  ],
+  "somake_tidebound_serpent_archon": [
+    "somakespells:water_ball",
+    "somakespells:water_spear",
+    "somakespells:water_control",
+    "somakespells:hydro_slash",
+    "somakespells:sea_serpent",
+    "somakespells:sea_serpent_jet",
+    "somakespells:submerge"
+  ],
+  "somake_storm_scripture_tempest": [
+    "somakespells:lightning_cut",
+    "somakespells:lightning_lash",
+    "somakespells:ceraunus_dash",
+    "somakespells:ceraunus_grasp",
+    "somakespells:lightning_swarm",
+    "somakespells:thunder_cloud",
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:electrocute",
+    "somakespells:lightning_field"
+  ],
+  "somake_dawnlit_seraph_sage": [
+    "somakespells:blessing",
+    "somakespells:blessed_connection",
+    "somakespells:guardian_connection",
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:cleanse",
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:sunbeam",
+    "irons_spellbooks:greater_heal"
+  ],
+  "somake_abyssium_apocalypse_oracle": [
+    "somakespells:abyssal_burn",
+    "somakespells:abyssal_orbs",
+    "somakespells:cursed_connection",
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:gravitation_pull",
+    "cataclysm_spellbooks:depth_charge",
+    "cataclysm_spellbooks:gravity_storm",
+    "cataclysm_spellbooks:abyssal_predator"
+  ],
+  "somake_abyssal_orb_sovereign": [
+    "somakespells:cursed_connection",
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:gravitation_pull",
+    "cataclysm_spellbooks:depth_charge",
+    "cataclysm_spellbooks:gravity_storm",
+    "cataclysm_spellbooks:abyssal_predator",
+    "somakespells:abyssal_burn",
+    "somakespells:abyssal_orbs"
+  ],
+  "somake_starless_horror_archon": [
+    "somakespells:eldritch_gambit",
+    "somakespells:slumber_melody",
+    "somakespells:reverberation",
+    "somakespells:resonant_pulse",
+    "irons_spellbooks:planar_sight",
+    "somakespells:chain_connection",
+    "irons_spellbooks:eldritch_blast",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:sonic_boom"
+  ],
+  "somake_sculkborne_omenlord": [
+    "somakespells:reverberation",
+    "somakespells:resonant_pulse",
+    "irons_spellbooks:planar_sight",
+    "somakespells:chain_connection",
+    "irons_spellbooks:eldritch_blast",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:sonic_boom",
+    "somakespells:eldritch_gambit",
+    "somakespells:slumber_melody"
+  ],
+  "somake_infernal_apocalypse_lord": [
+    "somakespells:fire_blast",
+    "somakespells:combustion",
+    "somakespells:fire_orbs",
+    "somakespells:eruption",
+    "somakespells:firestorm_vortex",
+    "somakespells:ignis_shield",
+    "somakespells:incinerator_slash",
+    "somakespells:apocalyptic_burst",
+    "irons_spellbooks:fireball",
+    "irons_spellbooks:magma_bomb"
+  ],
+  "somake_frostvein_absolute_zero": [
+    "somakespells:permafrost",
+    "irons_spellbooks:ray_of_frost",
+    "irons_spellbooks:ice_spikes",
+    "irons_spellbooks:frostwave",
+    "irons_spellbooks:ice_tomb",
+    "irons_spellbooks:cone_of_cold",
+    "irons_spellbooks:frostbite",
+    "irons_spellbooks:ice_block"
+  ],
+  "somake_ceraunus_thunder_emperor": [
+    "somakespells:lightning_cut",
+    "somakespells:lightning_lash",
+    "somakespells:ceraunus_dash",
+    "somakespells:ceraunus_grasp",
+    "somakespells:lightning_swarm",
+    "somakespells:thunder_cloud",
+    "irons_spellbooks:chain_lightning",
+    "irons_spellbooks:electrocute",
+    "somakespells:lightning_spark",
+    "somakespells:lightning_ball"
+  ],
+  "somake_sanguine_crimson_seraph": [
+    "somakespells:blood_cut",
+    "somakespells:bloodmark",
+    "somakespells:blood_rush",
+    "irons_spellbooks:blood_slash",
+    "irons_spellbooks:blood_needles",
+    "irons_spellbooks:ray_of_siphoning",
+    "irons_spellbooks:heartstop"
+  ],
+  "somake_dawnlit_solar_archangel": [
+    "somakespells:blessing",
+    "somakespells:blessed_connection",
+    "somakespells:guardian_connection",
+    "irons_spellbooks:healing_circle",
+    "irons_spellbooks:fortify",
+    "irons_spellbooks:cleanse",
+    "irons_spellbooks:divine_smite",
+    "irons_spellbooks:sunbeam",
+    "irons_spellbooks:greater_heal"
+  ],
+  "somake_voidbound_eclipse_reaper": [
+    "somakespells:ender_corruption",
+    "somakespells:cursed_connection",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:black_hole",
+    "irons_spellbooks:teleport",
+    "cataclysm_spellbooks:void_rune",
+    "cataclysm_spellbooks:void_bulwark",
+    "cataclysm_spellbooks:dimensional_rift",
+    "traveloptics:the_forgotten_beast",
+    "traveloptics:void_eruption"
+  ],
+  "somake_verdant_worldroot_titan": [
+    "somakespells:overgrowth",
+    "somakespells:earthbound",
+    "somakespells:ram_tchum",
+    "irons_spellbooks:root",
+    "irons_spellbooks:poison_arrow",
+    "irons_spellbooks:firefly_swarm",
+    "cataclysm_spellbooks:desert_winds",
+    "cataclysm_spellbooks:sandstorm",
+    "traveloptics:primal_pack",
+    "traveloptics:primordial_steed"
+  ],
+  "somake_invoker_canon_emperor": [
+    "somakespells:evocation_fortitude",
+    "somakespells:damned_demomans",
+    "irons_spellbooks:fang_strike",
+    "irons_spellbooks:fang_ward",
+    "irons_spellbooks:summon_vex",
+    "irons_spellbooks:summon_swords",
+    "traveloptics:sword_of_the_ancients",
+    "cataclysm_spellbooks:conjure_koboldiator"
+  ],
+  "somake_tidebound_ocean_emperor": [
+    "somakespells:water_ball",
+    "somakespells:water_spear",
+    "somakespells:water_control",
+    "somakespells:hydro_slash",
+    "somakespells:sea_serpent",
+    "somakespells:sea_serpent_jet",
+    "somakespells:submerge",
+    "traveloptics:hydroshot",
+    "traveloptics:aqua_missiles",
+    "traveloptics:rainfall"
+  ],
+  "somake_starless_sculk_moon": [
+    "somakespells:eldritch_gambit",
+    "somakespells:slumber_melody",
+    "somakespells:reverberation",
+    "somakespells:resonant_pulse",
+    "irons_spellbooks:planar_sight",
+    "somakespells:chain_connection",
+    "irons_spellbooks:eldritch_blast",
+    "irons_spellbooks:sculk_tentacles",
+    "irons_spellbooks:sonic_boom",
+    "traveloptics:the_forgotten_beast"
+  ],
+  "somake_abyssium_kraken_overlord": [
+    "somakespells:abyssal_burn",
+    "somakespells:abyssal_orbs",
+    "somakespells:cursed_connection",
+    "cataclysm_spellbooks:abyssal_blast",
+    "cataclysm_spellbooks:tidal_grab",
+    "cataclysm_spellbooks:gravitation_pull",
+    "cataclysm_spellbooks:depth_charge",
+    "cataclysm_spellbooks:gravity_storm",
+    "cataclysm_spellbooks:abyssal_predator"
+  ],
+  "somake_axiomatic_orbital_overseer": [
+    "cataclysm_spellbooks:overcharged",
+    "cataclysm_spellbooks:intrusion_prevention_system",
+    "somakespells:chain_connection",
+    "somakespells:resonant_pulse",
+    "cataclysm_spellbooks:laserbolt",
+    "cataclysm_spellbooks:lock_on",
+    "cataclysm_spellbooks:emp_blast",
+    "cataclysm_spellbooks:software_update",
+    "cataclysm_spellbooks:hardware_update",
+    "cataclysm_spellbooks:atomic_laser"
+  ]
+}

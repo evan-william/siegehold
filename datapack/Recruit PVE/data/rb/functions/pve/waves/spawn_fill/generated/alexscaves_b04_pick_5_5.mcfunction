@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:gummy_bear ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEAlexcaves","PVEReferenceNew"],CustomName:'{"text":"Gummy Bear","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+function rb:pve/tools/get_reference_armory_box_compact

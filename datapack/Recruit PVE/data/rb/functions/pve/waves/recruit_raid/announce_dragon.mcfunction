@@ -1,0 +1,2 @@
+title @a subtitle [{"text":"Recruit raid: ","color":"gray"},{"text":"Wyrmforged Covenant","color":"dark_red","bold":true},{"text":" - dragonsteel banners descend","color":"gray"}]
+tellraw @a [{"text":"[Raiding Party] ","color":"gold","bold":true},{"text":"Wyrmforged Covenant","color":"red","bold":true},{"text":" - dragon scale troops, priest-fire, and dragonsteel elites are marching on the gate. Raid cap is ","color":"gray"},{"score":{"name":"#RecruitRaidCap","objective":"PVE"},"color":"gold","bold":true},{"text":" recruits.","color":"gray"}]

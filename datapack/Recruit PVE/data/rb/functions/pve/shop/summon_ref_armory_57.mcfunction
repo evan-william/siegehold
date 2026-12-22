@@ -1,0 +1,2 @@
+execute at @s align xz positioned ~0.5 ~ ~0.5 run summon villager ~ ~ ~ {Tags:["PVEShopNPC","PVERefArmory57"],CustomName:'{"text":"Slavic Heavy Weapons","color":"dark_red","bold":true}',CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,VillagerData:{profession:"minecraft:weaponsmith",level:5,type:"minecraft:taiga"},Offers:{Recipes:[{rewardExp:0b,maxUses:9999999,buy:{id:"minecraft:emerald",Count:42b},sell:{id:"slavicarmory:steel_rus_axe",Count:1b}}]}}
+kill @s

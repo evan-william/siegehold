@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon illageandspillage:imp ~ ~ ~ {Tags:["PVEEnemy","PVEFlying","PVEIllageSpillage","PVEReferenceNew"],PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:neocrorines ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEUndeadRevamped"],CustomName:'{"text":"Necroth","color":"dark_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

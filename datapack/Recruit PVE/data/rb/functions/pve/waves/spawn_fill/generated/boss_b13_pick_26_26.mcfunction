@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon illagerrevolutionmod:soul_sage ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEIllagerRevolution","PVERanged","PVEBoss","PVERare"],CustomName:'{"text":"Soul Sage","color":"dark_purple","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}

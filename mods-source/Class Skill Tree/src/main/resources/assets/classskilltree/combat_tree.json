@@ -1,0 +1,589 @@
+{
+  "warrior_last_stand_passive": {
+    "cooldowns": [
+      "CST_cd_last_stand"
+    ],
+    "counters": [],
+    "active": 160
+  },
+  "warrior_banner_of_last_war_passive": {
+    "cooldowns": [
+      "CST_cd_banner_of_last_war"
+    ],
+    "counters": [],
+    "active": 500
+  },
+  "warrior_wardens_revenge_passive": {
+    "cooldowns": [],
+    "counters": [
+      "CSTWardenHits",
+      "CSTWardenReady"
+    ],
+    "active": 1
+  },
+  "warrior_shield_crush_passive": {
+    "cooldowns": [],
+    "counters": [],
+    "active": 1
+  },
+  "warrior_golem_slam_passive": {
+    "cooldowns": [],
+    "counters": [
+      "CSTGolemSlam"
+    ],
+    "active": 1
+  },
+  "warrior_blazing_lion_passive": {
+    "cooldowns": [
+      "CST_cd_blazing_lion"
+    ],
+    "counters": [
+      "CSTBlazingLionHits"
+    ],
+    "active": 100
+  },
+  "warrior_golems_vow_passive": {
+    "cooldowns": [
+      "CST_cd_golems_vow"
+    ],
+    "counters": [
+      "CSTGolemsVowHits"
+    ],
+    "active": 160
+  },
+  "warrior_mountain_blood_passive": {
+    "cooldowns": [
+      "CST_cd_mountain_blood"
+    ],
+    "counters": [
+      "CSTMountainBloodStacks"
+    ],
+    "active": 100
+  },
+  "warrior_heaven_splitter_passive": {
+    "cooldowns": [
+      "CST_cd_heaven_splitter"
+    ],
+    "counters": [
+      "CSTHeavenSplitterHits"
+    ],
+    "active": 44
+  },
+  "warrior_castle_rook_passive": {
+    "cooldowns": [
+      "CST_cd_castle_rook"
+    ],
+    "counters": [],
+    "active": 180
+  },
+  "warrior_kingdom_emperor_passive": {
+    "cooldowns": [
+      "CST_cd_kingdom_emperor"
+    ],
+    "counters": [],
+    "active": 600
+  },
+  "warrior_kingbreaker_duel_passive": {
+    "cooldowns": [
+      "CST_cd_kingbreaker_duel"
+    ],
+    "counters": [],
+    "active": 300
+  },
+  "warrior_blade_colossus_passive": {
+    "cooldowns": [
+      "CST_cd_blade_colossus"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "warrior_ice_field_passive": {
+    "cooldowns": [
+      "CST_cd_ice_field"
+    ],
+    "counters": [],
+    "active": 300
+  },
+  "warrior_hell_passive": {
+    "cooldowns": [
+      "CST_cd_hell"
+    ],
+    "counters": [],
+    "active": 300
+  },
+  "warrior_frost_monarch_passive": {
+    "cooldowns": [
+      "CST_cd_frost_monarch"
+    ],
+    "counters": [
+      "CSTFrostMonarchHits"
+    ],
+    "active": 300
+  },
+  "warrior_general_quake_passive": {
+    "cooldowns": [
+      "CST_cd_general_quake"
+    ],
+    "counters": [
+      "CSTGeneralQuakeHits"
+    ],
+    "active": 200
+  },
+  "warrior_musou_no_hitotachi_passive": {
+    "cooldowns": [
+      "CST_cd_musou_no_hitotachi"
+    ],
+    "counters": [
+      "CSTMusouHits"
+    ],
+    "active": 240
+  },
+  "archer_supershot_passive": {
+    "cooldowns": [],
+    "counters": [
+      "CSTSuperShot"
+    ],
+    "active": 1
+  },
+  "archer_volley_rhythm_passive": {
+    "cooldowns": [],
+    "counters": [
+      "CSTVolleyRhythm"
+    ],
+    "active": 1
+  },
+  "archer_windstring_passive": {
+    "cooldowns": [],
+    "counters": [
+      "CSTWindstringStacks"
+    ],
+    "active": 1
+  },
+  "archer_trappers_snare_passive": {
+    "cooldowns": [
+      "CST_cd_trap_snare"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "archer_skirmisher_step_passive": {
+    "cooldowns": [
+      "CST_cd_skirmisher"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "archer_stormbow_charge_passive": {
+    "cooldowns": [],
+    "counters": [],
+    "active": 1
+  },
+  "archer_needle_rain_passive": {
+    "cooldowns": [],
+    "counters": [],
+    "active": 1
+  },
+  "archer_magic_archer_passive": {
+    "cooldowns": [],
+    "counters": [
+      "CSTMagicArcher"
+    ],
+    "active": 1
+  },
+  "archer_scatter_finish_passive": {
+    "cooldowns": [],
+    "counters": [],
+    "active": 1
+  },
+  "archer_fire_work_show_passive": {
+    "cooldowns": [
+      "CST_cd_fire_work_show"
+    ],
+    "counters": [
+      "CSTFireWorkShowHits"
+    ],
+    "active": 170
+  },
+  "archer_constellation_hunt_passive": {
+    "cooldowns": [
+      "CST_cd_constellation_hunt"
+    ],
+    "counters": [],
+    "active": 1200
+  },
+  "archer_arrow_domain_passive": {
+    "cooldowns": [
+      "CST_cd_arrow_domain"
+    ],
+    "counters": [],
+    "active": 300
+  },
+  "archer_heavenly_pin_passive": {
+    "cooldowns": [
+      "CST_cd_heavenly_pin"
+    ],
+    "counters": [],
+    "active": 80
+  },
+  "archer_royal_formation_passive": {
+    "cooldowns": [
+      "CST_cd_royal_formation"
+    ],
+    "counters": [
+      "CSTRoyalFormationHits"
+    ],
+    "active": 300
+  },
+  "archer_arrow_cloud_passive": {
+    "cooldowns": [
+      "CST_cd_arrow_cloud"
+    ],
+    "counters": [],
+    "active": 540
+  },
+  "mage_pyroclast_overload_passive": {
+    "cooldowns": [
+      "CST_cd_pyroclast"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "mage_cryo_lock_passive": {
+    "cooldowns": [
+      "CST_cd_cryo_lock"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "mage_storm_conduit_passive": {
+    "cooldowns": [
+      "CST_cd_storm_conduit"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "mage_blood_pact_passive": {
+    "cooldowns": [
+      "CST_cd_blood_pact"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "mage_holy_pulse_passive": {
+    "cooldowns": [],
+    "counters": [
+      "CSTHolyPulse"
+    ],
+    "active": 1
+  },
+  "mage_void_echo_passive": {
+    "cooldowns": [],
+    "counters": [],
+    "active": 1
+  },
+  "mage_arcane_surge_passive": {
+    "cooldowns": [
+      "CST_cd_arcane_surge_release"
+    ],
+    "counters": [
+      "CSTArcaneSurgeStacks"
+    ],
+    "active": 1
+  },
+  "mage_mana_well_passive": {
+    "cooldowns": [
+      "CST_cd_mana_well"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "mage_spellguard_passive": {
+    "cooldowns": [
+      "CST_cd_spellguard"
+    ],
+    "counters": [],
+    "active": 240
+  },
+  "mage_meteor_memory_passive": {
+    "cooldowns": [
+      "CST_cd_meteor_memory"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "mage_radiant_ward_passive": {
+    "cooldowns": [
+      "CST_cd_radiant_ward"
+    ],
+    "counters": [],
+    "active": 600
+  },
+  "mage_chrono_reversal_passive": {
+    "cooldowns": [
+      "CST_cd_chrono_reversal"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "mage_mana_implosion_passive": {
+    "cooldowns": [
+      "CST_cd_mana_implosion"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "mage_phoenix_master_passive": {
+    "cooldowns": [
+      "CST_cd_phoenix_master"
+    ],
+    "counters": [
+      "CSTPhoenixFireCasts"
+    ],
+    "active": 145
+  },
+  "mage_dire_wolf_passive": {
+    "cooldowns": [
+      "CST_cd_dire_wolf"
+    ],
+    "counters": [
+      "CSTDireWolfLightningCasts"
+    ],
+    "active": 145
+  },
+  "mage_frost_leviathan_passive": {
+    "cooldowns": [
+      "CST_cd_frost_leviathan"
+    ],
+    "counters": [
+      "CSTFrostLeviathanIceCasts"
+    ],
+    "active": 1
+  },
+  "mage_crimson_seraph_passive": {
+    "cooldowns": [
+      "CST_cd_crimson_seraph"
+    ],
+    "counters": [
+      "CSTCrimsonSeraphBloodCasts"
+    ],
+    "active": 1
+  },
+  "mage_solar_archangel_passive": {
+    "cooldowns": [
+      "CST_cd_solar_archangel"
+    ],
+    "counters": [
+      "CSTSolarArchangelHolyCasts"
+    ],
+    "active": 1
+  },
+  "mage_void_reaper_passive": {
+    "cooldowns": [
+      "CST_cd_void_reaper"
+    ],
+    "counters": [
+      "CSTVoidReaperEnderCasts"
+    ],
+    "active": 1
+  },
+  "mage_worldroot_titan_passive": {
+    "cooldowns": [
+      "CST_cd_worldroot_titan"
+    ],
+    "counters": [
+      "CSTWorldrootTitanNatureCasts"
+    ],
+    "active": 1
+  },
+  "mage_royal_evoker_court_passive": {
+    "cooldowns": [
+      "CST_cd_royal_evoker_court"
+    ],
+    "counters": [
+      "CSTRoyalEvokerCourtCasts"
+    ],
+    "active": 1
+  },
+  "mage_ocean_emperor_passive": {
+    "cooldowns": [
+      "CST_cd_ocean_emperor"
+    ],
+    "counters": [
+      "CSTOceanEmperorAquaCasts"
+    ],
+    "active": 1
+  },
+  "mage_sculk_moon_horror_passive": {
+    "cooldowns": [
+      "CST_cd_sculk_moon_horror"
+    ],
+    "counters": [
+      "CSTSculkMoonHorrorCasts"
+    ],
+    "active": 1
+  },
+  "mage_abyss_kraken_passive": {
+    "cooldowns": [
+      "CST_cd_abyss_kraken"
+    ],
+    "counters": [
+      "CSTAbyssKrakenCasts"
+    ],
+    "active": 1
+  },
+  "mage_orbital_cannon_passive": {
+    "cooldowns": [
+      "CST_cd_orbital_cannon"
+    ],
+    "counters": [
+      "CSTOrbitalCannonCasts"
+    ],
+    "active": 1
+  },
+  "mage_grimoire_aegis_passive": {
+    "cooldowns": [
+      "CST_cd_grimoire_aegis"
+    ],
+    "counters": [],
+    "active": 600
+  },
+  "mage_grand_archivum_passive": {
+    "cooldowns": [
+      "CST_cd_grand_archivum"
+    ],
+    "counters": [],
+    "active": 600
+  },
+  "rogue_smoke_veil_passive": {
+    "cooldowns": [
+      "CST_cd_smoke_veil"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "rogue_saboteurs_mark_passive": {
+    "cooldowns": [
+      "CST_cd_saboteurs_mark"
+    ],
+    "counters": [],
+    "active": 400
+  },
+  "rogue_specter_recall_passive": {
+    "cooldowns": [
+      "CST_cd_specter_recall"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "rogue_final_whisper_passive": {
+    "cooldowns": [
+      "CST_cd_final_whisper"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "rogue_evasive_dodge_passive": {
+    "cooldowns": [
+      "CST_cd_evasive_dodge"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "rogue_kill_all_at_once_passive": {
+    "cooldowns": [
+      "CST_cd_kill_all_at_once"
+    ],
+    "counters": [],
+    "active": 100
+  },
+  "rogue_executor_passive": {
+    "cooldowns": [
+      "CST_cd_executor"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "rogue_pirate_armada_passive": {
+    "cooldowns": [
+      "CST_cd_pirate_armada"
+    ],
+    "counters": [
+      "CSTPirateArmadaHits"
+    ],
+    "active": 75
+  },
+  "rogue_pirates_graveyard_passive": {
+    "cooldowns": [
+      "CST_cd_pirates_graveyard"
+    ],
+    "counters": [],
+    "active": 600
+  },
+  "rogue_afterimage_massacre_passive": {
+    "cooldowns": [
+      "CST_cd_afterimage_massacre"
+    ],
+    "counters": [],
+    "active": 200
+  },
+  "rogue_kill_contract_passive": {
+    "cooldowns": [
+      "CST_cd_kill_contract"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "rogue_dazzling_cut_passive": {
+    "cooldowns": [
+      "CST_cd_dazzling_cut"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "rogue_thorned_rose_passive": {
+    "cooldowns": [
+      "CST_cd_thorned_rose"
+    ],
+    "counters": [
+      "CSTThornedRoseHits"
+    ],
+    "active": 36
+  },
+  "rogue_shadow_theatre_passive": {
+    "cooldowns": [
+      "CST_cd_shadow_theatre"
+    ],
+    "counters": [],
+    "active": 360
+  },
+  "rogue_time_freeze_passive": {
+    "cooldowns": [
+      "CST_cd_time_freeze"
+    ],
+    "counters": [],
+    "active": 300
+  },
+  "rogue_ninjutsu_passive": {
+    "cooldowns": [
+      "CST_cd_ninjutsu"
+    ],
+    "counters": [],
+    "active": 400
+  },
+  "rogue_mirror_self_passive": {
+    "cooldowns": [
+      "CST_cd_mirror_self"
+    ],
+    "counters": [],
+    "active": 1
+  },
+  "rogue_thunder_bite_passive": {
+    "cooldowns": [
+      "CST_cd_thunder_bite"
+    ],
+    "counters": [
+      "CSTThunderBiteHits"
+    ],
+    "active": 1
+  }
+}

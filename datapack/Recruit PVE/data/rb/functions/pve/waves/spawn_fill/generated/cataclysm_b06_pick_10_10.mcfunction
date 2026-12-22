@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:ignited_revenant ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVECataclysmCore","PVEReferenceNew"],CustomName:'{"text":"Ignited Revenant","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

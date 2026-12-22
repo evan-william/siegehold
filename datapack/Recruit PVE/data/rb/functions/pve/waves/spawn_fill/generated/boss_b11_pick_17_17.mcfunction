@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon samurai_dynasty:onibi ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEDynasty","PVEBoss","PVERare"],CustomName:'{"text":"Onibi","color":"red","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}

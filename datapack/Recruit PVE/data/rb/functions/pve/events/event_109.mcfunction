@@ -1,0 +1,26 @@
+# RB_EVENT_SCALE_V2
+title @a times 5 60 15
+title @a title {"text":"DIRE HOUND PACK","color":"dark_gray","bold":true}
+title @a subtitle {"text":"Hounds tear into one army's flank.","color":"gray"}
+tellraw @a [{"text":"[Random Event] ","color":"dark_gray"},{"text":"DIRE HOUND PACK","color":"dark_gray","bold":true},{"text":" - Hounds tear into one army's flank.","color":"gray"}]
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:dire_hound_leader ~7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],CustomName:'{"text":"Dire Hound Alpha","color":"dark_gray","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~2 ~ ~2 run summon born_in_chaos_v1:dire_hound_leader ~7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],CustomName:'{"text":"Dire Hound Alpha","color":"dark_gray","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-2 ~ ~2 run summon born_in_chaos_v1:dire_hound_leader ~7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],CustomName:'{"text":"Dire Hound Alpha","color":"dark_gray","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:dread_hound ~-7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~2 ~ ~-2 run summon born_in_chaos_v1:dread_hound ~-7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-2 ~ ~-2 run summon born_in_chaos_v1:dread_hound ~-7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:dread_hound ~0 ~ ~7 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~4 ~ ~0 run summon born_in_chaos_v1:dread_hound ~0 ~ ~7 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-4 ~ ~0 run summon born_in_chaos_v1:dread_hound ~0 ~ ~7 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:dire_hound_leader ~7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],CustomName:'{"text":"Dire Hound Alpha","color":"dark_gray","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~0 ~ ~4 run summon born_in_chaos_v1:dire_hound_leader ~7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],CustomName:'{"text":"Dire Hound Alpha","color":"dark_gray","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~0 ~ ~-4 run summon born_in_chaos_v1:dire_hound_leader ~7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],CustomName:'{"text":"Dire Hound Alpha","color":"dark_gray","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:dread_hound ~-7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~2 ~ ~2 run summon born_in_chaos_v1:dread_hound ~-7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-2 ~ ~2 run summon born_in_chaos_v1:dread_hound ~-7 ~ ~0 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:dread_hound ~0 ~ ~7 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~2 ~ ~-2 run summon born_in_chaos_v1:dread_hound ~0 ~ ~7 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute if score #EventSide RB_Event matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-2 ~ ~-2 run summon born_in_chaos_v1:dread_hound ~0 ~ ~7 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+playsound minecraft:entity.wolf.growl master @a ~ ~ ~ 10000 0.5
+function rb:pve/waves/boost_dragons
+function rb:pve/events/tag_event_mobs

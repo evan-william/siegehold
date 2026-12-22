@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:thelurker ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEUndeadRevamped"],CustomName:'{"text":"The Lurker","color":"dark_gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

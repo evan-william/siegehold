@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon takesapillage:skirmisher ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVETakesAPillage","PVEMelee"],CustomName:'{"text":"Skirmisher","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

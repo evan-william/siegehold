@@ -1,0 +1,11 @@
+execute if score #Wave PVE matches 6..20 if predicate rb:chance_30 run item replace entity @s armor.head with magistuarmory:coif
+execute if score #Wave PVE matches 21..40 if predicate rb:chance_50 run item replace entity @s armor.chest with magistuarmory:gambeson_chestplate
+execute if score #Wave PVE matches 21..40 if predicate rb:chance_50 run item replace entity @s armor.head with magistuarmoryaddon:chapel
+execute if score #Wave PVE matches 41..60 if predicate rb:chance_50 run item replace entity @s armor.chest with magistuarmory:chainmail_chestplate
+execute if score #Wave PVE matches 41..60 if predicate rb:chance_50 run item replace entity @s armor.head with magistuarmory:kettlehat
+execute if score #Wave PVE matches 61..80 if predicate rb:chance_50 run item replace entity @s armor.chest with magistuarmory:brigandine_chestplate
+execute if score #Wave PVE matches 61..80 if predicate rb:chance_50 run item replace entity @s armor.head with magistuarmory:sallet
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s armor.chest with fantasy_armor:gilded_hunt_chestplate
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s armor.head with fantasy_armor:gilded_hunt_helmet
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s armor.legs with fantasy_armor:gilded_hunt_leggings
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s armor.feet with fantasy_armor:gilded_hunt_boots

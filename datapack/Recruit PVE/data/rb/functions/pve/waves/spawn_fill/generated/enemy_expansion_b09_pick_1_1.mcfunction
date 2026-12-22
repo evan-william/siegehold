@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:botfly ~ ~5 ~ {Tags:["PVEEnemy","PVEFlying"],CustomName:'{"text":"Botfly","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon mowziesmobs:naga ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEMowzie","PVEMowzieEarly","PVEModdedVariety"],CustomName:'{"text":"Naga Skirmisher","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

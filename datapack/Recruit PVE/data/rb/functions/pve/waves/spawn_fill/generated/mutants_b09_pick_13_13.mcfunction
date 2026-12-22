@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon themutantmobsmod:mutant_drowned ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEMutantMore"],CustomName:'{"text":"Mutant Drowned","color":"dark_aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

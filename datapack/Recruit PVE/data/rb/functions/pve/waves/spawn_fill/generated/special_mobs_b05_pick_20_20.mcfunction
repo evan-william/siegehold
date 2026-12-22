@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon specialmobs:firecavespider ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVEMelee"],CustomName:'{"text":"Cave Firefang","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

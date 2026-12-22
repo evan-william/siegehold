@@ -1,0 +1,2184 @@
+{
+  "schemaVersion": 2,
+  "defaultKey": "L",
+  "costs": {
+    "C": 180,
+    "B": 270,
+    "A": 360,
+    "S": 500,
+    "SS": 750
+  },
+  "startingTier": "D",
+  "paths": [
+    "warrior",
+    "archer",
+    "mage",
+    "rogue",
+    "creature"
+  ],
+  "classes": [
+    {
+      "id": "bannerlord",
+      "name": "Bannerlord",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_bannerlord"
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_beastmaster"
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_berserker"
+    },
+    {
+      "id": "cavalier",
+      "name": "Cavalier",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_cavalier"
+    },
+    {
+      "id": "crusader",
+      "name": "Crusader",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_crusader"
+    },
+    {
+      "id": "donatello_arc_staff",
+      "name": "Donatello Arc Staff",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_donatello_arc_staff"
+    },
+    {
+      "id": "engineer",
+      "name": "Engineer",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_engineer"
+    },
+    {
+      "id": "forest_mythic",
+      "name": "Forest Mythic",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_forest_mythic"
+    },
+    {
+      "id": "frost_troll_breaker",
+      "name": "Frost Troll Breaker",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_frost_troll_breaker"
+    },
+    {
+      "id": "guardian",
+      "name": "Guardian",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_guardian"
+    },
+    {
+      "id": "phalanx_skirmisher",
+      "name": "Phalanx Skirmisher",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_phalanx_skirmisher"
+    },
+    {
+      "id": "pike_captain",
+      "name": "Pike Captain",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_pike_captain"
+    },
+    {
+      "id": "strategist",
+      "name": "Strategist",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_strategist"
+    },
+    {
+      "id": "vanguard",
+      "name": "Vanguard",
+      "path": "warrior",
+      "tier": "D",
+      "function": "rb:classes/get_vanguard"
+    },
+    {
+      "id": "alchemist",
+      "name": "Alchemist",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_alchemist"
+    },
+    {
+      "id": "amphithere_skirmisher",
+      "name": "Amphithere Skirmisher",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_amphithere_skirmisher"
+    },
+    {
+      "id": "crystal_sentinel",
+      "name": "Crystal Sentinel",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_crystal_sentinel"
+    },
+    {
+      "id": "dread_knight",
+      "name": "Dread Knight",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_dread_knight"
+    },
+    {
+      "id": "duelist",
+      "name": "Duelist",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_duelist"
+    },
+    {
+      "id": "giant_worm_tamer",
+      "name": "Giant Worm Tamer",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_giant_worm_tamer"
+    },
+    {
+      "id": "gorgon_warden",
+      "name": "Gorgon Warden",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_gorgon_warden"
+    },
+    {
+      "id": "hippogryph_knight",
+      "name": "Hippogryph Knight",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_hippogryph_knight"
+    },
+    {
+      "id": "holy_lancer",
+      "name": "Holy Lancer",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_holy_lancer"
+    },
+    {
+      "id": "houndmaster",
+      "name": "Houndmaster",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_houndmaster"
+    },
+    {
+      "id": "jungle_stalker",
+      "name": "Jungle Stalker",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_jungle_stalker"
+    },
+    {
+      "id": "mountain_troll_mauler",
+      "name": "Mountain Troll Mauler",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_mountain_troll_mauler"
+    },
+    {
+      "id": "myrmex_glaive_dancer",
+      "name": "Myrmex Glaive Dancer",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_myrmex_glaive_dancer"
+    },
+    {
+      "id": "myrmex_raider",
+      "name": "Myrmex Raider",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_myrmex_raider"
+    },
+    {
+      "id": "myrmex_stalker",
+      "name": "Myrmex Stalker",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_myrmex_stalker"
+    },
+    {
+      "id": "paladin",
+      "name": "Paladin",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_paladin"
+    },
+    {
+      "id": "silver_slayer",
+      "name": "Silver Slayer",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_silver_slayer"
+    },
+    {
+      "id": "spectral_miner",
+      "name": "Spectral Miner",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_spectral_miner"
+    },
+    {
+      "id": "sunsteel_duelist",
+      "name": "Sunsteel Duelist",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_sunsteel_duelist"
+    },
+    {
+      "id": "tide_guardian",
+      "name": "Tide Guardian",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_tide_guardian"
+    },
+    {
+      "id": "trident_boom_guard",
+      "name": "Trident Boom Guard",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_trident_boom_guard"
+    },
+    {
+      "id": "trollhide_mauler",
+      "name": "Trollhide Mauler",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_trollhide_mauler"
+    },
+    {
+      "id": "umvuthana_fury",
+      "name": "Umvuthana Fury",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_umvuthana_fury"
+    },
+    {
+      "id": "vampire_bane",
+      "name": "Vampire Bane",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_vampire_bane"
+    },
+    {
+      "id": "worm_tamer",
+      "name": "Worm Tamer",
+      "path": "warrior",
+      "tier": "C",
+      "function": "rb:classes/get_worm_tamer"
+    },
+    {
+      "id": "checkmate_polemarshal",
+      "name": "Checkmate Pole Marshal",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_checkmate_polemarshal"
+    },
+    {
+      "id": "crucible_horn_knight",
+      "name": "Crucible Horn Knight",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_crucible_horn_knight"
+    },
+    {
+      "id": "dark_metal_juggernaut",
+      "name": "Dark Metal Juggernaut",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dark_metal_juggernaut"
+    },
+    {
+      "id": "dawn_spark_polearm",
+      "name": "Dawn Spark Polearm",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dawn_spark_polearm"
+    },
+    {
+      "id": "dynasty_akaname_katana_adept",
+      "name": "Dynasty Akaname Katana Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_akaname_katana_adept"
+    },
+    {
+      "id": "dynasty_jorogumo_katana_adept",
+      "name": "Dynasty Jorogumo Katana Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_jorogumo_katana_adept"
+    },
+    {
+      "id": "dynasty_kamayari_adept",
+      "name": "Dynasty Kamayari Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_kamayari_adept"
+    },
+    {
+      "id": "dynasty_katana_adept",
+      "name": "Dynasty Katana Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_katana_adept"
+    },
+    {
+      "id": "dynasty_kitsune_katana_adept",
+      "name": "Dynasty Kitsune Katana Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_kitsune_katana_adept"
+    },
+    {
+      "id": "dynasty_nagamaki_adept",
+      "name": "Dynasty Nagamaki Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_nagamaki_adept"
+    },
+    {
+      "id": "dynasty_naginata_adept",
+      "name": "Dynasty Naginata Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_naginata_adept"
+    },
+    {
+      "id": "dynasty_oni_katana_adept",
+      "name": "Dynasty Oni Katana Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_oni_katana_adept"
+    },
+    {
+      "id": "dynasty_onibi_katana_adept",
+      "name": "Dynasty Onibi Katana Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_onibi_katana_adept"
+    },
+    {
+      "id": "dynasty_tetsubo_adept",
+      "name": "Dynasty Tetsubo Adept",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_tetsubo_adept"
+    },
+    {
+      "id": "eclipse_pikeguard",
+      "name": "Eclipse Pike Guard",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_eclipse_pikeguard"
+    },
+    {
+      "id": "emperor",
+      "name": "Emperor",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_emperor"
+    },
+    {
+      "id": "fire_lancer",
+      "name": "Fire Lancer",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_fire_lancer"
+    },
+    {
+      "id": "flame_sapper",
+      "name": "Flame Sapper",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_flame_sapper"
+    },
+    {
+      "id": "fogbound_duelist",
+      "name": "Fogbound Duelist",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_fogbound_duelist"
+    },
+    {
+      "id": "frost_javelinier",
+      "name": "Frost Javelinier",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_frost_javelinier"
+    },
+    {
+      "id": "giyuu_stillwater_blade",
+      "name": "Giyuu Stillwater Blade",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_giyuu_stillwater_blade"
+    },
+    {
+      "id": "gyomei_stone_hymn",
+      "name": "Gyomei Stone Hymn",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_gyomei_stone_hymn"
+    },
+    {
+      "id": "headbiter_brawler",
+      "name": "Headbiter Brawler",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_headbiter_brawler"
+    },
+    {
+      "id": "jade_rain_naginata",
+      "name": "Jade Rain Naginata",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_jade_rain_naginata"
+    },
+    {
+      "id": "michelangelo_sparkspin",
+      "name": "Michelangelo Sparkspin",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_michelangelo_sparkspin"
+    },
+    {
+      "id": "necrotic_cavalier",
+      "name": "Necrotic Cavalier",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_necrotic_cavalier"
+    },
+    {
+      "id": "netherite_oni_breaker",
+      "name": "Netherite Oni Breaker",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_netherite_oni_breaker"
+    },
+    {
+      "id": "old_knight_bulwark",
+      "name": "Old Knight Bulwark",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_old_knight_bulwark"
+    },
+    {
+      "id": "pitborn_gladiator",
+      "name": "Pitborn Gladiator",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_pitborn_gladiator"
+    },
+    {
+      "id": "plague_warden",
+      "name": "Plague Warden",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_plague_warden"
+    },
+    {
+      "id": "redeemer_absolver",
+      "name": "Redeemer Absolver",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_redeemer_absolver"
+    },
+    {
+      "id": "rengoku_flame_path",
+      "name": "Rengoku Flame Path",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_rengoku_flame_path"
+    },
+    {
+      "id": "scarlet_bloomblade",
+      "name": "Scarlet Bloomblade",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_scarlet_bloomblade"
+    },
+    {
+      "id": "scorpion_reaver",
+      "name": "Scorpion Reaver",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_scorpion_reaver"
+    },
+    {
+      "id": "shinobu_venom_needle",
+      "name": "Shinobu Venom Needle",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_shinobu_venom_needle"
+    },
+    {
+      "id": "silver_lion_lancer",
+      "name": "Silver Lion Lancer",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_silver_lion_lancer"
+    },
+    {
+      "id": "silverfish_queen",
+      "name": "Silver Queen Guard",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_silverfish_queen"
+    },
+    {
+      "id": "straw_hat_wanderer",
+      "name": "Straw Hat Wanderer",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_straw_hat_wanderer"
+    },
+    {
+      "id": "sunbird_oracle",
+      "name": "Sunbird Oracle",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_sunbird_oracle"
+    },
+    {
+      "id": "thunderbreaker",
+      "name": "Thunderbreaker",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_thunderbreaker"
+    },
+    {
+      "id": "umvuthana_fear",
+      "name": "Umvuthana Fear",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_umvuthana_fear"
+    },
+    {
+      "id": "zenitsu_thunder_step",
+      "name": "Zenitsu Thunder Step",
+      "path": "warrior",
+      "tier": "B",
+      "function": "rb:classes/get_zenitsu_thunder_step"
+    },
+    {
+      "id": "abyss_hunter",
+      "name": "Abyss Hunter",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_abyss_hunter"
+    },
+    {
+      "id": "akai_moon_kensei",
+      "name": "Akai Moon Kensei",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_akai_moon_kensei"
+    },
+    {
+      "id": "black_katana_exile",
+      "name": "Black Katana Exile",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_black_katana_exile"
+    },
+    {
+      "id": "cursed_apostate",
+      "name": "Cursed Apostate",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_cursed_apostate"
+    },
+    {
+      "id": "dark_cover_hexblade",
+      "name": "Dark Cover Hexblade",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_dark_cover_hexblade"
+    },
+    {
+      "id": "dark_lord_oathbreaker",
+      "name": "Dark Lord Oathbreaker",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_dark_lord_oathbreaker"
+    },
+    {
+      "id": "dragons_doom_herald",
+      "name": "Dragons Doom Herald",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_dragons_doom_herald"
+    },
+    {
+      "id": "dragonsteel_fire_knight",
+      "name": "Dragonsteel Fire Knight",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_dragonsteel_fire_knight"
+    },
+    {
+      "id": "dragonsteel_ice_knight",
+      "name": "Dragonsteel Ice Knight",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_dragonsteel_ice_knight"
+    },
+    {
+      "id": "dragonsteel_lightning_knight",
+      "name": "Dragonsteel Lightning Knight",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_dragonsteel_lightning_knight"
+    },
+    {
+      "id": "fates_beacon_keeper",
+      "name": "Fates Beacon Keeper",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_fates_beacon_keeper"
+    },
+    {
+      "id": "feaster_butcher",
+      "name": "Feaster Butcher",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_feaster_butcher"
+    },
+    {
+      "id": "frostfang_duelist",
+      "name": "Frostfang Duelist",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_frostfang_duelist"
+    },
+    {
+      "id": "golden_horn_reaver",
+      "name": "Golden Horn Reaver",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_golden_horn_reaver"
+    },
+    {
+      "id": "hasan_piker",
+      "name": "Hasan Piker",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_hasan_piker"
+    },
+    {
+      "id": "lightning_dragoon",
+      "name": "Lightning Dragoon",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_lightning_dragoon"
+    },
+    {
+      "id": "ornstein_dragoon",
+      "name": "Ornstein Dragoon",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_ornstein_dragoon"
+    },
+    {
+      "id": "pumpkin_demolitionist",
+      "name": "Pumpkin Demolitionist",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_pumpkin_demolitionist"
+    },
+    {
+      "id": "ronin_mooncut",
+      "name": "Ronin Mooncut",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_ronin_mooncut"
+    },
+    {
+      "id": "second_king",
+      "name": "Second King",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_second_king"
+    },
+    {
+      "id": "storm_aegis",
+      "name": "Storm Aegis",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_storm_aegis"
+    },
+    {
+      "id": "sunset_wing_vanguard",
+      "name": "Sunset Wing Vanguard",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_sunset_wing_vanguard"
+    },
+    {
+      "id": "twinned_vowblade",
+      "name": "Twinned Vowblade",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_twinned_vowblade"
+    },
+    {
+      "id": "void_sentinel",
+      "name": "Void Sentinel",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_void_sentinel"
+    },
+    {
+      "id": "wyrmscale_halberdier",
+      "name": "Wyrmscale Halberdier",
+      "path": "warrior",
+      "tier": "A",
+      "function": "rb:classes/get_wyrmscale_halberdier"
+    },
+    {
+      "id": "accursed_worm_knight",
+      "name": "Accursed Worm Knight",
+      "path": "warrior",
+      "tier": "S",
+      "function": "rb:classes/get_accursed_worm_knight"
+    },
+    {
+      "id": "blood_champion",
+      "name": "Blood Champion",
+      "path": "warrior",
+      "tier": "S",
+      "function": "rb:classes/get_blood_champion"
+    },
+    {
+      "id": "doomed_wraith_berserker",
+      "name": "Doomed Wraith Berserker",
+      "path": "warrior",
+      "tier": "S",
+      "function": "rb:classes/get_doomed_wraith_berserker"
+    },
+    {
+      "id": "fire_dragon_tamer",
+      "name": "Fire Dragon Tamer",
+      "path": "warrior",
+      "tier": "SS",
+      "function": "rb:classes/get_fire_dragon_tamer"
+    },
+    {
+      "id": "ice_dragon_tamer",
+      "name": "Ice Dragon Tamer",
+      "path": "warrior",
+      "tier": "SS",
+      "function": "rb:classes/get_ice_dragon_tamer"
+    },
+    {
+      "id": "primordial_shellbound_titan",
+      "name": "Primordial Shellbound Titan",
+      "path": "warrior",
+      "tier": "S",
+      "function": "rb:classes/get_primordial_shellbound_titan"
+    },
+    {
+      "id": "sunscar_desert_emperor",
+      "name": "Sunscar Desert Emperor",
+      "path": "warrior",
+      "tier": "S",
+      "function": "rb:classes/get_sunscar_desert_emperor"
+    },
+    {
+      "id": "ancient_pharaoh",
+      "name": "Ancient Pharaoh",
+      "path": "warrior",
+      "tier": "SS",
+      "function": "rb:classes/get_ancient_pharaoh"
+    },
+    {
+      "id": "cyberpunk_harbinger",
+      "name": "Cyberpunk Harbinger",
+      "path": "warrior",
+      "tier": "SS",
+      "function": "rb:classes/get_cyberpunk_harbinger"
+    },
+    {
+      "id": "flame_annihilator",
+      "name": "Flame Annihilator",
+      "path": "warrior",
+      "tier": "SS",
+      "function": "rb:classes/get_flame_annihilator"
+    },
+    {
+      "id": "igneel_flame_lord",
+      "name": "Igneel Flame Lord",
+      "path": "warrior",
+      "tier": "SS",
+      "function": "rb:classes/get_igneel_flame_lord"
+    },
+    {
+      "id": "mecha_harbinger",
+      "name": "Mecha Harbinger",
+      "path": "warrior",
+      "tier": "SS",
+      "function": "rb:classes/get_mecha_harbinger"
+    },
+    {
+      "id": "overgrowth_ranger",
+      "name": "Overgrowth Ranger",
+      "path": "archer",
+      "tier": "D",
+      "function": "rb:classes/get_overgrowth_ranger"
+    },
+    {
+      "id": "ranger",
+      "name": "Ranger",
+      "path": "archer",
+      "tier": "D",
+      "function": "rb:classes/get_ranger"
+    },
+    {
+      "id": "siege_marshal",
+      "name": "Siege Marshal",
+      "path": "archer",
+      "tier": "D",
+      "function": "rb:classes/get_siege_marshal"
+    },
+    {
+      "id": "kettlehat_field_bowman",
+      "name": "Kettlehat Field Bowman",
+      "path": "archer",
+      "tier": "D",
+      "function": "rb:classes/get_kettlehat_field_bowman"
+    },
+    {
+      "id": "gambeson_longbow_scout",
+      "name": "Gambeson Longbow Scout",
+      "path": "archer",
+      "tier": "D",
+      "function": "rb:classes/get_gambeson_longbow_scout"
+    },
+    {
+      "id": "lamellar_outpost_archer",
+      "name": "Lamellar Outpost Archer",
+      "path": "archer",
+      "tier": "D",
+      "function": "rb:classes/get_lamellar_outpost_archer"
+    },
+    {
+      "id": "rusted_coif_hunter",
+      "name": "Rusted Coif Hunter",
+      "path": "archer",
+      "tier": "D",
+      "function": "rb:classes/get_rusted_coif_hunter"
+    },
+    {
+      "id": "militia_heavy_crossbow",
+      "name": "Militia Heavy Crossbow",
+      "path": "archer",
+      "tier": "D",
+      "function": "rb:classes/get_militia_heavy_crossbow"
+    },
+    {
+      "id": "amphithere_windblade",
+      "name": "Amphithere Windblade",
+      "path": "archer",
+      "tier": "C",
+      "function": "rb:classes/get_amphithere_windblade"
+    },
+    {
+      "id": "arcane_marksman",
+      "name": "Arcane Marksman",
+      "path": "archer",
+      "tier": "C",
+      "function": "rb:classes/get_arcane_marksman"
+    },
+    {
+      "id": "autoload_arbalist",
+      "name": "Autoload Arbalist",
+      "path": "archer",
+      "tier": "C",
+      "function": "rb:classes/get_autoload_arbalist"
+    },
+    {
+      "id": "crystal_arbalist",
+      "name": "Crystal Arbalist",
+      "path": "archer",
+      "tier": "C",
+      "function": "rb:classes/get_crystal_arbalist"
+    },
+    {
+      "id": "hexshot_artificer",
+      "name": "Hexshot Artificer",
+      "path": "archer",
+      "tier": "C",
+      "function": "rb:classes/get_hexshot_artificer"
+    },
+    {
+      "id": "dragonbone_archer",
+      "name": "Dragonbone Archer",
+      "path": "archer",
+      "tier": "B",
+      "function": "rb:classes/get_dragonbone_archer"
+    },
+    {
+      "id": "frost_boomeranger",
+      "name": "Frost Boomerang",
+      "path": "archer",
+      "tier": "B",
+      "function": "rb:classes/get_frost_boomeranger"
+    },
+    {
+      "id": "hawk_archer",
+      "name": "Hawk Archer",
+      "path": "archer",
+      "tier": "B",
+      "function": "rb:classes/get_hawk_archer"
+    },
+    {
+      "id": "myrmex_stinger_ranger",
+      "name": "Myrmex Stinger Ranger",
+      "path": "archer",
+      "tier": "B",
+      "function": "rb:classes/get_myrmex_stinger_ranger"
+    },
+    {
+      "id": "dragonbone_volley_scout",
+      "name": "Dragonbone Volley Scout",
+      "path": "archer",
+      "tier": "B",
+      "function": "rb:classes/get_dragonbone_volley_scout"
+    },
+    {
+      "id": "steel_arbalist_captain",
+      "name": "Steel Arbalist Captain",
+      "path": "archer",
+      "tier": "B",
+      "function": "rb:classes/get_steel_arbalist_captain"
+    },
+    {
+      "id": "stormglass_bow_adept",
+      "name": "Stormglass Bow Adept",
+      "path": "archer",
+      "tier": "B",
+      "function": "rb:classes/get_stormglass_bow_adept"
+    },
+    {
+      "id": "dragonbone_kensei",
+      "name": "Dragonbone Kensei",
+      "path": "archer",
+      "tier": "A",
+      "function": "rb:classes/get_dragonbone_kensei"
+    },
+    {
+      "id": "gilded_hunt_ranger",
+      "name": "Gilded Hunt Ranger",
+      "path": "archer",
+      "tier": "A",
+      "function": "rb:classes/get_gilded_hunt_ranger"
+    },
+    {
+      "id": "halberd_ranger",
+      "name": "Halberd Ranger",
+      "path": "archer",
+      "tier": "A",
+      "function": "rb:classes/get_halberd_ranger"
+    },
+    {
+      "id": "sea_serpent_hunter",
+      "name": "Sea Serpent Hunter",
+      "path": "archer",
+      "tier": "A",
+      "function": "rb:classes/get_sea_serpent_hunter"
+    },
+    {
+      "id": "storm_boomeranger",
+      "name": "Storm Boomerang",
+      "path": "archer",
+      "tier": "A",
+      "function": "rb:classes/get_storm_boomeranger"
+    },
+    {
+      "id": "sharpshooter",
+      "name": "Sharpshooter",
+      "path": "archer",
+      "tier": "S",
+      "function": "rb:classes/get_sharpshooter"
+    },
+    {
+      "id": "wraithcurse_bowstalker",
+      "name": "Wraithcurse Bowstalker",
+      "path": "archer",
+      "tier": "S",
+      "function": "rb:classes/get_wraithcurse_bowstalker"
+    },
+    {
+      "id": "stormfeather_high_arbalist",
+      "name": "Stormfeather High Arbalist",
+      "path": "archer",
+      "tier": "S",
+      "function": "rb:classes/get_stormfeather_high_arbalist"
+    },
+    {
+      "id": "desert_wrath_starhunter",
+      "name": "Desert Wrath Starhunter",
+      "path": "archer",
+      "tier": "SS",
+      "function": "rb:classes/get_desert_wrath_starhunter"
+    },
+    {
+      "id": "earthquake_monk",
+      "name": "Earthquake Monk",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_earthquake_monk"
+    },
+    {
+      "id": "geomancer_breaker",
+      "name": "Geomancer Breaker",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_geomancer_breaker"
+    },
+    {
+      "id": "plague_doctor",
+      "name": "Plague Doctor",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_plague_doctor"
+    },
+    {
+      "id": "pumpkin_warlock",
+      "name": "Pumpkin Warlock",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_pumpkin_warlock"
+    },
+    {
+      "id": "pyromancer",
+      "name": "Pyromancer",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_pyromancer"
+    },
+    {
+      "id": "cryomancer",
+      "name": "Cryomancer",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_cryomancer"
+    },
+    {
+      "id": "spellblade",
+      "name": "Spellblade",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_spellblade"
+    },
+    {
+      "id": "storm_horn_herald",
+      "name": "Storm Horn Herald",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_storm_horn_herald"
+    },
+    {
+      "id": "wasp_alchemist",
+      "name": "Wasp Alchemist",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_wasp_alchemist"
+    },
+    {
+      "id": "battle_medic",
+      "name": "Battle Medic",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_battle_medic"
+    },
+    {
+      "id": "bone_imp_binder",
+      "name": "Bone Imp Binder",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_bone_imp_binder"
+    },
+    {
+      "id": "dread_queen",
+      "name": "Dread Queen",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_dread_queen"
+    },
+    {
+      "id": "pyrium_artillery",
+      "name": "Pyrium Artillery",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_pyrium_artillery"
+    },
+    {
+      "id": "spider_cultist",
+      "name": "Spider Cultist",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_spider_cultist"
+    },
+    {
+      "id": "stormcaller",
+      "name": "Stormcaller",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_stormcaller"
+    },
+    {
+      "id": "sun_priest",
+      "name": "Sunpriest",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_sun_priest"
+    },
+    {
+      "id": "thunder_scribe",
+      "name": "Thunder Scribe",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_thunder_scribe"
+    },
+    {
+      "id": "archevoker_guard",
+      "name": "Archevoker Guard",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_archevoker_guard"
+    },
+    {
+      "id": "blood_duelist",
+      "name": "Blood Duelist",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_blood_duelist"
+    },
+    {
+      "id": "dread_lich",
+      "name": "Dread Lich",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_dread_lich"
+    },
+    {
+      "id": "naga_venom_dancer",
+      "name": "Naga Venom Dancer",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_naga_venom_dancer"
+    },
+    {
+      "id": "pixie_trickster",
+      "name": "Pixie Trickster",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_pixie_trickster"
+    },
+    {
+      "id": "siren_caller",
+      "name": "Siren Caller",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_siren_caller"
+    },
+    {
+      "id": "arcanist",
+      "name": "Arcanist",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_arcanist"
+    },
+    {
+      "id": "evoker_fanglord",
+      "name": "Evoker Fanglord",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_evoker_fanglord"
+    },
+    {
+      "id": "frost_lancer",
+      "name": "Frost Lancer",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_frost_lancer"
+    },
+    {
+      "id": "glacial_battlemage",
+      "name": "Glacial Battlemage",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_glacial_battlemage"
+    },
+    {
+      "id": "glacial_dragon_priest",
+      "name": "Glacial Dragon Priest",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_glacial_dragon_priest"
+    },
+    {
+      "id": "infernal_dragon_priest",
+      "name": "Infernal Dragon Priest",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_infernal_dragon_priest"
+    },
+    {
+      "id": "inferno_battlemage",
+      "name": "Inferno Battlemage",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_inferno_battlemage"
+    },
+    {
+      "id": "magispeller_legacy_sage",
+      "name": "Magispeller Legacy Sage",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_magispeller_legacy_sage"
+    },
+    {
+      "id": "storm_rapier",
+      "name": "Storm Rapier",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_storm_rapier"
+    },
+    {
+      "id": "thunder_dragon_priest",
+      "name": "Thunder Dragon Priest",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_thunder_dragon_priest"
+    },
+    {
+      "id": "wandering_spellblade",
+      "name": "Wandering Spellblade",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_wandering_spellblade"
+    },
+    {
+      "id": "abyssal_gnawer_mancer",
+      "name": "Abyssal Gnawer Mancer",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_abyssal_gnawer_mancer"
+    },
+    {
+      "id": "cinderwing_firelord",
+      "name": "Cinderwing Firelord",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_cinderwing_firelord"
+    },
+    {
+      "id": "clawdian_rift_mancer",
+      "name": "Clawdian Rift Mancer",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_clawdian_rift_mancer"
+    },
+    {
+      "id": "far_future_technician",
+      "name": "Far Future Technician",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_far_future_technician"
+    },
+    {
+      "id": "forlorn_bloodmancer",
+      "name": "Forlorn Bloodmancer",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_forlorn_bloodmancer"
+    },
+    {
+      "id": "maelstrom_sovereign",
+      "name": "Maelstrom Sovereign",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_maelstrom_sovereign"
+    },
+    {
+      "id": "rime_malice_sovereign",
+      "name": "Rime Malice Sovereign",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_rime_malice_sovereign"
+    },
+    {
+      "id": "rlyeh_blast_prophet",
+      "name": "Rlyeh Blast Prophet",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_rlyeh_blast_prophet"
+    },
+    {
+      "id": "scorched_meteor_archon",
+      "name": "Scorched Meteor Archon",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_scorched_meteor_archon"
+    },
+    {
+      "id": "sculk_warlock",
+      "name": "Sculk Warlock",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_sculk_warlock"
+    },
+    {
+      "id": "sirocco_amethyst_hierophant",
+      "name": "Sirocco Amethyst Hierophant",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_sirocco_amethyst_hierophant"
+    },
+    {
+      "id": "void_binder",
+      "name": "Void Binder",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_void_binder"
+    },
+    {
+      "id": "void_obliterator_warlord",
+      "name": "Void Obliterator Warlord",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_void_obliterator_warlord"
+    },
+    {
+      "id": "void_tome_archon",
+      "name": "Void Tome Archon",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_void_tome_archon"
+    },
+    {
+      "id": "abyssal_gravity_guru",
+      "name": "Abyssal Gravity Guru",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_abyssal_gravity_guru"
+    },
+    {
+      "id": "abyssal_tempest_oracle",
+      "name": "Abyssal Tempest Oracle",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_abyssal_tempest_oracle"
+    },
+    {
+      "id": "apex_abyss_predator",
+      "name": "Apex Abyss Predator",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_apex_abyss_predator"
+    },
+    {
+      "id": "supernova_starbinder",
+      "name": "Supernova Starbinder",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_supernova_starbinder"
+    },
+    {
+      "id": "tide_apprentice",
+      "name": "Tide Apprentice",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_tide_apprentice"
+    },
+    {
+      "id": "eldritch_initiate",
+      "name": "Eldritch Initiate",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_eldritch_initiate"
+    },
+    {
+      "id": "abyssal_acolyte",
+      "name": "Abyssal Acolyte",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_abyssal_acolyte"
+    },
+    {
+      "id": "scrap_technician",
+      "name": "Scrap Technician",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_scrap_technician"
+    },
+    {
+      "id": "reef_channeler",
+      "name": "Reef Channeler",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_reef_channeler"
+    },
+    {
+      "id": "rain_scribe",
+      "name": "Rain Scribe",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_rain_scribe"
+    },
+    {
+      "id": "void_spark_scholar",
+      "name": "Void Spark Scholar",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_void_spark_scholar"
+    },
+    {
+      "id": "sculk_hexer",
+      "name": "Sculk Hexer",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_sculk_hexer"
+    },
+    {
+      "id": "tide_tear_warlock",
+      "name": "Tide Tear Warlock",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_tide_tear_warlock"
+    },
+    {
+      "id": "depth_rune_binder",
+      "name": "Depth Rune Binder",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_depth_rune_binder"
+    },
+    {
+      "id": "laser_tinkerer",
+      "name": "Laser Tinkerer",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_laser_tinkerer"
+    },
+    {
+      "id": "drone_mechanic",
+      "name": "Drone Mechanic",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_drone_mechanic"
+    },
+    {
+      "id": "coral_barrage_magus",
+      "name": "Coral Barrage Magus",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_coral_barrage_magus"
+    },
+    {
+      "id": "floodslash_duelist",
+      "name": "Floodslash Duelist",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_floodslash_duelist"
+    },
+    {
+      "id": "planar_blast_sage",
+      "name": "Planar Blast Sage",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_planar_blast_sage"
+    },
+    {
+      "id": "miasma_occultist",
+      "name": "Miasma Occultist",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_miasma_occultist"
+    },
+    {
+      "id": "abyssal_rune_mancer",
+      "name": "Abyssal Rune Mancer",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_abyssal_rune_mancer"
+    },
+    {
+      "id": "tentacle_lacerator",
+      "name": "Tentacle Lacerator",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_tentacle_lacerator"
+    },
+    {
+      "id": "construct_engineer",
+      "name": "Construct Engineer",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_construct_engineer"
+    },
+    {
+      "id": "emp_artillerist",
+      "name": "EMP Artillerist",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_emp_artillerist"
+    },
+    {
+      "id": "saracen_mist_cutpurse",
+      "name": "Saracen Mist Cutpurse",
+      "path": "rogue",
+      "tier": "D",
+      "function": "rb:classes/get_saracen_mist_cutpurse"
+    },
+    {
+      "id": "pillbox_roofrunner",
+      "name": "Pillbox Roofrunner",
+      "path": "rogue",
+      "tier": "D",
+      "function": "rb:classes/get_pillbox_roofrunner"
+    },
+    {
+      "id": "linen_alley_knife",
+      "name": "Linen Alley Knife",
+      "path": "rogue",
+      "tier": "D",
+      "function": "rb:classes/get_linen_alley_knife"
+    },
+    {
+      "id": "rusted_chain_cutthroat",
+      "name": "Rusted Chain Cutthroat",
+      "path": "rogue",
+      "tier": "D",
+      "function": "rb:classes/get_rusted_chain_cutthroat"
+    },
+    {
+      "id": "gambeson_backstabber",
+      "name": "Gambeson Backstabber",
+      "path": "rogue",
+      "tier": "D",
+      "function": "rb:classes/get_gambeson_backstabber"
+    },
+    {
+      "id": "fog_scout_dagger",
+      "name": "Fog Scout Dagger",
+      "path": "rogue",
+      "tier": "D",
+      "function": "rb:classes/get_fog_scout_dagger"
+    },
+    {
+      "id": "coif_street_skulker",
+      "name": "Coif Street Skulker",
+      "path": "rogue",
+      "tier": "D",
+      "function": "rb:classes/get_coif_street_skulker"
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "path": "rogue",
+      "tier": "C",
+      "function": "rb:classes/get_assassin"
+    },
+    {
+      "id": "leonardo_floodcut",
+      "name": "Leonardo Floodcut",
+      "path": "rogue",
+      "tier": "C",
+      "function": "rb:classes/get_leonardo_floodcut"
+    },
+    {
+      "id": "raphael_red_sai",
+      "name": "Raphael Red Sai",
+      "path": "rogue",
+      "tier": "C",
+      "function": "rb:classes/get_raphael_red_sai"
+    },
+    {
+      "id": "stymphalian_featherblade",
+      "name": "Stymphalian Featherblade",
+      "path": "rogue",
+      "tier": "C",
+      "function": "rb:classes/get_stymphalian_featherblade"
+    },
+    {
+      "id": "venom_courier",
+      "name": "Venom Courier",
+      "path": "rogue",
+      "tier": "C",
+      "function": "rb:classes/get_venom_courier"
+    },
+    {
+      "id": "dynasty_shuriken_adept",
+      "name": "Dynasty Shuriken Adept",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_shuriken_adept"
+    },
+    {
+      "id": "aquamarine_tide_sai",
+      "name": "Aquamarine Tide Sai",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_aquamarine_tide_sai"
+    },
+    {
+      "id": "dynasty_kama_adept",
+      "name": "Dynasty Kama Adept",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_kama_adept"
+    },
+    {
+      "id": "dynasty_kunai_adept",
+      "name": "Dynasty Kunai Adept",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_kunai_adept"
+    },
+    {
+      "id": "dynasty_sai_adept",
+      "name": "Dynasty Sai Adept",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_sai_adept"
+    },
+    {
+      "id": "dynasty_tekko_kagi_adept",
+      "name": "Dynasty Tekko Kagi Adept",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_dynasty_tekko_kagi_adept"
+    },
+    {
+      "id": "evening_ghost_stalker",
+      "name": "Evening Ghost Stalker",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_evening_ghost_stalker"
+    },
+    {
+      "id": "gale_worshipper",
+      "name": "Gale Worshipper",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_gale_worshipper"
+    },
+    {
+      "id": "knife_tempest",
+      "name": "Knife Tempest",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_knife_tempest"
+    },
+    {
+      "id": "onyx_smoke_shinobi",
+      "name": "Onyx Smoke Shinobi",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_onyx_smoke_shinobi"
+    },
+    {
+      "id": "pixie_saboteur",
+      "name": "Pixie Saboteur",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_pixie_saboteur"
+    },
+    {
+      "id": "ranah_dancing_blade",
+      "name": "Ranah Dancing Blade",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_ranah_dancing_blade"
+    },
+    {
+      "id": "siege_demolitionist",
+      "name": "Siege Demolitionist",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_siege_demolitionist"
+    },
+    {
+      "id": "tengen_flash_pair",
+      "name": "Tengen Flash Pair",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_tengen_flash_pair"
+    },
+    {
+      "id": "thunder_knifedancer",
+      "name": "Thunder Knife Dancer",
+      "path": "rogue",
+      "tier": "B",
+      "function": "rb:classes/get_thunder_knifedancer"
+    },
+    {
+      "id": "crimson_reaper_acolyte",
+      "name": "Crimson Reaper Acolyte",
+      "path": "rogue",
+      "tier": "A",
+      "function": "rb:classes/get_crimson_reaper_acolyte"
+    },
+    {
+      "id": "grave_sentinel_vigil",
+      "name": "Grave Sentinel Vigil",
+      "path": "rogue",
+      "tier": "A",
+      "function": "rb:classes/get_grave_sentinel_vigil"
+    },
+    {
+      "id": "maria_bloodstep",
+      "name": "Maria Bloodstep",
+      "path": "rogue",
+      "tier": "A",
+      "function": "rb:classes/get_maria_bloodstep"
+    },
+    {
+      "id": "phantasm_rogue",
+      "name": "Phantasm Rogue",
+      "path": "rogue",
+      "tier": "A",
+      "function": "rb:classes/get_phantasm_rogue"
+    },
+    {
+      "id": "shredder_thornlord",
+      "name": "Shredder Thorn Lord",
+      "path": "rogue",
+      "tier": "A",
+      "function": "rb:classes/get_shredder_thornlord"
+    },
+    {
+      "id": "soul_reaver",
+      "name": "Soul Reaver",
+      "path": "rogue",
+      "tier": "A",
+      "function": "rb:classes/get_soul_reaver"
+    },
+    {
+      "id": "velvet_cutpurse",
+      "name": "Velvet Cutpurse",
+      "path": "rogue",
+      "tier": "A",
+      "function": "rb:classes/get_velvet_cutpurse"
+    },
+    {
+      "id": "witch_hunter",
+      "name": "Witch Hunter",
+      "path": "rogue",
+      "tier": "A",
+      "function": "rb:classes/get_witch_hunter"
+    },
+    {
+      "id": "soul_duelist",
+      "name": "Soul Eater Duelist",
+      "path": "rogue",
+      "tier": "S",
+      "function": "rb:classes/get_soul_duelist"
+    },
+    {
+      "id": "spectral_sai_revenant",
+      "name": "Spectral Sai Revenant",
+      "path": "rogue",
+      "tier": "S",
+      "function": "rb:classes/get_spectral_sai_revenant"
+    },
+    {
+      "id": "voidglass_cutpurse",
+      "name": "Voidglass Cutpurse",
+      "path": "rogue",
+      "tier": "S",
+      "function": "rb:classes/get_voidglass_cutpurse"
+    },
+    {
+      "id": "moonveil_backstabber",
+      "name": "Moonveil Backstabber",
+      "path": "rogue",
+      "tier": "S",
+      "function": "rb:classes/get_moonveil_backstabber"
+    },
+    {
+      "id": "infernal_shadowfire_assassin",
+      "name": "Infernal Shadowfire Assassin",
+      "path": "rogue",
+      "tier": "SS",
+      "function": "rb:classes/get_infernal_shadowfire_assassin"
+    },
+    {
+      "id": "somake_ember_spark_reader",
+      "name": "Ember Spark Reader",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_somake_ember_spark_reader"
+    },
+    {
+      "id": "somake_storm_pulse_initiate",
+      "name": "Storm Pulse Initiate",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_somake_storm_pulse_initiate"
+    },
+    {
+      "id": "somake_bloodmark_apprentice",
+      "name": "Bloodmark Apprentice",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_somake_bloodmark_apprentice"
+    },
+    {
+      "id": "somake_dawnlit_acolyte",
+      "name": "Dawnlit Acolyte",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_somake_dawnlit_acolyte"
+    },
+    {
+      "id": "somake_void_corruption_neophyte",
+      "name": "Void Corruption Neophyte",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_somake_void_corruption_neophyte"
+    },
+    {
+      "id": "somake_verdant_sprout_sage",
+      "name": "Verdant Sprout Sage",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_somake_verdant_sprout_sage"
+    },
+    {
+      "id": "somake_fang_invoker_novice",
+      "name": "Fang Invoker Novice",
+      "path": "mage",
+      "tier": "D",
+      "function": "rb:classes/get_somake_fang_invoker_novice"
+    },
+    {
+      "id": "somake_frostvein_apprentice",
+      "name": "Frostvein Apprentice",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_somake_frostvein_apprentice"
+    },
+    {
+      "id": "somake_overgrowth_herbalist",
+      "name": "Overgrowth Herbalist",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_somake_overgrowth_herbalist"
+    },
+    {
+      "id": "somake_vineheart_mender",
+      "name": "Vineheart Mender",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_somake_vineheart_mender"
+    },
+    {
+      "id": "somake_evoker_fortitude_scribe",
+      "name": "Evoker Fortitude Scribe",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_somake_evoker_fortitude_scribe"
+    },
+    {
+      "id": "somake_crimson_bloodletter",
+      "name": "Crimson Bloodletter",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_somake_crimson_bloodletter"
+    },
+    {
+      "id": "somake_ceraunus_sparkcaller",
+      "name": "Ceraunus Sparkcaller",
+      "path": "mage",
+      "tier": "C",
+      "function": "rb:classes/get_somake_ceraunus_sparkcaller"
+    },
+    {
+      "id": "somake_permafrost_channeler",
+      "name": "Permafrost Channeler",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_somake_permafrost_channeler"
+    },
+    {
+      "id": "somake_glacial_serpent_adept",
+      "name": "Glacial Serpent Adept",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_somake_glacial_serpent_adept"
+    },
+    {
+      "id": "somake_wildroot_warden",
+      "name": "Wildroot Warden",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_somake_wildroot_warden"
+    },
+    {
+      "id": "somake_phantom_invoker",
+      "name": "Phantom Invoker",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_somake_phantom_invoker"
+    },
+    {
+      "id": "somake_sanguine_markbinder",
+      "name": "Sanguine Markbinder",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_somake_sanguine_markbinder"
+    },
+    {
+      "id": "somake_crimson_rush_duelist",
+      "name": "Crimson Rush Duelist",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_somake_crimson_rush_duelist"
+    },
+    {
+      "id": "somake_thundercloud_savant",
+      "name": "Thundercloud Savant",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_somake_thundercloud_savant"
+    },
+    {
+      "id": "somake_dawn_guardian_sage",
+      "name": "Dawn Guardian Sage",
+      "path": "mage",
+      "tier": "B",
+      "function": "rb:classes/get_somake_dawn_guardian_sage"
+    },
+    {
+      "id": "somake_sanguine_testament_archon",
+      "name": "Sanguine Testament Archon",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_sanguine_testament_archon"
+    },
+    {
+      "id": "somake_cursed_blood_connectionist",
+      "name": "Cursed Blood Connectionist",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_cursed_blood_connectionist"
+    },
+    {
+      "id": "somake_voidbound_reaper",
+      "name": "Voidbound Reaper",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_voidbound_reaper"
+    },
+    {
+      "id": "somake_ender_corruption_archon",
+      "name": "Ender Corruption Archon",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_ender_corruption_archon"
+    },
+    {
+      "id": "somake_guardian_gospel_warden",
+      "name": "Guardian Gospel Warden",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_guardian_gospel_warden"
+    },
+    {
+      "id": "somake_royal_invoker_canon",
+      "name": "Royal Invoker Canon",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_royal_invoker_canon"
+    },
+    {
+      "id": "somake_verdant_overgrowth_archon",
+      "name": "Verdant Overgrowth Archon",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_verdant_overgrowth_archon"
+    },
+    {
+      "id": "somake_starless_gambit_warlock",
+      "name": "Starless Gambit Warlock",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_starless_gambit_warlock"
+    },
+    {
+      "id": "somake_abyssium_orb_archon",
+      "name": "Abyssium Orb Archon",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_abyssium_orb_archon"
+    },
+    {
+      "id": "somake_axiomatic_core_engineer",
+      "name": "Axiomatic Core Engineer",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_axiomatic_core_engineer"
+    },
+    {
+      "id": "somake_tidebound_serpent_archon",
+      "name": "Tidebound Serpent Archon",
+      "path": "mage",
+      "tier": "A",
+      "function": "rb:classes/get_somake_tidebound_serpent_archon"
+    },
+    {
+      "id": "somake_storm_scripture_tempest",
+      "name": "Storm Scripture Tempest",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_somake_storm_scripture_tempest"
+    },
+    {
+      "id": "somake_dawnlit_seraph_sage",
+      "name": "Dawnlit Seraph Sage",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_somake_dawnlit_seraph_sage"
+    },
+    {
+      "id": "somake_abyssium_apocalypse_oracle",
+      "name": "Abyssium Apocalypse Oracle",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_somake_abyssium_apocalypse_oracle"
+    },
+    {
+      "id": "somake_abyssal_orb_sovereign",
+      "name": "Abyssal Orb Sovereign",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_somake_abyssal_orb_sovereign"
+    },
+    {
+      "id": "somake_starless_horror_archon",
+      "name": "Starless Horror Archon",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_somake_starless_horror_archon"
+    },
+    {
+      "id": "somake_sculkborne_omenlord",
+      "name": "Sculkborne Omenlord",
+      "path": "mage",
+      "tier": "S",
+      "function": "rb:classes/get_somake_sculkborne_omenlord"
+    },
+    {
+      "id": "somake_infernal_apocalypse_lord",
+      "name": "Infernal Apocalypse Lord",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_infernal_apocalypse_lord"
+    },
+    {
+      "id": "somake_frostvein_absolute_zero",
+      "name": "Frostvein Absolute Zero",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_frostvein_absolute_zero"
+    },
+    {
+      "id": "somake_ceraunus_thunder_emperor",
+      "name": "Ceraunus Thunder Emperor",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_ceraunus_thunder_emperor"
+    },
+    {
+      "id": "somake_sanguine_crimson_seraph",
+      "name": "Sanguine Crimson Seraph",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_sanguine_crimson_seraph"
+    },
+    {
+      "id": "somake_dawnlit_solar_archangel",
+      "name": "Dawnlit Solar Archangel",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_dawnlit_solar_archangel"
+    },
+    {
+      "id": "somake_voidbound_eclipse_reaper",
+      "name": "Voidbound Eclipse Reaper",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_voidbound_eclipse_reaper"
+    },
+    {
+      "id": "somake_verdant_worldroot_titan",
+      "name": "Verdant Worldroot Titan",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_verdant_worldroot_titan"
+    },
+    {
+      "id": "somake_invoker_canon_emperor",
+      "name": "Invoker Canon Emperor",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_invoker_canon_emperor"
+    },
+    {
+      "id": "somake_tidebound_ocean_emperor",
+      "name": "Tidebound Ocean Emperor",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_tidebound_ocean_emperor"
+    },
+    {
+      "id": "somake_starless_sculk_moon",
+      "name": "Sculk God of War",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_starless_sculk_moon"
+    },
+    {
+      "id": "somake_abyssium_kraken_overlord",
+      "name": "Abyssium Kraken Overlord",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_abyssium_kraken_overlord"
+    },
+    {
+      "id": "somake_axiomatic_orbital_overseer",
+      "name": "Axiomatic Orbital Overseer",
+      "path": "mage",
+      "tier": "SS",
+      "function": "rb:classes/get_somake_axiomatic_orbital_overseer"
+    }
+  ]
+}

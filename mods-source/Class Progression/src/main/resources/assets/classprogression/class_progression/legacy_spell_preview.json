@@ -1,0 +1,5214 @@
+{
+  "abyss_hunter": [
+    {
+      "id": "irons_spellbooks:abyssal_shroud",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    }
+  ],
+  "abyssal_acolyte": [
+    {
+      "id": "cataclysm_spellbooks:void_beam",
+      "level": 2
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 2
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 1
+    },
+    {
+      "id": "cataclysm_spellbooks:void_rune",
+      "level": 1
+    }
+  ],
+  "abyssal_gnawer_mancer": [
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_predator",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:depth_charge",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_rune",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_bulwark",
+      "level": 4
+    }
+  ],
+  "abyssal_gravity_guru": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:violent_skreech",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:vortex_punch",
+      "level": 5
+    }
+  ],
+  "abyssal_rune_mancer": [
+    {
+      "id": "cataclysm_spellbooks:void_rune",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:void_bulwark",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:gravitation_pull",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:depth_charge",
+      "level": 3
+    }
+  ],
+  "abyssal_tempest_oracle": [
+    {
+      "id": "traveloptics:aqua_missiles",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:the_howling_tempest",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:echo_of_the_abyss",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:vortex_of_the_deep",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:herald_of_acropolis",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:serpentide",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:tidal_grasp",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:skypiercer",
+      "level": 4
+    }
+  ],
+  "accursed_worm_knight": [
+    {
+      "id": "traveloptics:halberd_horizon",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:despair",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:sticky_steed_summon",
+      "level": 5
+    }
+  ],
+  "alchemist": [
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:poison_splash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cloud_of_regeneration",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:slow",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "amphithere_skirmisher": [
+    {
+      "id": "irons_spellbooks:gust",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:angel_wing",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "amphithere_windblade": [
+    {
+      "id": "irons_spellbooks:gust",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ascension",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:haste",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:shockwave",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "ancient_pharaoh": [
+    {
+      "id": "cataclysm_spellbooks:sandstorm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:desert_winds",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:monolith_crash",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:conjure_koboldiator",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:summon_koboleton",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:pharaohs_wrath",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:thoths_witness",
+      "level": 3
+    }
+  ],
+  "apex_abyss_predator": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:blackout",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:abyssal_blast",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:spectral_blink",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:the_forgotten_beast",
+      "level": 5
+    }
+  ],
+  "arcane_marksman": [
+    {
+      "id": "irons_spellbooks:magic_arrow",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:arrow_volley",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:astral_sense",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    }
+  ],
+  "arcanist": [
+    {
+      "id": "irons_spellbooks:magic_missile",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:firecracker",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:counterspell",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:starfall",
+      "level": 2
+    },
+    {
+      "id": "traveloptics:astral_sense",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    }
+  ],
+  "archevoker_guard": [
+    {
+      "id": "irons_spellbooks:fang_strike",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:fang_ward",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:astral_sense",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    }
+  ],
+  "assassin": [
+    {
+      "id": "irons_spellbooks:invisibility",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:shadow_slash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:counterspell",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "battle_medic": [
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cleanse",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cloud_of_regeneration",
+      "level": 5
+    }
+  ],
+  "black_katana_exile": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 4
+    }
+  ],
+  "blood_champion": [
+    {
+      "id": "cataclysm_spellbooks:hemorrhaging_impact",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:quick_strike",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:final_rend",
+      "level": 4
+    }
+  ],
+  "blood_duelist": [
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:blood_step",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:acupuncture",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:heartstop",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "bone_imp_binder": [
+    {
+      "id": "irons_spellbooks:raise_dead",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 4
+    }
+  ],
+  "bone_summoner": [
+    {
+      "id": "irons_spellbooks:raise_dead",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:wither_skull",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:sacrifice",
+      "level": 2
+    }
+  ],
+  "checkmate_polemarshal": [
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    }
+  ],
+  "cinderwing_firelord": [
+    {
+      "id": "irons_spellbooks:flaming_strike",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:meteor_storm",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:flames_reborn",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:lava_bomb",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:meteor_spew",
+      "level": 5
+    }
+  ],
+  "clawdian_rift_mancer": [
+    {
+      "id": "cataclysm_spellbooks:conjure_clawdian",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_beam",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 5
+    }
+  ],
+  "construct_engineer": [
+    {
+      "id": "cataclysm_spellbooks:construct_watchers",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:construct_prowler",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:surveillance_drone",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:rewire",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:hardware_update",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:software_update",
+      "level": 3
+    }
+  ],
+  "coral_barrage_magus": [
+    {
+      "id": "traveloptics:aqua_missiles",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:bubble_spray",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:coral_barrage",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:tidal_grasp",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:overflow",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:flood_slash",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:tsunami",
+      "level": 3
+    }
+  ],
+  "crimson_reaper_acolyte": [
+    {
+      "id": "traveloptics:blood_howl",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:vigor_siphon",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:hemorrhaging_impact",
+      "level": 4
+    }
+  ],
+  "crucible_horn_knight": [
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 4
+    }
+  ],
+  "cryomancer": [
+    {
+      "id": "irons_spellbooks:ice_spikes",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:cone_of_cold",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ray_of_frost",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:ice_block",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:slow",
+      "level": 4
+    }
+  ],
+  "crystal_arbalist": [
+    {
+      "id": "irons_spellbooks:magic_arrow",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:arrow_volley",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:shield",
+      "level": 3
+    }
+  ],
+  "crystal_sentinel": [
+    {
+      "id": "irons_spellbooks:magic_missile",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:shield",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:teleport",
+      "level": 3
+    }
+  ],
+  "cursed_apostate": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 4
+    }
+  ],
+  "cyberpunk_harbinger": [
+    {
+      "id": "cataclysm_spellbooks:atomic_laser",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:dos_swarm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:missile_launch",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:ddos",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:shutdown",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:rewire",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:hardware_update",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:software_update",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:flash_bang",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:aerial_assault",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:intrusion_prevention_system",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:overcharged",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:parting_shot",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:disabling_swipe",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gear_shift",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:reboot",
+      "level": 5
+    }
+  ],
+  "dark_cover_hexblade": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 4
+    }
+  ],
+  "dark_lord_oathbreaker": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 4
+    }
+  ],
+  "dark_metal_juggernaut": [
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:shockwave",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 3
+    }
+  ],
+  "dawn_spark_polearm": [
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 4
+    }
+  ],
+  "depth_rune_binder": [
+    {
+      "id": "cataclysm_spellbooks:depth_charge",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_predator",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:gravitation_pull",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 3
+    }
+  ],
+  "doomed_wraith_berserker": [
+    {
+      "id": "traveloptics:halberd_horizon",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:cursed_revenants",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:axe_of_the_doomed",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:despair",
+      "level": 5
+    }
+  ],
+  "dragons_doom_herald": [
+    {
+      "id": "cataclysm_spellbooks:infernal_strike",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:burning_judgment",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:hellish_blade",
+      "level": 4
+    }
+  ],
+  "dragonsteel_fire_knight": [
+    {
+      "id": "irons_spellbooks:dragon_breath",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:flaming_strike",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:burning_dash",
+      "level": 4
+    }
+  ],
+  "dragonsteel_ice_knight": [
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ice_block",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:frost_step",
+      "level": 4
+    }
+  ],
+  "dragonsteel_lightning_knight": [
+    {
+      "id": "irons_spellbooks:thunderstorm",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:ball_lightning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:volt_strike",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:the_howling_tempest",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:skypiercer",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:amethyst_puncture",
+      "level": 4
+    }
+  ],
+  "dread_bowman": [
+    {
+      "id": "irons_spellbooks:wither_skull",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:raise_dead",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:magic_arrow",
+      "level": 4
+    }
+  ],
+  "dread_lich": [
+    {
+      "id": "irons_spellbooks:raise_dead",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:wither_skull",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:devour",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:abyssal_shroud",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 2
+    }
+  ],
+  "dread_queen": [
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:heartstop",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:sacrifice",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 3
+    }
+  ],
+  "drone_mechanic": [
+    {
+      "id": "cataclysm_spellbooks:surveillance_drone",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:construct_watchers",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:reboot",
+      "level": 2
+    },
+    {
+      "id": "cataclysm_spellbooks:flash_bang",
+      "level": 2
+    },
+    {
+      "id": "cataclysm_spellbooks:hardware_update",
+      "level": 2
+    }
+  ],
+  "earthquake_monk": [
+    {
+      "id": "irons_spellbooks:earthquake",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:stomp",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:shockwave",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:oakskin",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 3
+    }
+  ],
+  "eldritch_initiate": [
+    {
+      "id": "irons_spellbooks:eldritch_blast",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:magic_missile",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 1
+    },
+    {
+      "id": "irons_spellbooks:abyssal_shroud",
+      "level": 1
+    }
+  ],
+  "emp_artillerist": [
+    {
+      "id": "cataclysm_spellbooks:laserbolt",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:emp_blast",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:lock_on",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:missile_launch",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:flash_bang",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:gear_shift",
+      "level": 3
+    }
+  ],
+  "evoker_fanglord": [
+    {
+      "id": "irons_spellbooks:fang_strike",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:fang_ward",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:wololo",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:shield",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:astral_sense",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    }
+  ],
+  "far_future_technician": [
+    {
+      "id": "cataclysm_spellbooks:surveillance_drone",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:construct_prowler",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:construct_watchers",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:emp_blast",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:lock_on",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:laserbolt",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:software_update",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:hardware_update",
+      "level": 4
+    }
+  ],
+  "fates_beacon_keeper": [
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    }
+  ],
+  "feaster_butcher": [
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:gyro_slash",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:quick_strike",
+      "level": 4
+    }
+  ],
+  "flame_annihilator": [
+    {
+      "id": "irons_spellbooks:flaming_strike",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:meteor_storm",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:annihilation",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:ignited_onslaught",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:burning_judgment",
+      "level": 5
+    }
+  ],
+  "floodslash_duelist": [
+    {
+      "id": "traveloptics:flood_slash",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:hydroshot",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:rainfall",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:floodgate",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:tsunami",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:jet_steam",
+      "level": 4
+    }
+  ],
+  "forlorn_bloodmancer": [
+    {
+      "id": "traveloptics:vigor_siphon",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:blood_howl",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:nocturnal_swarm",
+      "level": 5
+    }
+  ],
+  "frost_lancer": [
+    {
+      "id": "irons_spellbooks:ice_spikes",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ray_of_frost",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ice_block",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:frost_step",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:frostbite",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:nullflare",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:lingering_strain",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:bone_storm",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:piercing_bone",
+      "level": 4
+    }
+  ],
+  "frostfang_duelist": [
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ice_spikes",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:frostbite",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:nullflare",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:lingering_strain",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:bone_storm",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:piercing_bone",
+      "level": 4
+    }
+  ],
+  "gale_worshipper": [
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 4
+    }
+  ],
+  "geomancer_breaker": [
+    {
+      "id": "irons_spellbooks:earthquake",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:stomp",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    }
+  ],
+  "gilded_executioner": [
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    }
+  ],
+  "gilded_hunt_ranger": [
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    }
+  ],
+  "glacial_battlemage": [
+    {
+      "id": "irons_spellbooks:cone_of_cold",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ice_tomb",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ray_of_frost",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:nullflare",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:lingering_strain",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:bone_storm",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:piercing_bone",
+      "level": 4
+    }
+  ],
+  "glacial_dragon_priest": [
+    {
+      "id": "irons_spellbooks:cone_of_cold",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ice_spikes",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ray_of_frost",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:cryopiercer",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:despair",
+      "level": 4
+    }
+  ],
+  "golden_horn_reaver": [
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    }
+  ],
+  "gorgon_warden": [
+    {
+      "id": "irons_spellbooks:slow",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ice_tomb",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:counterspell",
+      "level": 3
+    }
+  ],
+  "grave_sentinel_vigil": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 4
+    }
+  ],
+  "hasan_piker": [
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:thunderstorm",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "headbiter_brawler": [
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "hero_claymore_oath": [
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    }
+  ],
+  "holy_lancer": [
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:blessing_of_life",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:heal",
+      "level": 5
+    }
+  ],
+  "igneel_flame_lord": [
+    {
+      "id": "cataclysm_spellbooks:incineration",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:infernal_strike",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:tectonic_tremble",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:ashen_breath",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:conjure_ignited_reinforcement",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyss_fireball",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:hellish_blade",
+      "level": 5
+    }
+  ],
+  "infernal_dragon_priest": [
+    {
+      "id": "irons_spellbooks:dragon_breath",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:flaming_strike",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:fire_breath",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:incineration",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:infernal_strike",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:lava_bomb",
+      "level": 5
+    }
+  ],
+  "infernal_shadowfire_assassin": [
+    {
+      "id": "cataclysm_spellbooks:hellish_blade",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:raise_hell",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:invisibility",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_step",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:cursed_rush",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:infernal_strike",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:burning_judgment",
+      "level": 4
+    }
+  ],
+  "inferno_battlemage": [
+    {
+      "id": "irons_spellbooks:magma_bomb",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:flaming_barrage",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:heat_surge",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:infernal_strike",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:incineration",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:burning_judgment",
+      "level": 4
+    }
+  ],
+  "laser_tinkerer": [
+    {
+      "id": "cataclysm_spellbooks:laserbolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:lock_on",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:emp_blast",
+      "level": 2
+    },
+    {
+      "id": "cataclysm_spellbooks:software_update",
+      "level": 2
+    },
+    {
+      "id": "cataclysm_spellbooks:gear_shift",
+      "level": 2
+    }
+  ],
+  "lightning_dragoon": [
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:volt_strike",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:ball_lightning",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:the_howling_tempest",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:skypiercer",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:amethyst_puncture",
+      "level": 4
+    }
+  ],
+  "maelstrom_sovereign": [
+    {
+      "id": "traveloptics:aqua_missiles",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:bubble_spray",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:hydroshot",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:jet_steam",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:rainfall",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:flood_slash",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:coral_barrage",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:tsunami",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:overflow",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:floodgate",
+      "level": 5
+    }
+  ],
+  "magispeller_legacy_sage": [
+    {
+      "id": "ias_spellbooks:restorative_rain",
+      "level": 5
+    },
+    {
+      "id": "ias_spellbooks:hellish_horde",
+      "level": 5
+    },
+    {
+      "id": "ias_spellbooks:zoom_n_boom",
+      "level": 5
+    },
+    {
+      "id": "ias_spellbooks:silken_breath",
+      "level": 5
+    }
+  ],
+  "maria_bloodstep": [
+    {
+      "id": "traveloptics:blood_howl",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:vigor_siphon",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:hemorrhaging_impact",
+      "level": 4
+    }
+  ],
+  "mecha_harbinger": [
+    {
+      "id": "traveloptics:rapid_laser",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:mechanized_predator",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:death_laser",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:em_pulse",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:emp_blast",
+      "level": 5
+    }
+  ],
+  "miasma_occultist": [
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 2
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 2
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:blink",
+      "level": 3
+    }
+  ],
+  "myrmex_stalker": [
+    {
+      "id": "irons_spellbooks:haste",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 3
+    },
+    {
+      "id": "ias_spellbooks:venomous_reborn",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:dragline",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:silken_breath",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:primal_pack",
+      "level": 4
+    }
+  ],
+  "naga_venom_dancer": [
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:poison_splash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:spider_aspect",
+      "level": 3
+    },
+    {
+      "id": "ias_spellbooks:venomous_reborn",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:dragline",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:silken_breath",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:primal_pack",
+      "level": 4
+    }
+  ],
+  "necromancer": [
+    {
+      "id": "irons_spellbooks:raise_dead",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:devour",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:wither_skull",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:poison_splash",
+      "level": 5
+    }
+  ],
+  "necrotic_cavalier": [
+    {
+      "id": "irons_spellbooks:summon_horse",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:raise_dead",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:wither_skull",
+      "level": 4
+    }
+  ],
+  "ocean_emperor": [
+    {
+      "id": "traveloptics:aqua_missiles",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:bubble_spray",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:hydroshot",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:jet_steam",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:rainfall",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:flood_slash",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:coral_barrage",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:tsunami",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:overflow",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:floodgate",
+      "level": 5
+    }
+  ],
+  "old_knight_bulwark": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 4
+    }
+  ],
+  "ornstein_dragoon": [
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 4
+    }
+  ],
+  "overgrowth_ranger": [
+    {
+      "id": "irons_spellbooks:root",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:oakskin",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:firefly_swarm",
+      "level": 3
+    }
+  ],
+  "paladin": [
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:sunbeam",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cleanse",
+      "level": 3
+    }
+  ],
+  "phantasm_rogue": [
+    {
+      "id": "irons_spellbooks:invisibility",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:blood_step",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:shadow_slash",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    }
+  ],
+  "pitborn_gladiator": [
+    {
+      "id": "cataclysm_spellbooks:infernal_strike",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:burning_judgment",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:hellish_blade",
+      "level": 4
+    }
+  ],
+  "pixie_saboteur": [
+    {
+      "id": "irons_spellbooks:invisibility",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:teleport",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    }
+  ],
+  "pixie_trickster": [
+    {
+      "id": "irons_spellbooks:heal",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:greater_heal",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:cloud_of_regeneration",
+      "level": 4
+    }
+  ],
+  "plague_doctor": [
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:poison_splash",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:cloud_of_regeneration",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:slow",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blight",
+      "level": 4
+    }
+  ],
+  "plague_warden": [
+    {
+      "id": "irons_spellbooks:blight",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:acid_orb",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:poison_breath",
+      "level": 4
+    }
+  ],
+  "planar_blast_sage": [
+    {
+      "id": "irons_spellbooks:eldritch_blast",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:sonic_boom",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:abyssal_shroud",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:counterspell",
+      "level": 3
+    }
+  ],
+  "primordial_shellbound_titan": [
+    {
+      "id": "traveloptics:primordial_steed",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:aerial_collapse",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:primal_pack",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:stele_cascade",
+      "level": 5
+    }
+  ],
+  "pumpkin_demolitionist": [
+    {
+      "id": "irons_spellbooks:lob_creeper",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:chain_creeper",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:magma_bomb",
+      "level": 3
+    }
+  ],
+  "pumpkin_warlock": [
+    {
+      "id": "irons_spellbooks:firecracker",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:lob_creeper",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:chain_creeper",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:raise_hell",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:scorch",
+      "level": 4
+    }
+  ],
+  "pyrium_artillery": [
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:magma_bomb",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:blaze_storm",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:flaming_barrage",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:wall_of_fire",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:heat_surge",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:infernal_strike",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:incineration",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:burning_judgment",
+      "level": 4
+    }
+  ],
+  "pyromancer": [
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:fire_breath",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:wall_of_fire",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:flaming_strike",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:firecracker",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:heat_surge",
+      "level": 4
+    }
+  ],
+  "rain_scribe": [
+    {
+      "id": "traveloptics:rainfall",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:jet_steam",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:tidal_grasp",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:coral_barrage",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:hydroshot",
+      "level": 3
+    }
+  ],
+  "ranah_dancing_blade": [
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:gyro_slash",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:quick_strike",
+      "level": 4
+    }
+  ],
+  "redeemer_absolver": [
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    }
+  ],
+  "reef_channeler": [
+    {
+      "id": "traveloptics:aqua_missiles",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:hydroshot",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:bubble_spray",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:flood_slash",
+      "level": 2
+    },
+    {
+      "id": "traveloptics:rainfall",
+      "level": 2
+    }
+  ],
+  "rime_malice_sovereign": [
+    {
+      "id": "cataclysm_spellbooks:conjure_thralls",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:cursed_rush",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:phantasmal_blade",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:forgone_rage",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:cryopiercer",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:malevolent_battlefield",
+      "level": 5
+    }
+  ],
+  "rlyeh_blast_prophet": [
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_bulwark",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravity_storm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravitation_pull",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_beam",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:echo_of_the_abyss",
+      "level": 5
+    }
+  ],
+  "ronin_mooncut": [
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:gyro_slash",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:quick_strike",
+      "level": 4
+    }
+  ],
+  "scorched_meteor_archon": [
+    {
+      "id": "cataclysm_spellbooks:meteor_spew",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:meteor_storm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:scorched_earth",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:piercing_bone",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:bone_storm",
+      "level": 5
+    }
+  ],
+  "scorpion_reaver": [
+    {
+      "id": "irons_spellbooks:poison_splash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:acid_orb",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 3
+    }
+  ],
+  "scrap_technician": [
+    {
+      "id": "cataclysm_spellbooks:laserbolt",
+      "level": 2
+    },
+    {
+      "id": "cataclysm_spellbooks:lock_on",
+      "level": 1
+    },
+    {
+      "id": "cataclysm_spellbooks:gear_shift",
+      "level": 1
+    },
+    {
+      "id": "cataclysm_spellbooks:hardware_update",
+      "level": 1
+    }
+  ],
+  "sculk_hexer": [
+    {
+      "id": "irons_spellbooks:eldritch_blast",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:sonic_boom",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:abyssal_shroud",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:counterspell",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 2
+    }
+  ],
+  "sculk_warlock": [
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sonic_boom",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:echo_of_the_abyss",
+      "level": 4
+    }
+  ],
+  "silver_lion_lancer": [
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    }
+  ],
+  "silverfish_queen": [
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:cloud_of_regeneration",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:counterspell",
+      "level": 3
+    },
+    {
+      "id": "ias_spellbooks:venomous_reborn",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:dragline",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:silken_breath",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:primal_pack",
+      "level": 4
+    }
+  ],
+  "siren_caller": [
+    {
+      "id": "irons_spellbooks:slow",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:gust",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:wololo",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:cloud_of_regeneration",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "sirocco_amethyst_hierophant": [
+    {
+      "id": "cataclysm_spellbooks:amethyst_puncture",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:monolith_crash",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:desert_winds",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:sandstorm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:conjure_amethyst_crab",
+      "level": 5
+    }
+  ],
+  "somake_abyssal_orb_sovereign": [
+    {
+      "id": "somakespells:cursed_connection",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravitation_pull",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:depth_charge",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravity_storm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_predator",
+      "level": 5
+    },
+    {
+      "id": "somakespells:abyssal_burn",
+      "level": 5
+    },
+    {
+      "id": "somakespells:abyssal_orbs",
+      "level": 5
+    }
+  ],
+  "somake_abyssium_apocalypse_oracle": [
+    {
+      "id": "somakespells:abyssal_burn",
+      "level": 5
+    },
+    {
+      "id": "somakespells:abyssal_orbs",
+      "level": 5
+    },
+    {
+      "id": "somakespells:cursed_connection",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravitation_pull",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:depth_charge",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravity_storm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_predator",
+      "level": 5
+    }
+  ],
+  "somake_abyssium_kraken_overlord": [
+    {
+      "id": "somakespells:abyssal_burn",
+      "level": 6
+    },
+    {
+      "id": "somakespells:abyssal_orbs",
+      "level": 6
+    },
+    {
+      "id": "somakespells:cursed_connection",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:gravitation_pull",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:depth_charge",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:gravity_storm",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_predator",
+      "level": 6
+    }
+  ],
+  "somake_abyssium_orb_archon": [
+    {
+      "id": "somakespells:abyssal_burn",
+      "level": 5
+    },
+    {
+      "id": "somakespells:abyssal_orbs",
+      "level": 5
+    },
+    {
+      "id": "somakespells:cursed_connection",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravitation_pull",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:depth_charge",
+      "level": 5
+    }
+  ],
+  "somake_axiomatic_core_engineer": [
+    {
+      "id": "somakespells:chain_connection",
+      "level": 5
+    },
+    {
+      "id": "somakespells:resonant_pulse",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:laserbolt",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:lock_on",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:emp_blast",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:software_update",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:hardware_update",
+      "level": 5
+    }
+  ],
+  "somake_axiomatic_orbital_overseer": [
+    {
+      "id": "cataclysm_spellbooks:overcharged",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:intrusion_prevention_system",
+      "level": 6
+    },
+    {
+      "id": "somakespells:chain_connection",
+      "level": 6
+    },
+    {
+      "id": "somakespells:resonant_pulse",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:laserbolt",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:lock_on",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:emp_blast",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:software_update",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:hardware_update",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:atomic_laser",
+      "level": 6
+    }
+  ],
+  "somake_bloodmark_apprentice": [
+    {
+      "id": "somakespells:blood_cut",
+      "level": 2
+    },
+    {
+      "id": "somakespells:bloodmark",
+      "level": 2
+    },
+    {
+      "id": "somakespells:blood_rush",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 2
+    }
+  ],
+  "somake_ceraunus_sparkcaller": [
+    {
+      "id": "somakespells:lightning_spark",
+      "level": 3
+    },
+    {
+      "id": "somakespells:lightning_ball",
+      "level": 3
+    },
+    {
+      "id": "somakespells:lightning_spear",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:thunderstorm",
+      "level": 3
+    }
+  ],
+  "somake_ceraunus_thunder_emperor": [
+    {
+      "id": "somakespells:lightning_cut",
+      "level": 6
+    },
+    {
+      "id": "somakespells:lightning_lash",
+      "level": 6
+    },
+    {
+      "id": "somakespells:ceraunus_dash",
+      "level": 6
+    },
+    {
+      "id": "somakespells:ceraunus_grasp",
+      "level": 6
+    },
+    {
+      "id": "somakespells:lightning_swarm",
+      "level": 6
+    },
+    {
+      "id": "somakespells:thunder_cloud",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 6
+    },
+    {
+      "id": "somakespells:lightning_spark",
+      "level": 6
+    },
+    {
+      "id": "somakespells:lightning_ball",
+      "level": 6
+    }
+  ],
+  "somake_crimson_bloodletter": [
+    {
+      "id": "somakespells:bloodmark",
+      "level": 3
+    },
+    {
+      "id": "somakespells:blood_rush",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 3
+    }
+  ],
+  "somake_crimson_rush_duelist": [
+    {
+      "id": "somakespells:blood_rush",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:heartstop",
+      "level": 4
+    },
+    {
+      "id": "somakespells:blood_cut",
+      "level": 4
+    }
+  ],
+  "somake_cursed_blood_connectionist": [
+    {
+      "id": "somakespells:blood_rush",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:heartstop",
+      "level": 5
+    },
+    {
+      "id": "somakespells:blood_cut",
+      "level": 5
+    },
+    {
+      "id": "somakespells:bloodmark",
+      "level": 5
+    }
+  ],
+  "somake_dawn_guardian_sage": [
+    {
+      "id": "somakespells:blessed_connection",
+      "level": 4
+    },
+    {
+      "id": "somakespells:guardian_connection",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cleanse",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 4
+    }
+  ],
+  "somake_dawnlit_acolyte": [
+    {
+      "id": "somakespells:blessing",
+      "level": 2
+    },
+    {
+      "id": "somakespells:blessed_connection",
+      "level": 2
+    },
+    {
+      "id": "somakespells:guardian_connection",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 2
+    }
+  ],
+  "somake_dawnlit_seraph_sage": [
+    {
+      "id": "somakespells:blessing",
+      "level": 5
+    },
+    {
+      "id": "somakespells:blessed_connection",
+      "level": 5
+    },
+    {
+      "id": "somakespells:guardian_connection",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:cleanse",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sunbeam",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:greater_heal",
+      "level": 5
+    }
+  ],
+  "somake_dawnlit_solar_archangel": [
+    {
+      "id": "somakespells:blessing",
+      "level": 6
+    },
+    {
+      "id": "somakespells:blessed_connection",
+      "level": 6
+    },
+    {
+      "id": "somakespells:guardian_connection",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:cleanse",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:sunbeam",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:greater_heal",
+      "level": 6
+    }
+  ],
+  "somake_ember_spark_reader": [
+    {
+      "id": "somakespells:fire_blast",
+      "level": 2
+    },
+    {
+      "id": "somakespells:combustion",
+      "level": 2
+    },
+    {
+      "id": "somakespells:fire_orbs",
+      "level": 2
+    },
+    {
+      "id": "somakespells:eruption",
+      "level": 2
+    }
+  ],
+  "somake_ender_corruption_archon": [
+    {
+      "id": "somakespells:ender_corruption",
+      "level": 5
+    },
+    {
+      "id": "somakespells:cursed_connection",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:teleport",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:black_hole",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_rune",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_bulwark",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 5
+    }
+  ],
+  "somake_evoker_fortitude_scribe": [
+    {
+      "id": "somakespells:evocation_fortitude",
+      "level": 3
+    },
+    {
+      "id": "somakespells:damned_demomans",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:fang_strike",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:fang_ward",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 3
+    }
+  ],
+  "somake_fang_invoker_novice": [
+    {
+      "id": "somakespells:evocation_fortitude",
+      "level": 2
+    },
+    {
+      "id": "somakespells:damned_demomans",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:fang_strike",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:fang_ward",
+      "level": 2
+    }
+  ],
+  "somake_frostvein_absolute_zero": [
+    {
+      "id": "somakespells:permafrost",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:ray_of_frost",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:ice_spikes",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:ice_tomb",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:cone_of_cold",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:frostbite",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:ice_block",
+      "level": 6
+    }
+  ],
+  "somake_frostvein_apprentice": [
+    {
+      "id": "somakespells:permafrost",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:ray_of_frost",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:ice_spikes",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:ice_tomb",
+      "level": 3
+    }
+  ],
+  "somake_glacial_serpent_adept": [
+    {
+      "id": "irons_spellbooks:ray_of_frost",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ice_spikes",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ice_tomb",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cone_of_cold",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:frostbite",
+      "level": 4
+    }
+  ],
+  "somake_guardian_gospel_warden": [
+    {
+      "id": "somakespells:guardian_connection",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:cleanse",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sunbeam",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:greater_heal",
+      "level": 5
+    }
+  ],
+  "somake_infernal_apocalypse_lord": [
+    {
+      "id": "somakespells:fire_blast",
+      "level": 6
+    },
+    {
+      "id": "somakespells:combustion",
+      "level": 6
+    },
+    {
+      "id": "somakespells:fire_orbs",
+      "level": 6
+    },
+    {
+      "id": "somakespells:eruption",
+      "level": 6
+    },
+    {
+      "id": "somakespells:firestorm_vortex",
+      "level": 6
+    },
+    {
+      "id": "somakespells:ignis_shield",
+      "level": 6
+    },
+    {
+      "id": "somakespells:incinerator_slash",
+      "level": 6
+    },
+    {
+      "id": "somakespells:apocalyptic_burst",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:magma_bomb",
+      "level": 6
+    }
+  ],
+  "somake_invoker_canon_emperor": [
+    {
+      "id": "somakespells:evocation_fortitude",
+      "level": 6
+    },
+    {
+      "id": "somakespells:damned_demomans",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:fang_strike",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:fang_ward",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:summon_swords",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:sword_of_the_ancients",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:conjure_koboldiator",
+      "level": 6
+    }
+  ],
+  "somake_overgrowth_herbalist": [
+    {
+      "id": "somakespells:overgrowth",
+      "level": 3
+    },
+    {
+      "id": "somakespells:earthbound",
+      "level": 3
+    },
+    {
+      "id": "somakespells:ram_tchum",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 3
+    }
+  ],
+  "somake_permafrost_channeler": [
+    {
+      "id": "somakespells:permafrost",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ray_of_frost",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ice_spikes",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:frostwave",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ice_tomb",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cone_of_cold",
+      "level": 4
+    }
+  ],
+  "somake_phantom_invoker": [
+    {
+      "id": "somakespells:damned_demomans",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fang_strike",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fang_ward",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:summon_swords",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:sword_of_the_ancients",
+      "level": 4
+    }
+  ],
+  "somake_royal_invoker_canon": [
+    {
+      "id": "somakespells:evocation_fortitude",
+      "level": 5
+    },
+    {
+      "id": "somakespells:damned_demomans",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:fang_strike",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:fang_ward",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:summon_vex",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:summon_swords",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:sword_of_the_ancients",
+      "level": 5
+    }
+  ],
+  "somake_sanguine_crimson_seraph": [
+    {
+      "id": "somakespells:blood_cut",
+      "level": 6
+    },
+    {
+      "id": "somakespells:bloodmark",
+      "level": 6
+    },
+    {
+      "id": "somakespells:blood_rush",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:heartstop",
+      "level": 6
+    }
+  ],
+  "somake_sanguine_markbinder": [
+    {
+      "id": "somakespells:blood_cut",
+      "level": 4
+    },
+    {
+      "id": "somakespells:bloodmark",
+      "level": 4
+    },
+    {
+      "id": "somakespells:blood_rush",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 4
+    }
+  ],
+  "somake_sanguine_testament_archon": [
+    {
+      "id": "somakespells:blood_cut",
+      "level": 5
+    },
+    {
+      "id": "somakespells:bloodmark",
+      "level": 5
+    },
+    {
+      "id": "somakespells:blood_rush",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:blood_needles",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:heartstop",
+      "level": 5
+    }
+  ],
+  "somake_sculkborne_omenlord": [
+    {
+      "id": "somakespells:reverberation",
+      "level": 5
+    },
+    {
+      "id": "somakespells:resonant_pulse",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 5
+    },
+    {
+      "id": "somakespells:chain_connection",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:eldritch_blast",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sonic_boom",
+      "level": 5
+    },
+    {
+      "id": "somakespells:eldritch_gambit",
+      "level": 5
+    },
+    {
+      "id": "somakespells:slumber_melody",
+      "level": 5
+    }
+  ],
+  "somake_starless_gambit_warlock": [
+    {
+      "id": "somakespells:eldritch_gambit",
+      "level": 5
+    },
+    {
+      "id": "somakespells:slumber_melody",
+      "level": 5
+    },
+    {
+      "id": "somakespells:reverberation",
+      "level": 5
+    },
+    {
+      "id": "somakespells:resonant_pulse",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 5
+    },
+    {
+      "id": "somakespells:chain_connection",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:eldritch_blast",
+      "level": 5
+    }
+  ],
+  "somake_starless_horror_archon": [
+    {
+      "id": "somakespells:eldritch_gambit",
+      "level": 5
+    },
+    {
+      "id": "somakespells:slumber_melody",
+      "level": 5
+    },
+    {
+      "id": "somakespells:reverberation",
+      "level": 5
+    },
+    {
+      "id": "somakespells:resonant_pulse",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 5
+    },
+    {
+      "id": "somakespells:chain_connection",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:eldritch_blast",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sonic_boom",
+      "level": 5
+    }
+  ],
+  "somake_starless_sculk_moon": [
+    {
+      "id": "somakespells:eldritch_gambit",
+      "level": 6
+    },
+    {
+      "id": "somakespells:slumber_melody",
+      "level": 6
+    },
+    {
+      "id": "somakespells:reverberation",
+      "level": 6
+    },
+    {
+      "id": "somakespells:resonant_pulse",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 6
+    },
+    {
+      "id": "somakespells:chain_connection",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:eldritch_blast",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:sonic_boom",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:the_forgotten_beast",
+      "level": 6
+    }
+  ],
+  "somake_storm_pulse_initiate": [
+    {
+      "id": "somakespells:lightning_spark",
+      "level": 2
+    },
+    {
+      "id": "somakespells:lightning_ball",
+      "level": 2
+    },
+    {
+      "id": "somakespells:lightning_spear",
+      "level": 2
+    },
+    {
+      "id": "somakespells:lightning_strike",
+      "level": 2
+    }
+  ],
+  "somake_storm_scripture_tempest": [
+    {
+      "id": "somakespells:lightning_cut",
+      "level": 5
+    },
+    {
+      "id": "somakespells:lightning_lash",
+      "level": 5
+    },
+    {
+      "id": "somakespells:ceraunus_dash",
+      "level": 5
+    },
+    {
+      "id": "somakespells:ceraunus_grasp",
+      "level": 5
+    },
+    {
+      "id": "somakespells:lightning_swarm",
+      "level": 5
+    },
+    {
+      "id": "somakespells:thunder_cloud",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 5
+    },
+    {
+      "id": "somakespells:lightning_field",
+      "level": 5
+    }
+  ],
+  "somake_thundercloud_savant": [
+    {
+      "id": "somakespells:lightning_spear",
+      "level": 4
+    },
+    {
+      "id": "somakespells:lightning_strike",
+      "level": 4
+    },
+    {
+      "id": "somakespells:lightning_cut",
+      "level": 4
+    },
+    {
+      "id": "somakespells:lightning_lash",
+      "level": 4
+    },
+    {
+      "id": "somakespells:ceraunus_dash",
+      "level": 4
+    },
+    {
+      "id": "somakespells:ceraunus_grasp",
+      "level": 4
+    }
+  ],
+  "somake_tidebound_ocean_emperor": [
+    {
+      "id": "somakespells:water_ball",
+      "level": 6
+    },
+    {
+      "id": "somakespells:water_spear",
+      "level": 6
+    },
+    {
+      "id": "somakespells:water_control",
+      "level": 6
+    },
+    {
+      "id": "somakespells:hydro_slash",
+      "level": 6
+    },
+    {
+      "id": "somakespells:sea_serpent",
+      "level": 6
+    },
+    {
+      "id": "somakespells:sea_serpent_jet",
+      "level": 6
+    },
+    {
+      "id": "somakespells:submerge",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:hydroshot",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:aqua_missiles",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:rainfall",
+      "level": 6
+    }
+  ],
+  "somake_tidebound_serpent_archon": [
+    {
+      "id": "somakespells:water_ball",
+      "level": 5
+    },
+    {
+      "id": "somakespells:water_spear",
+      "level": 5
+    },
+    {
+      "id": "somakespells:water_control",
+      "level": 5
+    },
+    {
+      "id": "somakespells:hydro_slash",
+      "level": 5
+    },
+    {
+      "id": "somakespells:sea_serpent",
+      "level": 5
+    },
+    {
+      "id": "somakespells:sea_serpent_jet",
+      "level": 5
+    },
+    {
+      "id": "somakespells:submerge",
+      "level": 5
+    }
+  ],
+  "somake_verdant_overgrowth_archon": [
+    {
+      "id": "somakespells:overgrowth",
+      "level": 5
+    },
+    {
+      "id": "somakespells:earthbound",
+      "level": 5
+    },
+    {
+      "id": "somakespells:ram_tchum",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:firefly_swarm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:desert_winds",
+      "level": 5
+    }
+  ],
+  "somake_verdant_sprout_sage": [
+    {
+      "id": "somakespells:overgrowth",
+      "level": 2
+    },
+    {
+      "id": "somakespells:earthbound",
+      "level": 2
+    },
+    {
+      "id": "somakespells:ram_tchum",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 2
+    }
+  ],
+  "somake_verdant_worldroot_titan": [
+    {
+      "id": "somakespells:overgrowth",
+      "level": 6
+    },
+    {
+      "id": "somakespells:earthbound",
+      "level": 6
+    },
+    {
+      "id": "somakespells:ram_tchum",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:firefly_swarm",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:desert_winds",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:sandstorm",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:primal_pack",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:primordial_steed",
+      "level": 6
+    }
+  ],
+  "somake_vineheart_mender": [
+    {
+      "id": "somakespells:earthbound",
+      "level": 3
+    },
+    {
+      "id": "somakespells:ram_tchum",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:firefly_swarm",
+      "level": 3
+    }
+  ],
+  "somake_void_corruption_neophyte": [
+    {
+      "id": "somakespells:ender_corruption",
+      "level": 2
+    },
+    {
+      "id": "somakespells:cursed_connection",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:teleport",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:black_hole",
+      "level": 2
+    }
+  ],
+  "somake_voidbound_eclipse_reaper": [
+    {
+      "id": "somakespells:ender_corruption",
+      "level": 6
+    },
+    {
+      "id": "somakespells:cursed_connection",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:black_hole",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:teleport",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:void_rune",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:void_bulwark",
+      "level": 6
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:the_forgotten_beast",
+      "level": 6
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 6
+    }
+  ],
+  "somake_voidbound_reaper": [
+    {
+      "id": "somakespells:ender_corruption",
+      "level": 5
+    },
+    {
+      "id": "somakespells:cursed_connection",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:black_hole",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:teleport",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_rune",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_bulwark",
+      "level": 5
+    }
+  ],
+  "somake_wildroot_warden": [
+    {
+      "id": "somakespells:ram_tchum",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:firefly_swarm",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:desert_winds",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:sandstorm",
+      "level": 4
+    }
+  ],
+  "soul_duelist": [
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:devour",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:heartstop",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    }
+  ],
+  "soul_reaver": [
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ray_of_siphoning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:shadow_slash",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:abyssal_shroud",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    }
+  ],
+  "spectral_miner": [
+    {
+      "id": "irons_spellbooks:spectral_hammer",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:touch_dig",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:haste",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:shield",
+      "level": 3
+    }
+  ],
+  "spellblade": [
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:flaming_strike",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:fire_breath",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:firecracker",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:astral_sense",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    }
+  ],
+  "spider_cultist": [
+    {
+      "id": "irons_spellbooks:spider_aspect",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:root",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:venomous_reborn",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:dragline",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:silken_breath",
+      "level": 4
+    }
+  ],
+  "storm_aegis": [
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:the_howling_tempest",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:skypiercer",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:amethyst_puncture",
+      "level": 4
+    }
+  ],
+  "storm_horn_herald": [
+    {
+      "id": "irons_spellbooks:thunderstorm",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:gust",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:ascension",
+      "level": 3
+    },
+    {
+      "id": "traveloptics:galena_shatter",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:the_howling_tempest",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:skypiercer",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:amethyst_puncture",
+      "level": 4
+    }
+  ],
+  "storm_rapier": [
+    {
+      "id": "irons_spellbooks:volt_strike",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 3
+    }
+  ],
+  "stormcaller": [
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:thunderstorm",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 6
+    },
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:ascension",
+      "level": 3
+    }
+  ],
+  "stormtide_oracle": [
+    {
+      "id": "traveloptics:aqua_missiles",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:hydroshot",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:jet_steam",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:rainfall",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:tidal_grasp",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:coral_barrage",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:tsunami",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:floodgate",
+      "level": 4
+    }
+  ],
+  "sun_priest": [
+    {
+      "id": "irons_spellbooks:sunbeam",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:guiding_bolt",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:greater_heal",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blessing_of_life",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cleanse",
+      "level": 4
+    }
+  ],
+  "sunbird_oracle": [
+    {
+      "id": "irons_spellbooks:sunbeam",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:angel_wing",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:blessing_of_life",
+      "level": 4
+    }
+  ],
+  "sunscar_desert_emperor": [
+    {
+      "id": "traveloptics:summon_desert_dwellers",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:nullflare",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:sword_of_the_ancients",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:stele_cascade",
+      "level": 5
+    }
+  ],
+  "sunset_wing_vanguard": [
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    }
+  ],
+  "sunsteel_duelist": [
+    {
+      "id": "irons_spellbooks:sunbeam",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:guiding_bolt",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:heal",
+      "level": 4
+    }
+  ],
+  "supernova_starbinder": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:blink",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:astral_sense",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:supernova",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:shear_of_the_stars",
+      "level": 4
+    }
+  ],
+  "tentacle_lacerator": [
+    {
+      "id": "cataclysm_spellbooks:void_beam",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_predator",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:depth_charge",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_blast",
+      "level": 2
+    }
+  ],
+  "thunder_dragon_priest": [
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:thunderstorm",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:em_pulse",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:rapid_laser",
+      "level": 4
+    }
+  ],
+  "thunder_scribe": [
+    {
+      "id": "irons_spellbooks:chain_lightning",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:electrocute",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:lightning_lance",
+      "level": 5
+    }
+  ],
+  "tide_apprentice": [
+    {
+      "id": "traveloptics:hydroshot",
+      "level": 2
+    },
+    {
+      "id": "traveloptics:aqua_missiles",
+      "level": 2
+    },
+    {
+      "id": "traveloptics:bubble_spray",
+      "level": 1
+    },
+    {
+      "id": "traveloptics:rainfall",
+      "level": 1
+    }
+  ],
+  "tide_tear_warlock": [
+    {
+      "id": "cataclysm_spellbooks:void_beam",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:void_rune",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:abyssal_slash",
+      "level": 3
+    },
+    {
+      "id": "cataclysm_spellbooks:tidal_grab",
+      "level": 2
+    },
+    {
+      "id": "cataclysm_spellbooks:void_bulwark",
+      "level": 2
+    }
+  ],
+  "trollhide_mauler": [
+    {
+      "id": "irons_spellbooks:stomp",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:shockwave",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    }
+  ],
+  "twinned_vowblade": [
+    {
+      "id": "irons_spellbooks:healing_circle",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    }
+  ],
+  "umvuthana_fear": [
+    {
+      "id": "irons_spellbooks:invisibility",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:slow",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "umvuthana_fury": [
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:blood_slash",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "ias_spellbooks:snack_attack",
+      "level": 4
+    }
+  ],
+  "vampire_bane": [
+    {
+      "id": "irons_spellbooks:divine_smite",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:guiding_bolt",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:cleanse",
+      "level": 4
+    }
+  ],
+  "velvet_cutpurse": [
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:gyro_slash",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:quick_strike",
+      "level": 4
+    }
+  ],
+  "void_binder": [
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:black_hole",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:blink",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:the_forgotten_beast",
+      "level": 5
+    }
+  ],
+  "void_obliterator_warlord": [
+    {
+      "id": "cataclysm_spellbooks:void_rune",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:void_bulwark",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravity_storm",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravitation_pull",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 5
+    }
+  ],
+  "void_sentinel": [
+    {
+      "id": "irons_spellbooks:black_hole",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:teleport",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:void_eruption",
+      "level": 4
+    }
+  ],
+  "void_spark_scholar": [
+    {
+      "id": "irons_spellbooks:eldritch_blast",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:sculk_tentacles",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:planar_sight",
+      "level": 2
+    },
+    {
+      "id": "irons_spellbooks:shield",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:teleport",
+      "level": 2
+    }
+  ],
+  "void_tome_archon": [
+    {
+      "id": "traveloptics:shadowed_miasma",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:orbital_void",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:eternal_sentinel",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:vortex_punch",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:conjure_void_tomes",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:cursed_minefield",
+      "level": 5
+    },
+    {
+      "id": "cataclysm_spellbooks:gravity_storm",
+      "level": 5
+    }
+  ],
+  "voidglass_cutpurse": [
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:invisibility",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:blood_step",
+      "level": 5
+    },
+    {
+      "id": "traveloptics:spectral_blink",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    }
+  ],
+  "wandering_spellblade": [
+    {
+      "id": "irons_spellbooks:charge",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fortify",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:echoing_strikes",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:sword_of_the_ancients",
+      "level": 3
+    }
+  ],
+  "wasp_alchemist": [
+    {
+      "id": "irons_spellbooks:poison_arrow",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:acid_orb",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:firefly_swarm",
+      "level": 4
+    }
+  ],
+  "witch_hunter": [
+    {
+      "id": "irons_spellbooks:counterspell",
+      "level": 5
+    },
+    {
+      "id": "irons_spellbooks:evasion",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:invisibility",
+      "level": 3
+    },
+    {
+      "id": "irons_spellbooks:slow",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:astral_sense",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:psychic_bolt",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:reversal",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:dimensional_rift",
+      "level": 4
+    }
+  ],
+  "wyrmscale_halberdier": [
+    {
+      "id": "cataclysm_spellbooks:infernal_strike",
+      "level": 4
+    },
+    {
+      "id": "irons_spellbooks:fireball",
+      "level": 4
+    },
+    {
+      "id": "traveloptics:burning_judgment",
+      "level": 4
+    },
+    {
+      "id": "cataclysm_spellbooks:hellish_blade",
+      "level": 4
+    }
+  ]
+}

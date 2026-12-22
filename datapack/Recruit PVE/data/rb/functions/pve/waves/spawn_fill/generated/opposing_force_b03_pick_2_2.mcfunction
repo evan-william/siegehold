@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:silverfish ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEOpposingForce","PVEReferenceNew"],CustomName:'{"text":"Hanging Spider","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,2366 @@
+{
+  "client": [
+    {
+      "file": "[1.20.1][Forge] RPG-HUD-3.10.3.jar",
+      "sha256": "9a1491701e3438ee9b731f1310f1eea92e319f3e9397935e87cf852fc6c7f0fb",
+      "name": "RPG-HUD",
+      "mods": [
+        "rpghud"
+      ],
+      "project": null,
+      "license": "GNU GPLv3",
+      "included": false
+    },
+    {
+      "file": "alexscaves-2.0.2.jar",
+      "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0",
+      "name": "Alex's Caves",
+      "mods": [
+        "alexscaves"
+      ],
+      "project": "https://github.com/AlexModGuy/AlexsCaves/issues",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+      "included": false
+    },
+    {
+      "file": "alexsmobs-1.22.9.jar",
+      "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+      "name": "Alex's Mobs",
+      "mods": [
+        "alexsmobs"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+      "included": false
+    },
+    {
+      "file": "AmbientSounds_FORGE_v6.3.8_mc1.20.1.jar",
+      "sha256": "41688a2ba90e5b07beb0e1844cfd0b21a4294b1073de144ae0a7f519b336a18b",
+      "name": "AmbientSounds",
+      "mods": [
+        "ambientsounds"
+      ],
+      "project": "https://modrinth.com/mod/ambientsounds",
+      "license": "LGPL-3.0-only",
+      "included": false
+    },
+    {
+      "file": "ApothicAttributes-1.20.1-1.3.7.jar",
+      "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+      "name": "Apothic Attributes",
+      "mods": [
+        "attributeslib"
+      ],
+      "project": null,
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "archers_paradox-1.20.1-5.0.0.17.jar",
+      "sha256": "e67f1c2b3bf35ce0ee53f2a62a73231dcbe37a172e54eabe65ee5486a45f5da6",
+      "name": "Archer's Paradox",
+      "mods": [
+        "archers_paradox"
+      ],
+      "project": "https://github.com/cofh/feedback",
+      "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+      "included": false
+    },
+    {
+      "file": "architectury-9.2.14-forge.jar",
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "name": "Architectury",
+      "mods": [
+        "architectury"
+      ],
+      "project": "https://github.com/shedaniel/architectury/issues",
+      "license": "GNU LGPLv3",
+      "included": false
+    },
+    {
+      "file": "attributeskilltreeview-0.1.0.jar",
+      "sha256": "efa9180c60f78e581234aa183cfd43edaa7361b48204d15b8aab0ecc1bcd0cf8",
+      "name": "Attribute Skill Tree View",
+      "mods": [
+        "attributeskilltreeview"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/attributeskilltreeview-0.1.0.jar"
+    },
+    {
+      "file": "azurelib-neo-1.20.1-3.1.10.jar",
+      "sha256": "7bbd1069a82b72d8a63baa21e86aba35f14f47285edef84b318c62fe4ed88b4e",
+      "name": "AzureLib",
+      "mods": [
+        "azurelib"
+      ],
+      "project": "https://modrinth.com/mod/azurelib",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "balm-forge-1.20.1-7.3.38-all.jar",
+      "sha256": "cbe8008218f0f574bc1f78b532cac5f978c33bf36ae2e14805340eab445fdb08",
+      "name": "Balm",
+      "mods": [
+        "balm"
+      ],
+      "project": "https://github.com/TwelveIterationMods/Balm/issues",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "battlemusic-1.20.1-1.1.1.jar",
+      "sha256": "5f5faed4cf703bbaad210a5d0b949dee9822f3157c0f927fbd1ffa744a06aa5f",
+      "name": "Battle Music",
+      "mods": [
+        "battlemusic"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "bettercombat-forge-1.9.0+1.20.1.jar",
+      "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1",
+      "name": "Better Combat",
+      "mods": [
+        "bettercombat"
+      ],
+      "project": null,
+      "license": "GPL-3.0",
+      "included": false
+    },
+    {
+      "file": "bettermobcombat-recruitsfix-1.20.1-1.3.1.jar",
+      "sha256": "75ae201e686c5c1c70e3e5ec16522490bf9d4264c770cbc77ebb83b9a9cd34ba",
+      "name": "Better Mob Combat",
+      "mods": [
+        "bettermobcombat"
+      ],
+      "project": null,
+      "license": "C0-1.0",
+      "included": false
+    },
+    {
+      "file": "BetterThirdPerson-Forge-1.20-1.9.0.jar",
+      "sha256": "e8b575996cc5ff40e010161cca8923b8367ce210999da7f00487d4ce0de63755",
+      "name": "Better Third Person",
+      "mods": [
+        "betterthirdperson"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "blueprint-1.20.1-7.1.4.jar",
+      "sha256": "41152bfac14637edbf3dd868e92c19a48c6c0a25513a2ecdada2366593c883c0",
+      "name": "Blueprint",
+      "mods": [
+        "blueprint"
+      ],
+      "project": "https://github.com/team-abnormals/blueprint/issues",
+      "license": "https://github.com/team-abnormals/blueprint/blob/main/LICENSE.txt",
+      "included": false
+    },
+    {
+      "file": "bmcfix-forge-1.0.2.jar",
+      "sha256": "e3835978565f12206ff095a7ee97fd8d21b8bc7b1b4adc5b572da84d6558f650",
+      "name": "Better Mob Combat Fix",
+      "mods": [
+        "bmcfix"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "born_in_chaos_[Forge]1.20.1_1.7.5.jar",
+      "sha256": "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d",
+      "name": "Born in Chaos ",
+      "mods": [
+        "born_in_chaos_v1"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "caelus-forge-3.2.0+1.20.1.jar",
+      "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368",
+      "name": "Caelus API",
+      "mods": [
+        "caelus"
+      ],
+      "project": "https://github.com/TheIllusiveC4/Caelus",
+      "license": "LGPL-3.0-or-later",
+      "included": false
+    },
+    {
+      "file": "cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
+      "sha256": "e177494251434c5f04ebc065e6e1c478a327dcd14dd2550bde38adc640ff4ae8",
+      "name": "Cataclysm: Spellbooks",
+      "mods": [
+        "cataclysm_spellbooks"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "citadel-2.6.3-1.20.1.jar",
+      "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+      "name": "Citadel",
+      "mods": [
+        "citadel"
+      ],
+      "project": "https://github.com/Alex-the-666/Citadel",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+      "included": false
+    },
+    {
+      "file": "classprogression-0.1.0.jar",
+      "sha256": "b91c145f338266558703b99873e964b388eb7e61f47b0e88244f6e5b084dab8c",
+      "name": "Class Progression",
+      "mods": [
+        "classprogression"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/classprogression-0.1.0.jar"
+    },
+    {
+      "file": "classskilltree-0.1.0.jar",
+      "sha256": "51e259114110796aa834332e31c195f6086d3eea563019c183bc2cb589191f30",
+      "name": "Class Skill Tree",
+      "mods": [
+        "classskilltree",
+        "siege_enemy_building"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/classskilltree-0.1.0.jar"
+    },
+    {
+      "file": "cloth-config-11.1.136-forge.jar",
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "name": "Cloth Config v10 API",
+      "mods": [
+        "cloth_config"
+      ],
+      "project": "https://github.com/architectury/ClothConfig/issues/",
+      "license": "GNU LGPLv3",
+      "included": false
+    },
+    {
+      "file": "cofh_core-1.20.1-11.0.2.56.jar",
+      "sha256": "d7cd3ec8083e294e17cb50fe607b416c1dc83ce885e53ba3995d86e028f790e0",
+      "name": "CoFH Core",
+      "mods": [
+        "cofh_core"
+      ],
+      "project": "https://github.com/cofh/feedback",
+      "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+      "included": false
+    },
+    {
+      "file": "combatroll-forge-1.3.3+1.20.1.jar",
+      "sha256": "e20a4693ff734e5c61dc3fcc32e77c6b850722f2e208728e8643e279d6085b30",
+      "name": "Combat Roll",
+      "mods": [
+        "combatroll"
+      ],
+      "project": "https://github.com/ZsoltMolnarrr/CombatRoll/issues",
+      "license": "GPL-3.0",
+      "included": false
+    },
+    {
+      "file": "coroutil-forge-1.20.1-1.3.7.jar",
+      "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f",
+      "name": "CoroUtil",
+      "mods": [
+        "coroutil"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "corpse-forge-1.20.1-1.0.23.jar",
+      "sha256": "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c",
+      "name": "Corpse",
+      "mods": [
+        "corpse"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/corpse",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "CreativeCore_FORGE_v2.12.37_mc1.20.1.jar",
+      "sha256": "c6073eb7423f92709aef1e934da00983f6d4e8f05508ba0daa7287600869b441",
+      "name": "CreativeCore",
+      "mods": [
+        "creativecore"
+      ],
+      "project": "https://modrinth.com/mod/creativecore",
+      "license": "LGPL-3.0-only",
+      "included": false
+    },
+    {
+      "file": "crust-1.20.1-4.17.27.jar",
+      "sha256": "f9f6fd56ed503c17d2654b9c63bc6911bf9c1472bc8f4ce263f47f2da19df592",
+      "name": "Crust",
+      "mods": [
+        "crust"
+      ],
+      "project": "https://github.com/FatherToast/Crust/issues/",
+      "license": "GNU General Public License v3.0",
+      "included": false
+    },
+    {
+      "file": "curios-forge-5.14.1+1.20.1.jar",
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "name": "Curios API",
+      "mods": [
+        "curios"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/curios",
+      "license": "LGPL-3.0-or-later",
+      "included": false
+    },
+    {
+      "file": "CustomBossbars-ProyectSolo-1.0.0.jar",
+      "sha256": "e100f331bad09fb503d4e0093347f829553912120c913ff89f2a4b3ff97837ae",
+      "name": "Custom Bossbars - Proyect solo",
+      "mods": [
+        "proyectosolobossbar"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "darkness-forge-1.20.1-2.0.103-fork.jar",
+      "sha256": "6a1e7db25ad3eeb48642ac2fa3d5a61043e32493c9fda7f0631ba4f3f4cc3fd4",
+      "name": "True Darkness",
+      "mods": [
+        "darkness"
+      ],
+      "project": null,
+      "license": "LGPL-3.0",
+      "included": false
+    },
+    {
+      "file": "dummmmmmy-1.20-2.0.12-forge.jar",
+      "sha256": "bd7f168ec56f14a25d36d9d0dc4d281e88f77b1ba678907b5c570e5c051a5ca4",
+      "name": "MmmMmmMmmMmm",
+      "mods": [
+        "dummmmmmy"
+      ],
+      "project": "https://github.com/MehVahdJukaar/DuMmmMmmy/issues/issues",
+      "license": "Supplementaries Team License v.1.5",
+      "included": false
+    },
+    {
+      "file": "embeddium-0.3.31+mc1.20.1.jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "name": "Embeddium",
+      "mods": [
+        "embeddium",
+        "rubidium"
+      ],
+      "project": null,
+      "license": "LGPL-3.0-only",
+      "included": false
+    },
+    {
+      "file": "enemyexpansion-2.3.1-forge-1.20.1.jar",
+      "sha256": "c7b13fc90273427594aaf83e436999c0ea5ecb44b30a8049dcd3323ce23e7268",
+      "name": "Enemy Expansion",
+      "mods": [
+        "enemyexpansion"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "ensorcellation-1.20.1-5.0.2.24.jar",
+      "sha256": "84cb18702db2a26dfd5a21ff007e2bcf40e16092adf7b2a33b8489987c4d7b45",
+      "name": "Ensorcellation",
+      "mods": [
+        "ensorcellation"
+      ],
+      "project": "https://github.com/cofh/feedback",
+      "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+      "included": false
+    },
+    {
+      "file": "entity_model_features-3.2.4-1.20.1-forge.jar",
+      "sha256": "0984570913a154ef65ebca54ac797fec11721c5e24aeceeb285b8ca2f562b35e",
+      "name": "Entity Model Features",
+      "mods": [
+        "entity_model_features"
+      ],
+      "project": "https://github.com/Traben-0/Entity_Texture_Features/issues",
+      "license": "LGPL-3.0",
+      "included": false
+    },
+    {
+      "file": "entity_texture_features_1.20.1-forge-7.1.jar",
+      "sha256": "96b70f55efc64e5149ff977f065385d1634b8cbb71be856a0c7261c62c92f18c",
+      "name": "Entity Texture Features",
+      "mods": [
+        "entity_texture_features"
+      ],
+      "project": "https://github.com/Traben-0/EmissiveMod/issues",
+      "license": "LGPL-3.0",
+      "included": false
+    },
+    {
+      "file": "entityculling-forge-1.10.2-mc1.20.1.jar",
+      "sha256": "34da8e10cf31ade2b86b02e4f55c4d3b480a0992148ac12f9ec49eb7be4bfda0",
+      "name": "EntityCulling",
+      "mods": [
+        "entityculling"
+      ],
+      "project": "https://modrinth.com/mod/entityculling",
+      "license": "tr7zw Protective License",
+      "included": false
+    },
+    {
+      "file": "epic-knights-1.20.1-forge-10.11.jar",
+      "sha256": "6043fdc77ea9651b1293e8602c8e858c728628f6f6b6e9efa247e4281f4ca733",
+      "name": "Epic-Knights: Shields, Armor and Weapons",
+      "mods": [
+        "magistuarmory"
+      ],
+      "project": "https://github.com/Magistu/Epic-Knights/issues",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "epic-knights-addon-1.20.x-forge-2.6.jar",
+      "sha256": "cbaf743ce72199d2007fc9d9199be28d2f805a81a837230cf0d6e8ce828cd193",
+      "name": "Epic Knights: Addon",
+      "mods": [
+        "magistuarmoryaddon"
+      ],
+      "project": "https://github.com/Magistu/Epic-Knights-Addon/issues",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "epic-knights-dark-ages-1.20.x-forge-1.1.jar",
+      "sha256": "227279de86f19e44be7a05f4ea187dd3b083d17e321179d3b8da224ed545c6ae",
+      "name": "Epic Knights: Dark Ages",
+      "mods": [
+        "darkagesarmory"
+      ],
+      "project": "https://github.com/Magistu/Epic-Knights-Dark-Ages/issues",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "epic-knights-slavic-armory-1.20.x-forge-2.1.jar",
+      "sha256": "f22f6f92475271f515b226f4496fffddacdd712a31f195413afa4b925a35c22d",
+      "name": "Epic Knights: Slavic Armory",
+      "mods": [
+        "slavicarmory"
+      ],
+      "project": "https://github.com/Magistu/Epic-Knights-Slavic-Armory/issues",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "fantasy_armor-forge-1.2.4-1.20.1.jar",
+      "sha256": "60723448eb979d29da51bd6fe71e6ef1b695decd3d91da76f1e970664bf80693",
+      "name": "Fantasy Armor",
+      "mods": [
+        "fantasy_armor"
+      ],
+      "project": null,
+      "license": "DSMSLv2",
+      "included": false
+    },
+    {
+      "file": "fantasy_weapons-forge-0.4-1.20.1.jar",
+      "sha256": "c3622380f9d8aeaada06a5b1bc900dd42a3ecc8acaf6efeb04e0d7141d681f25",
+      "name": "Fantasy Weapons",
+      "mods": [
+        "fantasy_weapons"
+      ],
+      "project": null,
+      "license": "DSMSLv2",
+      "included": false
+    },
+    {
+      "file": "Female-Gender-Mod-forge-1.20.1-3.1.jar",
+      "sha256": "5a2515cc70b27e7aa536c5c8ae570d396f68dc6ebac305f8679fb12036acfa2f",
+      "name": "Wildfire's Female Gender Mod",
+      "mods": [
+        "wildfire_gender"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/female-gender-forge",
+      "license": "LGPLv3",
+      "included": false
+    },
+    {
+      "file": "ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "name": "Ferrite Core",
+      "mods": [
+        "ferritecore"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "firstperson-forge-2.7.1-mc1.20.1.jar",
+      "sha256": "bb831568fab8dc23c50dcaee3f5ae2d9c1de0d2a7a20275f49001b6fc7a1586d",
+      "name": "FirstPerson",
+      "mods": [
+        "firstperson"
+      ],
+      "project": "https://modrinth.com/mod/first-person-model",
+      "license": "tr7zw Protective License",
+      "included": false
+    },
+    {
+      "file": "geckolib-forge-1.20.1-4.7.jar",
+      "sha256": "34c87687f80d6bc098a9a63fb1dc94c288554c8d7e4903143d8ff1742a4b6261",
+      "name": "GeckoLib 4",
+      "mods": [
+        "geckolib"
+      ],
+      "project": "https://github.com/bernie-g/geckolib/issues",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "gtbcs_spell_lib-1.5.0-1.20.1.jar",
+      "sha256": "33cf72f9863f1b601e9562a40f1bd3a15f799178dcd7918778e4df3ede3b921e",
+      "name": "GTBC's SpellLib",
+      "mods": [
+        "gtbcs_spell_lib"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "hardcorerevival-forge-1.20.1-12.0.11.jar",
+      "sha256": "f6b23ac1fad17486c2843cacef2f1d258adafb8d29a6aa85f87b3739ec187ddf",
+      "name": "Hardcore Revival",
+      "mods": [
+        "hardcorerevival"
+      ],
+      "project": "https://github.com/TwelveIterations/HardcoreRevival/issues",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "ias_spellbooks-1.1.0-1.20.1.jar",
+      "sha256": "6fc4b4b498bff7ebfde388ae8c02a7795d9a7bd9e8a4f93decb74d4ef5ff7e3f",
+      "name": "Illage and Spell-age",
+      "mods": [
+        "ias_spellbooks"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/illage-and-spell-age",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "ice_and_fire_spellbooks-2.3.2-1.20.1.jar",
+      "sha256": "c15f6234274407976c791f2d1b3776d0aacc5138341aaf81367bd9e47a7f13a5",
+      "name": "Ice and Fire: Spellbooks",
+      "mods": [
+        "ice_and_fire_spellbooks"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "iceandfire-2.1.13-1.20.1-beta-5.jar",
+      "sha256": "2b80245fc9b7d6fdc61d71f9892f4c6114eb7f303f65634845aaab25f84d1e82",
+      "name": "Ice and Fire",
+      "mods": [
+        "iceandfire"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+      "included": false
+    },
+    {
+      "file": "illageandspillagerespillaged-1.2.8.jar",
+      "sha256": "295bdc3948c4ac0cd2621d835324003441ad1ad61fe6e430e3a16419335cc133",
+      "name": "Illage and Spillage: Respillaged",
+      "mods": [
+        "illageandspillage"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/illage-and-spillage-finally-ported",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "illagerrevolutionmod-1.5.1.jar",
+      "sha256": "820f3a7dcebf03c3efb3b49757ff84c12ee34f276da68fb9115b9bbc698fa152",
+      "name": "Illager Revolution",
+      "mods": [
+        "illagerrevolutionmod"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "irons_lib-1.20.1-1.0.2.jar",
+      "sha256": "7c1afcd2772aa1ced0c30678a6bf1bf9c605a482d18e2b03d51152e05d4a2800",
+      "name": "Iron's Lib",
+      "mods": [
+        "irons_lib"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "irons_spellbooks-1.20.1-3.15.6.jar",
+      "sha256": "61996bb3cdb9601d83376f81295967f19a6f036563bb5a0e0f672967344a6fa7",
+      "name": "Iron's Spells 'n Spellbooks",
+      "mods": [
+        "irons_spellbooks"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "irons_spells_dynamic_skilltree_1.1.0.jar",
+      "sha256": "07ecb47f5a374879f72239dec136ee8f7c08366384507d32aedb6419afe1e07e",
+      "name": "Iron's Spells 'n Spellbooks Dynamic Skill Tree",
+      "mods": [
+        "irons_spells_dynamic_skilltree"
+      ],
+      "project": null,
+      "license": "Unlicense",
+      "included": false
+    },
+    {
+      "file": "jei-1.20.1-forge-15.20.0.130.jar",
+      "sha256": "36d3dfb2214b9dca38c447fd971dd2dedc5f69719a5aca6ffcef69b2840ece0a",
+      "name": "Just Enough Items",
+      "mods": [
+        "jei"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/jei",
+      "license": "The MIT License (MIT)",
+      "included": false
+    },
+    {
+      "file": "knights_and_castles-1.0.6+beta-forge-1.20.1.jar",
+      "sha256": "aac4e08d747aff26150823c0b34e4d4156ee6bbf1d6145f4db6a62980b7a3193",
+      "name": "Knights And Castles",
+      "mods": [
+        "knights_and_castles"
+      ],
+      "project": null,
+      "license": "Amethyst",
+      "included": false
+    },
+    {
+      "file": "L_Enders_Cataclysm-3.16.jar",
+      "sha256": "ac1028f4bfaa2629d80ce3c1f26e28ceec2e6f2aaaac3bb03dd8957856d2e7ca",
+      "name": "cataclysm",
+      "mods": [
+        "cataclysm"
+      ],
+      "project": null,
+      "license": "${mod_license}",
+      "included": false
+    },
+    {
+      "file": "Lets_Forge_Pirates_[1_20_1]_3_10_1.jar",
+      "sha256": "3a15bb8234d6491cdca325e3550e4422f47198317e6c05fef8549b027bc9fc36",
+      "name": "Let'sForgePirates",
+      "mods": [
+        "lfpirates"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "lionfishapi-2.8.jar",
+      "sha256": "3dc049bb84a3e1b0b04d84c66651faa66501743300c236aab6d96a6ba60cc042",
+      "name": "LionfishAPI",
+      "mods": [
+        "lionfishapi"
+      ],
+      "project": null,
+      "license": "LGPL",
+      "included": false
+    },
+    {
+      "file": "majrusz-library-forge-1.20.1-7.0.8.jar",
+      "sha256": "4d58fc2db26343d6b163dbb8f8c98e554ada6fffb634b9896c2d274629090548",
+      "name": "Majrusz Library",
+      "mods": [
+        "majruszlibrary"
+      ],
+      "project": "https://modrinth.com/mod/majrusz-library",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "majruszs-enchantments-forge-1.20.1-1.10.8.jar",
+      "sha256": "72bee9ecc0e23c40b59b3ee29b620765386ac7a43cb730182850cad261c9367e",
+      "name": "Majrusz's Enchantments",
+      "mods": [
+        "majruszsenchantments"
+      ],
+      "project": "https://modrinth.com/mod/majruszs-enchantments",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+      "sha256": "10deb617769e9674a767a3991af4c46afd081b5de42cee326f71ef2700a14313",
+      "name": "Macaw's Fences and Walls",
+      "mods": [
+        "mcwfences"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "medieval_craft_structures-2.0.6-forge-1.20.1.jar",
+      "sha256": "1892487fe607ef90654985493ff53ed8d0ea49cd3ee8f60e0fbed9dc8fa9861a",
+      "name": "MedievalCraft(structures)",
+      "mods": [
+        "medieval_craft_structures"
+      ],
+      "project": null,
+      "license": "Not specified",
+      "included": false
+    },
+    {
+      "file": "medievalcraftweapons-1.3.1-forge-1.20.1.jar",
+      "sha256": "26d815ab23f60001451caab85177f3994cf34bfbd2fe948e34338f08b7d36c5b",
+      "name": "MedievalCraft(weapons)",
+      "mods": [
+        "medievalcraftweapons"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/medievalcraftweapons",
+      "license": "Academic Free License v3.0",
+      "included": false
+    },
+    {
+      "file": "mobplayeranimator-forge-1.20.1-1.3.3-all.jar",
+      "sha256": "823554808cbca10866742470b534276910a0634cf695edc9c2cf08913b2293c4",
+      "name": "Mob Player Animator",
+      "mods": [
+        "mobplayeranimator"
+      ],
+      "project": null,
+      "license": "C0-1.0",
+      "included": false
+    },
+    {
+      "file": "MonsterPlus-Forge1.20.1-v1.1.6.1.jar",
+      "sha256": "b4d564ab1cf9d1f7c690ede2d76a10ae85e2695cc40b7f0ce75068b73c413554",
+      "name": "Monster Plus",
+      "mods": [
+        "monsterplus"
+      ],
+      "project": null,
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "moonlight-1.20-2.16.32-forge.jar",
+      "sha256": "abe6ef01c6d950789f55ee06b3767aa636655d41cd55f7ca2af3a34e8752d155",
+      "name": "Moonlight Library",
+      "mods": [
+        "moonlight"
+      ],
+      "project": "https://github.com/MehVahdJukaar/Moonlight/issues",
+      "license": "gplv3",
+      "included": false
+    },
+    {
+      "file": "mowziesmobs-1.8.2.jar",
+      "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c",
+      "name": "Mowzie's Mobs",
+      "mods": [
+        "mowziesmobs"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs",
+      "license": "custom",
+      "included": false
+    },
+    {
+      "file": "MutantMonsters-v8.0.8-1.20.1-Forge.jar",
+      "sha256": "9a1835dd388a04c37acb1384e7c39650804103b3dd9d4b3910fd49022d18a4bf",
+      "name": "Mutant Monsters",
+      "mods": [
+        "mutantmonsters"
+      ],
+      "project": "https://github.com/Fuzss/mutantmonsters",
+      "license": "AGPL-3.0-or-later",
+      "included": false
+    },
+    {
+      "file": "Neat-1.20.1-41-FORGE.jar",
+      "sha256": "c850ba870e044f0e18d1dee236dc5863e9ad3b38a70c0741c72813776d35c11e",
+      "name": "Neat",
+      "mods": [
+        "neat"
+      ],
+      "project": "https://github.com/VazkiiMods/Neat",
+      "license": "MIT AND CC-BY-NC-SA-3.0",
+      "included": false
+    },
+    {
+      "file": "nichirin-dynasty-1.3-1.20.1.jar",
+      "sha256": "ae27f355777e45cd3ff590f44491024080f18d224f31928cd8a10009a3ba6aaf",
+      "name": "Nichirin Dynasty",
+      "mods": [
+        "nichirin_dynasty"
+      ],
+      "project": null,
+      "license": "Academic Free License v3.0",
+      "included": false
+    },
+    {
+      "file": "notenoughanimations-forge-1.12.3-mc1.20.1.jar",
+      "sha256": "284a9095dfde943ed97597a1e8f37aec0cff9f855e7ea5b66c18d1bdfa42ae24",
+      "name": "NotEnoughAnimations",
+      "mods": [
+        "notenoughanimations"
+      ],
+      "project": "https://modrinth.com/mod/not-enough-animations",
+      "license": "tr7zw Protective License",
+      "included": false
+    },
+    {
+      "file": "ObsidianUI-forge-0.2.3+mc1.20.1.jar",
+      "sha256": "1f181e93507dda03e34419d970c90162b6f793d85d5dfcd47c405935dc0889a9",
+      "name": "ObsidianUI",
+      "mods": [
+        "obsidianui"
+      ],
+      "project": "https://github.com/ThinkingStudios/ObsidianUI",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "oculus-mc1.20.1-1.8.0.jar",
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "name": "Oculus",
+      "mods": [
+        "oculus"
+      ],
+      "project": "https://curseforge.com/minecraft/mc-mods/oculus",
+      "license": "LGPL-3.0-only",
+      "included": false
+    },
+    {
+      "file": "Paraglider-forge-20.1.3.jar",
+      "sha256": "3528e4d424682a415ae97b9597e5ed0567e5a194b4aeb30ae364e962da43b36a",
+      "name": "Paraglider",
+      "mods": [
+        "paraglider"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/paragliders",
+      "license": "GNU General Public License version 3 (GPLv3)",
+      "included": false
+    },
+    {
+      "file": "Pehkui-3.8.2+1.20.1-forge.jar",
+      "sha256": "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc",
+      "name": "Pehkui",
+      "mods": [
+        "pehkui"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/pehkui/",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "Placebo-1.20.1-8.6.3.jar",
+      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+      "name": "Placebo",
+      "mods": [
+        "placebo"
+      ],
+      "project": null,
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "name": "Player Animator",
+      "mods": [
+        "playeranimator"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+      "sha256": "447dd543e178a9454ccf3bf0d9d7bd7957b1af6da9d74f2cd3d9b5fbe8548e98",
+      "name": "Presence Footsteps (Forge)",
+      "mods": [
+        "presencefootsteps"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/presence-footsteps-forge",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+      "sha256": "f3077a9f817629b8e8929c1951042d1a1adc62d30b72adebd54d2b074a4faf4f",
+      "name": "Puzzles Lib",
+      "mods": [
+        "puzzleslib"
+      ],
+      "project": "https://github.com/Fuzss/puzzleslib",
+      "license": "MPL-2.0",
+      "included": false
+    },
+    {
+      "file": "recruits-1.20.1-1.15.0.jar",
+      "sha256": "5c0c9252b332babf7e7cf5fc9a5a6f08018df5b9f86827853db2cb3f39b127ce",
+      "name": "Villager Recruits Mod",
+      "mods": [
+        "recruits"
+      ],
+      "project": "https://modrinth.com/mod/villager-recruits/versions",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "recruitscorpsepatch-0.1.0.jar",
+      "sha256": "eb9b310c702bbc4d59e8ac62b51c1712cdf00adcd30d74bd35aae2501798a5eb",
+      "name": "Recruits Corpse Patch",
+      "mods": [
+        "recruitscorpsepatch"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": true,
+      "package": "runtime/mods/recruitscorpsepatch-0.1.0.jar"
+    },
+    {
+      "file": "recruitspellcompat-0.1.0.jar",
+      "sha256": "9ab266a0f3f3e2ee531a46fd304b59f20ca4402432315f9a916c93ae7ae8a459",
+      "name": "Recruit Spellcasting Compat",
+      "mods": [
+        "recruitspellcompat"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/recruitspellcompat-0.1.0.jar"
+    },
+    {
+      "file": "RyoamicLights-forge-0.2.3+mc1.20.1.jar",
+      "sha256": "07cdd1b8df563299a0964eb64a58fca631d8ebb021912490a6930211ac6eb3b3",
+      "name": "RyoamicLights",
+      "mods": [
+        "ryoamiclights"
+      ],
+      "project": "https://github.com/ThinkingStudios/RyoamicLights",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "samurai_dynasty-0.0.51-1.20.1-forge.jar",
+      "sha256": "be95a714c1d5b2e577cf2d05c6158782cc484951d08ef0ea17b3c31b80f544df",
+      "name": "Samurai Dynasty",
+      "mods": [
+        "samurai_dynasty"
+      ],
+      "project": null,
+      "license": "GNU Lesser General Public License v3.0",
+      "included": false
+    },
+    {
+      "file": "savage_and_ravage-1.20.1-6.0.1.jar",
+      "sha256": "6df35846b724ff95aa2e54a858ff0b354e0fadd8caa49985e3a34006921cb257",
+      "name": "Savage & Ravage",
+      "mods": [
+        "savage_and_ravage"
+      ],
+      "project": "https://github.com/team-abnormals/savage-and-ravage/issues",
+      "license": "https://github.com/team-abnormals/savage-and-ravage/blob/main/LICENSE.txt",
+      "included": false
+    },
+    {
+      "file": "scabbard-forge-1.20.1-0.4.14.jar",
+      "sha256": "614fa1f635fb7e964cfbe082688765d9e0f76875fcaa08236257be73eb32ccb6",
+      "name": "Scabbard",
+      "mods": [
+        "scabbard"
+      ],
+      "project": "https://modrinth.com/mod/scabbard",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "siege_event_card-0.1.0.jar",
+      "sha256": "82ac6d4f231277a898d0bb4a568a6df774d368e6ec5977196579b8493351236f",
+      "name": "Siege Event Card",
+      "mods": [
+        "siege_event_card"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/siege_event_card-0.1.0.jar"
+    },
+    {
+      "file": "siege_spell_reaction-0.1.0.jar",
+      "sha256": "e4dde304648eef63e53507de58dab0793e30d6391fed48582ab421e4a60b093c",
+      "name": "Siege Spell Reaction",
+      "mods": [
+        "siege_spell_reaction"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/siege_spell_reaction-0.1.0.jar"
+    },
+    {
+      "file": "siegeweapons-1.20.1-0.2.5.jar",
+      "sha256": "f8ac858c2dc7ed8b84b44170ac0b414b77f5fa3f4c4371508db98742a63a7799",
+      "name": "Siege Weapons Mod",
+      "mods": [
+        "siegeweapons"
+      ],
+      "project": "https://modrinth.com/mod/siegeweapons/versions",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "simplyswords-forge-1.56.0-1.20.1.jar",
+      "sha256": "318f1c362b69db22324cc87307549643b795d7c57b652cebdc9d946f03a21c5f",
+      "name": "Simply Swords",
+      "mods": [
+        "simplyswords"
+      ],
+      "project": "https://github.com/Sweenus/SimplySwords/issues",
+      "license": "Timefall Development License",
+      "included": false
+    },
+    {
+      "file": "slayersbeasts-forge-1.20.1-1.5.3.jar",
+      "sha256": "812e2f332e1d4b1855971410ab7f593971943a03c1a55dfa569ecf173529b89d",
+      "name": "Slayer's Beasts",
+      "mods": [
+        "slayersbeasts"
+      ],
+      "project": "https://modrinth.com/mod/slayersbeasts",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "smallships-forge-1.20.1-2.0.0-b1.4.jar",
+      "sha256": "f79a4dcab3e1c8e4d14467cbfa655f4a16e0f0d0901e8f9bde9e3f5e36735eff",
+      "name": "Small Ships",
+      "mods": [
+        "smallships"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "somakespells-1.0.7-1.20.1-fix.jar",
+      "sha256": "e541bc2eb9e4d23d2c43057cf23ee2123f167844a1ae0c49d38ecd199275f082",
+      "name": "SomakeSpells",
+      "mods": [
+        "somakespells"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "sound-physics-remastered-forge-1.20.1-1.4.10.jar",
+      "sha256": "57ce3c7d5abe724d9fb82f3d068b7717a56b94b7d3ea98f90a2f9ca61c8f57b1",
+      "name": "Sound Physics Remastered",
+      "mods": [
+        "sound_physics_remastered"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
+      "license": "GPL",
+      "included": false
+    },
+    {
+      "file": "spartanfire-1.20.1-2.1.0.jar",
+      "sha256": "be4413b59cd2619fee2529164b68936c86ac010de43665afdb8fffb43c51fc66",
+      "name": "Spartan Weaponry: Ice and Fire",
+      "mods": [
+        "spartanfire"
+      ],
+      "project": "https://github.com/KreloX/SpartanFire/issues",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "spartantoolkit-1.20.1-1.6.1.jar",
+      "sha256": "e33951b88742d7547c898e1594511bc22329b5638469120ce04e96f806613ca7",
+      "name": "Spartan Weaponry Addon Toolkit",
+      "mods": [
+        "spartantoolkit"
+      ],
+      "project": "https://modrinth.com/mod/spartan-weaponry-addon-toolkit",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
+      "sha256": "2736ac2dd52a7b3a188df454e61a4154cd36e273fa770f3ab89dcf6e732e88ad",
+      "name": "Spartan Weaponry",
+      "mods": [
+        "spartanweaponry"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry",
+      "license": "Apache License v2.0",
+      "included": false
+    },
+    {
+      "file": "specialmobs-1.20.1-4.1.25.jar",
+      "sha256": "38967b103f9a5d7484084870dbef6e0986c16cc1e11e8ef324af42f0e29f7792",
+      "name": "Special Mobs",
+      "mods": [
+        "specialmobs"
+      ],
+      "project": "https://github.com/FatherToast/SpecialMobs/issues/",
+      "license": "GNU General Public License v3.0",
+      "included": false
+    },
+    {
+      "file": "takesapillage-1.0.3-1.20.1.jar",
+      "sha256": "b8ebc7ea467637dc918ffa9c8eaa273f8723e6e81be93cf5f69618f8072baa11",
+      "name": "It Takes A Pillage",
+      "mods": [
+        "takesapillage"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
+      "name": "TerraBlender",
+      "mods": [
+        "terrablender"
+      ],
+      "project": "https://github.com/Glitchfiend/TerraBlender/issues",
+      "license": "LGPLv3",
+      "included": false
+    },
+    {
+      "file": "The_Graveyard_3.1_(FORGE)_for_1.20.1.jar",
+      "sha256": "f26aace5460890b9a46094586530708517b58fc1e8752055882fd4f03912f07d",
+      "name": "The Graveyard",
+      "mods": [
+        "graveyard"
+      ],
+      "project": null,
+      "license": "CC0-1.0",
+      "included": false
+    },
+    {
+      "file": "TheMutantMobsModV1.1.1[MC1.20.1].jar",
+      "sha256": "f8e2379de3d8199a9ffc256f1378775e16a69d63dc46f8f8e0f0c20701e822b4",
+      "name": "TheMutantMobsMod",
+      "mods": [
+        "themutantmobsmod"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "THEUNDEADREVAMPED_1.9P_1.20.1.jar",
+      "sha256": "65a00977df685b71dcf6bff7f32fb85c5d5f60e71eafc6994adbb4feed193ff5",
+      "name": "Undead_revamp2",
+      "mods": [
+        "undead_revamp2"
+      ],
+      "project": null,
+      "license": "Academic Free License v3.0",
+      "included": false
+    },
+    {
+      "file": "traveloptics-6.3.0-1.20.1.jar",
+      "sha256": "878a0fb5a2057de530698fd63091b9fa1c23af0139054af108e9d566840a0fa9",
+      "name": "T.O Magic 'n Extras",
+      "mods": [
+        "traveloptics"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/to-tweaks-irons-spells",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "turtle-dynasty-1.6-1.20.1.jar",
+      "sha256": "76dee6f1d3d8da1501398e596b3cca228fb766cec34ceb9a0ad0d8da558c79d0",
+      "name": "Turtle Dynasty",
+      "mods": [
+        "turtle_dynasty"
+      ],
+      "project": null,
+      "license": "Academic Free License v3.0",
+      "included": false
+    },
+    {
+      "file": "UndeadUnleashed-1.2.2-forge-1.20.1.jar",
+      "sha256": "17bb147e0afcd543e6ebf582dde8f283f79da92d2b1f5d18ab196e2e74485936",
+      "name": "Undead Unleashed!",
+      "mods": [
+        "undead_unleashed"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/undead-unleashed",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "visuality-forge-2.0.2.jar",
+      "sha256": "336a9f11f9d55f2d600c56ec1a8dcba93b80534fc749b143096e129c9c9c985d",
+      "name": "Visuality: Reforged",
+      "mods": [
+        "visuality"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/visuality-forge",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "war_horns-1.0.1-forge-1.20.1.jar",
+      "sha256": "4be69de5a0d5cdda8be2dd13aeda911d9f38553047d43752c80738bb05a1e7e2",
+      "name": "War Horns",
+      "mods": [
+        "war_horns"
+      ],
+      "project": "https://modrinth.com/mod/war-horns!",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "weaponmaster_ydm-forge-1.20.1-4.2.3.jar",
+      "sha256": "da63af14bd71b0be80376ed5ccc4e3669214e0e8baa5c7c1bbfa83d567513e9a",
+      "name": "YDM's Weapon Master",
+      "mods": [
+        "weaponmaster_ydm"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "weather2-1.20.1-2.8.3.jar",
+      "sha256": "5eb828f93b2eb370d7f38ad1893739caf7655f32d58dbbdaabae6075ede635db",
+      "name": "Weather2",
+      "mods": [
+        "weather2"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    }
+  ],
+  "server": [
+    {
+      "file": "alexscaves-2.0.2.jar",
+      "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0",
+      "name": "Alex's Caves",
+      "mods": [
+        "alexscaves"
+      ],
+      "project": "https://github.com/AlexModGuy/AlexsCaves/issues",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+      "included": false
+    },
+    {
+      "file": "alexsmobs-1.22.9.jar",
+      "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+      "name": "Alex's Mobs",
+      "mods": [
+        "alexsmobs"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+      "included": false
+    },
+    {
+      "file": "ApothicAttributes-1.20.1-1.3.7.jar",
+      "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+      "name": "Apothic Attributes",
+      "mods": [
+        "attributeslib"
+      ],
+      "project": null,
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "archers_paradox-1.20.1-5.0.0.17.jar",
+      "sha256": "e67f1c2b3bf35ce0ee53f2a62a73231dcbe37a172e54eabe65ee5486a45f5da6",
+      "name": "Archer's Paradox",
+      "mods": [
+        "archers_paradox"
+      ],
+      "project": "https://github.com/cofh/feedback",
+      "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+      "included": false
+    },
+    {
+      "file": "architectury-9.2.14-forge.jar",
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "name": "Architectury",
+      "mods": [
+        "architectury"
+      ],
+      "project": "https://github.com/shedaniel/architectury/issues",
+      "license": "GNU LGPLv3",
+      "included": false
+    },
+    {
+      "file": "attributeskilltreeview-0.1.0.jar",
+      "sha256": "02fe3f4f9c66236a16155435d8a81f8acc20bcb1b7ebab2fdb0fcc68a842b9a3",
+      "name": "Attribute Skill Tree View",
+      "mods": [
+        "attributeskilltreeview"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/server/attributeskilltreeview-0.1.0.jar"
+    },
+    {
+      "file": "azurelib-neo-1.20.1-3.1.10.jar",
+      "sha256": "7bbd1069a82b72d8a63baa21e86aba35f14f47285edef84b318c62fe4ed88b4e",
+      "name": "AzureLib",
+      "mods": [
+        "azurelib"
+      ],
+      "project": "https://modrinth.com/mod/azurelib",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "balm-forge-1.20.1-7.3.38-all.jar",
+      "sha256": "cbe8008218f0f574bc1f78b532cac5f978c33bf36ae2e14805340eab445fdb08",
+      "name": "Balm",
+      "mods": [
+        "balm"
+      ],
+      "project": "https://github.com/TwelveIterationMods/Balm/issues",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "bettercombat-forge-1.9.0+1.20.1.jar",
+      "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1",
+      "name": "Better Combat",
+      "mods": [
+        "bettercombat"
+      ],
+      "project": null,
+      "license": "GPL-3.0",
+      "included": false
+    },
+    {
+      "file": "bettermobcombat-recruitsfix-1.20.1-1.3.1.jar",
+      "sha256": "75ae201e686c5c1c70e3e5ec16522490bf9d4264c770cbc77ebb83b9a9cd34ba",
+      "name": "Better Mob Combat",
+      "mods": [
+        "bettermobcombat"
+      ],
+      "project": null,
+      "license": "C0-1.0",
+      "included": false
+    },
+    {
+      "file": "blueprint-1.20.1-7.1.4.jar",
+      "sha256": "41152bfac14637edbf3dd868e92c19a48c6c0a25513a2ecdada2366593c883c0",
+      "name": "Blueprint",
+      "mods": [
+        "blueprint"
+      ],
+      "project": "https://github.com/team-abnormals/blueprint/issues",
+      "license": "https://github.com/team-abnormals/blueprint/blob/main/LICENSE.txt",
+      "included": false
+    },
+    {
+      "file": "bmcfix-forge-1.0.2.jar",
+      "sha256": "e3835978565f12206ff095a7ee97fd8d21b8bc7b1b4adc5b572da84d6558f650",
+      "name": "Better Mob Combat Fix",
+      "mods": [
+        "bmcfix"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "born_in_chaos_[Forge]1.20.1_1.7.5.jar",
+      "sha256": "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d",
+      "name": "Born in Chaos ",
+      "mods": [
+        "born_in_chaos_v1"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "caelus-forge-3.2.0+1.20.1.jar",
+      "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368",
+      "name": "Caelus API",
+      "mods": [
+        "caelus"
+      ],
+      "project": "https://github.com/TheIllusiveC4/Caelus",
+      "license": "LGPL-3.0-or-later",
+      "included": false
+    },
+    {
+      "file": "cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
+      "sha256": "e177494251434c5f04ebc065e6e1c478a327dcd14dd2550bde38adc640ff4ae8",
+      "name": "Cataclysm: Spellbooks",
+      "mods": [
+        "cataclysm_spellbooks"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "citadel-2.6.3-1.20.1.jar",
+      "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+      "name": "Citadel",
+      "mods": [
+        "citadel"
+      ],
+      "project": "https://github.com/Alex-the-666/Citadel",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+      "included": false
+    },
+    {
+      "file": "classprogression-0.1.0.jar",
+      "sha256": "b91c145f338266558703b99873e964b388eb7e61f47b0e88244f6e5b084dab8c",
+      "name": "Class Progression",
+      "mods": [
+        "classprogression"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/classprogression-0.1.0.jar"
+    },
+    {
+      "file": "classskilltree-0.1.0.jar",
+      "sha256": "51e259114110796aa834332e31c195f6086d3eea563019c183bc2cb589191f30",
+      "name": "Class Skill Tree",
+      "mods": [
+        "classskilltree",
+        "siege_enemy_building"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/classskilltree-0.1.0.jar"
+    },
+    {
+      "file": "cloth-config-11.1.136-forge.jar",
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "name": "Cloth Config v10 API",
+      "mods": [
+        "cloth_config"
+      ],
+      "project": "https://github.com/architectury/ClothConfig/issues/",
+      "license": "GNU LGPLv3",
+      "included": false
+    },
+    {
+      "file": "cofh_core-1.20.1-11.0.2.56.jar",
+      "sha256": "d7cd3ec8083e294e17cb50fe607b416c1dc83ce885e53ba3995d86e028f790e0",
+      "name": "CoFH Core",
+      "mods": [
+        "cofh_core"
+      ],
+      "project": "https://github.com/cofh/feedback",
+      "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+      "included": false
+    },
+    {
+      "file": "combatroll-forge-1.3.3+1.20.1.jar",
+      "sha256": "e20a4693ff734e5c61dc3fcc32e77c6b850722f2e208728e8643e279d6085b30",
+      "name": "Combat Roll",
+      "mods": [
+        "combatroll"
+      ],
+      "project": "https://github.com/ZsoltMolnarrr/CombatRoll/issues",
+      "license": "GPL-3.0",
+      "included": false
+    },
+    {
+      "file": "coroutil-forge-1.20.1-1.3.7.jar",
+      "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f",
+      "name": "CoroUtil",
+      "mods": [
+        "coroutil"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "corpse-forge-1.20.1-1.0.23.jar",
+      "sha256": "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c",
+      "name": "Corpse",
+      "mods": [
+        "corpse"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/corpse",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "CreativeCore_FORGE_v2.12.37_mc1.20.1.jar",
+      "sha256": "c6073eb7423f92709aef1e934da00983f6d4e8f05508ba0daa7287600869b441",
+      "name": "CreativeCore",
+      "mods": [
+        "creativecore"
+      ],
+      "project": "https://modrinth.com/mod/creativecore",
+      "license": "LGPL-3.0-only",
+      "included": false
+    },
+    {
+      "file": "crust-1.20.1-4.17.27.jar",
+      "sha256": "f9f6fd56ed503c17d2654b9c63bc6911bf9c1472bc8f4ce263f47f2da19df592",
+      "name": "Crust",
+      "mods": [
+        "crust"
+      ],
+      "project": "https://github.com/FatherToast/Crust/issues/",
+      "license": "GNU General Public License v3.0",
+      "included": false
+    },
+    {
+      "file": "curios-forge-5.14.1+1.20.1.jar",
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "name": "Curios API",
+      "mods": [
+        "curios"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/curios",
+      "license": "LGPL-3.0-or-later",
+      "included": false
+    },
+    {
+      "file": "CustomBossbars-ProyectSolo-1.0.0.jar",
+      "sha256": "e100f331bad09fb503d4e0093347f829553912120c913ff89f2a4b3ff97837ae",
+      "name": "Custom Bossbars - Proyect solo",
+      "mods": [
+        "proyectosolobossbar"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "dummmmmmy-1.20-2.0.12-forge.jar",
+      "sha256": "bd7f168ec56f14a25d36d9d0dc4d281e88f77b1ba678907b5c570e5c051a5ca4",
+      "name": "MmmMmmMmmMmm",
+      "mods": [
+        "dummmmmmy"
+      ],
+      "project": "https://github.com/MehVahdJukaar/DuMmmMmmy/issues/issues",
+      "license": "Supplementaries Team License v.1.5",
+      "included": false
+    },
+    {
+      "file": "enemyexpansion-2.3.1-forge-1.20.1.jar",
+      "sha256": "c7b13fc90273427594aaf83e436999c0ea5ecb44b30a8049dcd3323ce23e7268",
+      "name": "Enemy Expansion",
+      "mods": [
+        "enemyexpansion"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "ensorcellation-1.20.1-5.0.2.24.jar",
+      "sha256": "84cb18702db2a26dfd5a21ff007e2bcf40e16092adf7b2a33b8489987c4d7b45",
+      "name": "Ensorcellation",
+      "mods": [
+        "ensorcellation"
+      ],
+      "project": "https://github.com/cofh/feedback",
+      "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+      "included": false
+    },
+    {
+      "file": "epic-knights-1.20.1-forge-10.11.jar",
+      "sha256": "6043fdc77ea9651b1293e8602c8e858c728628f6f6b6e9efa247e4281f4ca733",
+      "name": "Epic-Knights: Shields, Armor and Weapons",
+      "mods": [
+        "magistuarmory"
+      ],
+      "project": "https://github.com/Magistu/Epic-Knights/issues",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "epic-knights-addon-1.20.x-forge-2.6.jar",
+      "sha256": "cbaf743ce72199d2007fc9d9199be28d2f805a81a837230cf0d6e8ce828cd193",
+      "name": "Epic Knights: Addon",
+      "mods": [
+        "magistuarmoryaddon"
+      ],
+      "project": "https://github.com/Magistu/Epic-Knights-Addon/issues",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "epic-knights-dark-ages-1.20.x-forge-1.1.jar",
+      "sha256": "227279de86f19e44be7a05f4ea187dd3b083d17e321179d3b8da224ed545c6ae",
+      "name": "Epic Knights: Dark Ages",
+      "mods": [
+        "darkagesarmory"
+      ],
+      "project": "https://github.com/Magistu/Epic-Knights-Dark-Ages/issues",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "epic-knights-slavic-armory-1.20.x-forge-2.1.jar",
+      "sha256": "f22f6f92475271f515b226f4496fffddacdd712a31f195413afa4b925a35c22d",
+      "name": "Epic Knights: Slavic Armory",
+      "mods": [
+        "slavicarmory"
+      ],
+      "project": "https://github.com/Magistu/Epic-Knights-Slavic-Armory/issues",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "fantasy_armor-forge-1.2.4-1.20.1.jar",
+      "sha256": "60723448eb979d29da51bd6fe71e6ef1b695decd3d91da76f1e970664bf80693",
+      "name": "Fantasy Armor",
+      "mods": [
+        "fantasy_armor"
+      ],
+      "project": null,
+      "license": "DSMSLv2",
+      "included": false
+    },
+    {
+      "file": "fantasy_weapons-forge-0.4-1.20.1.jar",
+      "sha256": "c3622380f9d8aeaada06a5b1bc900dd42a3ecc8acaf6efeb04e0d7141d681f25",
+      "name": "Fantasy Weapons",
+      "mods": [
+        "fantasy_weapons"
+      ],
+      "project": null,
+      "license": "DSMSLv2",
+      "included": false
+    },
+    {
+      "file": "Female-Gender-Mod-forge-1.20.1-3.1.jar",
+      "sha256": "5a2515cc70b27e7aa536c5c8ae570d396f68dc6ebac305f8679fb12036acfa2f",
+      "name": "Wildfire's Female Gender Mod",
+      "mods": [
+        "wildfire_gender"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/female-gender-forge",
+      "license": "LGPLv3",
+      "included": false
+    },
+    {
+      "file": "ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "name": "Ferrite Core",
+      "mods": [
+        "ferritecore"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "geckolib-forge-1.20.1-4.7.jar",
+      "sha256": "34c87687f80d6bc098a9a63fb1dc94c288554c8d7e4903143d8ff1742a4b6261",
+      "name": "GeckoLib 4",
+      "mods": [
+        "geckolib"
+      ],
+      "project": "https://github.com/bernie-g/geckolib/issues",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "gtbcs_spell_lib-1.5.0-1.20.1.jar",
+      "sha256": "33cf72f9863f1b601e9562a40f1bd3a15f799178dcd7918778e4df3ede3b921e",
+      "name": "GTBC's SpellLib",
+      "mods": [
+        "gtbcs_spell_lib"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "hardcorerevival-forge-1.20.1-12.0.11.jar",
+      "sha256": "f6b23ac1fad17486c2843cacef2f1d258adafb8d29a6aa85f87b3739ec187ddf",
+      "name": "Hardcore Revival",
+      "mods": [
+        "hardcorerevival"
+      ],
+      "project": "https://github.com/TwelveIterations/HardcoreRevival/issues",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "ias_spellbooks-1.1.0-1.20.1.jar",
+      "sha256": "6fc4b4b498bff7ebfde388ae8c02a7795d9a7bd9e8a4f93decb74d4ef5ff7e3f",
+      "name": "Illage and Spell-age",
+      "mods": [
+        "ias_spellbooks"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/illage-and-spell-age",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "ice_and_fire_spellbooks-2.3.2-1.20.1.jar",
+      "sha256": "c15f6234274407976c791f2d1b3776d0aacc5138341aaf81367bd9e47a7f13a5",
+      "name": "Ice and Fire: Spellbooks",
+      "mods": [
+        "ice_and_fire_spellbooks"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "iceandfire-2.1.13-1.20.1-beta-5.jar",
+      "sha256": "2b80245fc9b7d6fdc61d71f9892f4c6114eb7f303f65634845aaab25f84d1e82",
+      "name": "Ice and Fire",
+      "mods": [
+        "iceandfire"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+      "included": false
+    },
+    {
+      "file": "illageandspillagerespillaged-1.2.8.jar",
+      "sha256": "295bdc3948c4ac0cd2621d835324003441ad1ad61fe6e430e3a16419335cc133",
+      "name": "Illage and Spillage: Respillaged",
+      "mods": [
+        "illageandspillage"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/illage-and-spillage-finally-ported",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "illagerrevolutionmod-1.5.1.jar",
+      "sha256": "820f3a7dcebf03c3efb3b49757ff84c12ee34f276da68fb9115b9bbc698fa152",
+      "name": "Illager Revolution",
+      "mods": [
+        "illagerrevolutionmod"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "irons_lib-1.20.1-1.0.2.jar",
+      "sha256": "7c1afcd2772aa1ced0c30678a6bf1bf9c605a482d18e2b03d51152e05d4a2800",
+      "name": "Iron's Lib",
+      "mods": [
+        "irons_lib"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "irons_spellbooks-1.20.1-3.15.6.jar",
+      "sha256": "61996bb3cdb9601d83376f81295967f19a6f036563bb5a0e0f672967344a6fa7",
+      "name": "Iron's Spells 'n Spellbooks",
+      "mods": [
+        "irons_spellbooks"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "irons_spells_dynamic_skilltree_1.1.0.jar",
+      "sha256": "07ecb47f5a374879f72239dec136ee8f7c08366384507d32aedb6419afe1e07e",
+      "name": "Iron's Spells 'n Spellbooks Dynamic Skill Tree",
+      "mods": [
+        "irons_spells_dynamic_skilltree"
+      ],
+      "project": null,
+      "license": "Unlicense",
+      "included": false
+    },
+    {
+      "file": "knights_and_castles-1.0.6+beta-forge-1.20.1.jar",
+      "sha256": "aac4e08d747aff26150823c0b34e4d4156ee6bbf1d6145f4db6a62980b7a3193",
+      "name": "Knights And Castles",
+      "mods": [
+        "knights_and_castles"
+      ],
+      "project": null,
+      "license": "Amethyst",
+      "included": false
+    },
+    {
+      "file": "L_Enders_Cataclysm-3.16.jar",
+      "sha256": "ac1028f4bfaa2629d80ce3c1f26e28ceec2e6f2aaaac3bb03dd8957856d2e7ca",
+      "name": "cataclysm",
+      "mods": [
+        "cataclysm"
+      ],
+      "project": null,
+      "license": "${mod_license}",
+      "included": false
+    },
+    {
+      "file": "Lets_Forge_Pirates_[1_20_1]_3_10_1.jar",
+      "sha256": "3a15bb8234d6491cdca325e3550e4422f47198317e6c05fef8549b027bc9fc36",
+      "name": "Let'sForgePirates",
+      "mods": [
+        "lfpirates"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "lionfishapi-2.8.jar",
+      "sha256": "3dc049bb84a3e1b0b04d84c66651faa66501743300c236aab6d96a6ba60cc042",
+      "name": "LionfishAPI",
+      "mods": [
+        "lionfishapi"
+      ],
+      "project": null,
+      "license": "LGPL",
+      "included": false
+    },
+    {
+      "file": "majrusz-library-forge-1.20.1-7.0.8.jar",
+      "sha256": "4d58fc2db26343d6b163dbb8f8c98e554ada6fffb634b9896c2d274629090548",
+      "name": "Majrusz Library",
+      "mods": [
+        "majruszlibrary"
+      ],
+      "project": "https://modrinth.com/mod/majrusz-library",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "majruszs-enchantments-forge-1.20.1-1.10.8.jar",
+      "sha256": "72bee9ecc0e23c40b59b3ee29b620765386ac7a43cb730182850cad261c9367e",
+      "name": "Majrusz's Enchantments",
+      "mods": [
+        "majruszsenchantments"
+      ],
+      "project": "https://modrinth.com/mod/majruszs-enchantments",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+      "sha256": "10deb617769e9674a767a3991af4c46afd081b5de42cee326f71ef2700a14313",
+      "name": "Macaw's Fences and Walls",
+      "mods": [
+        "mcwfences"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "medieval_craft_structures-2.0.6-forge-1.20.1.jar",
+      "sha256": "1892487fe607ef90654985493ff53ed8d0ea49cd3ee8f60e0fbed9dc8fa9861a",
+      "name": "MedievalCraft(structures)",
+      "mods": [
+        "medieval_craft_structures"
+      ],
+      "project": null,
+      "license": "Not specified",
+      "included": false
+    },
+    {
+      "file": "medievalcraftweapons-1.3.1-forge-1.20.1.jar",
+      "sha256": "26d815ab23f60001451caab85177f3994cf34bfbd2fe948e34338f08b7d36c5b",
+      "name": "MedievalCraft(weapons)",
+      "mods": [
+        "medievalcraftweapons"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/medievalcraftweapons",
+      "license": "Academic Free License v3.0",
+      "included": false
+    },
+    {
+      "file": "mobplayeranimator-forge-1.20.1-1.3.3-all.jar",
+      "sha256": "823554808cbca10866742470b534276910a0634cf695edc9c2cf08913b2293c4",
+      "name": "Mob Player Animator",
+      "mods": [
+        "mobplayeranimator"
+      ],
+      "project": null,
+      "license": "C0-1.0",
+      "included": false
+    },
+    {
+      "file": "MonsterPlus-Forge1.20.1-v1.1.6.1.jar",
+      "sha256": "b4d564ab1cf9d1f7c690ede2d76a10ae85e2695cc40b7f0ce75068b73c413554",
+      "name": "Monster Plus",
+      "mods": [
+        "monsterplus"
+      ],
+      "project": null,
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "moonlight-1.20-2.16.32-forge.jar",
+      "sha256": "abe6ef01c6d950789f55ee06b3767aa636655d41cd55f7ca2af3a34e8752d155",
+      "name": "Moonlight Library",
+      "mods": [
+        "moonlight"
+      ],
+      "project": "https://github.com/MehVahdJukaar/Moonlight/issues",
+      "license": "gplv3",
+      "included": false
+    },
+    {
+      "file": "mowziesmobs-1.8.2.jar",
+      "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c",
+      "name": "Mowzie's Mobs",
+      "mods": [
+        "mowziesmobs"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs",
+      "license": "custom",
+      "included": false
+    },
+    {
+      "file": "MutantMonsters-v8.0.8-1.20.1-Forge.jar",
+      "sha256": "9a1835dd388a04c37acb1384e7c39650804103b3dd9d4b3910fd49022d18a4bf",
+      "name": "Mutant Monsters",
+      "mods": [
+        "mutantmonsters"
+      ],
+      "project": "https://github.com/Fuzss/mutantmonsters",
+      "license": "AGPL-3.0-or-later",
+      "included": false
+    },
+    {
+      "file": "nichirin-dynasty-1.3-1.20.1.jar",
+      "sha256": "ae27f355777e45cd3ff590f44491024080f18d224f31928cd8a10009a3ba6aaf",
+      "name": "Nichirin Dynasty",
+      "mods": [
+        "nichirin_dynasty"
+      ],
+      "project": null,
+      "license": "Academic Free License v3.0",
+      "included": false
+    },
+    {
+      "file": "Paraglider-forge-20.1.3.jar",
+      "sha256": "3528e4d424682a415ae97b9597e5ed0567e5a194b4aeb30ae364e962da43b36a",
+      "name": "Paraglider",
+      "mods": [
+        "paraglider"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/paragliders",
+      "license": "GNU General Public License version 3 (GPLv3)",
+      "included": false
+    },
+    {
+      "file": "Pehkui-3.8.2+1.20.1-forge.jar",
+      "sha256": "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc",
+      "name": "Pehkui",
+      "mods": [
+        "pehkui"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/pehkui/",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "Placebo-1.20.1-8.6.3.jar",
+      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+      "name": "Placebo",
+      "mods": [
+        "placebo"
+      ],
+      "project": null,
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "name": "Player Animator",
+      "mods": [
+        "playeranimator"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+      "sha256": "f3077a9f817629b8e8929c1951042d1a1adc62d30b72adebd54d2b074a4faf4f",
+      "name": "Puzzles Lib",
+      "mods": [
+        "puzzleslib"
+      ],
+      "project": "https://github.com/Fuzss/puzzleslib",
+      "license": "MPL-2.0",
+      "included": false
+    },
+    {
+      "file": "recruits-1.20.1-1.15.0.jar",
+      "sha256": "5c0c9252b332babf7e7cf5fc9a5a6f08018df5b9f86827853db2cb3f39b127ce",
+      "name": "Villager Recruits Mod",
+      "mods": [
+        "recruits"
+      ],
+      "project": "https://modrinth.com/mod/villager-recruits/versions",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "recruitscorpsepatch-0.1.0.jar",
+      "sha256": "eb9b310c702bbc4d59e8ac62b51c1712cdf00adcd30d74bd35aae2501798a5eb",
+      "name": "Recruits Corpse Patch",
+      "mods": [
+        "recruitscorpsepatch"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": true,
+      "package": "runtime/mods/recruitscorpsepatch-0.1.0.jar"
+    },
+    {
+      "file": "recruitspellcompat-0.1.0.jar",
+      "sha256": "9ab266a0f3f3e2ee531a46fd304b59f20ca4402432315f9a916c93ae7ae8a459",
+      "name": "Recruit Spellcasting Compat",
+      "mods": [
+        "recruitspellcompat"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/recruitspellcompat-0.1.0.jar"
+    },
+    {
+      "file": "samurai_dynasty-0.0.51-1.20.1-forge.jar",
+      "sha256": "be95a714c1d5b2e577cf2d05c6158782cc484951d08ef0ea17b3c31b80f544df",
+      "name": "Samurai Dynasty",
+      "mods": [
+        "samurai_dynasty"
+      ],
+      "project": null,
+      "license": "GNU Lesser General Public License v3.0",
+      "included": false
+    },
+    {
+      "file": "savage_and_ravage-1.20.1-6.0.1.jar",
+      "sha256": "6df35846b724ff95aa2e54a858ff0b354e0fadd8caa49985e3a34006921cb257",
+      "name": "Savage & Ravage",
+      "mods": [
+        "savage_and_ravage"
+      ],
+      "project": "https://github.com/team-abnormals/savage-and-ravage/issues",
+      "license": "https://github.com/team-abnormals/savage-and-ravage/blob/main/LICENSE.txt",
+      "included": false
+    },
+    {
+      "file": "scabbard-forge-1.20.1-0.4.14.jar",
+      "sha256": "614fa1f635fb7e964cfbe082688765d9e0f76875fcaa08236257be73eb32ccb6",
+      "name": "Scabbard",
+      "mods": [
+        "scabbard"
+      ],
+      "project": "https://modrinth.com/mod/scabbard",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "siege_event_card-0.1.0.jar",
+      "sha256": "82ac6d4f231277a898d0bb4a568a6df774d368e6ec5977196579b8493351236f",
+      "name": "Siege Event Card",
+      "mods": [
+        "siege_event_card"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/siege_event_card-0.1.0.jar"
+    },
+    {
+      "file": "siege_spell_reaction-0.1.0.jar",
+      "sha256": "e4dde304648eef63e53507de58dab0793e30d6391fed48582ab421e4a60b093c",
+      "name": "Siege Spell Reaction",
+      "mods": [
+        "siege_spell_reaction"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": true,
+      "package": "runtime/mods/siege_spell_reaction-0.1.0.jar"
+    },
+    {
+      "file": "siegeweapons-1.20.1-0.2.5.jar",
+      "sha256": "f8ac858c2dc7ed8b84b44170ac0b414b77f5fa3f4c4371508db98742a63a7799",
+      "name": "Siege Weapons Mod",
+      "mods": [
+        "siegeweapons"
+      ],
+      "project": "https://modrinth.com/mod/siegeweapons/versions",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "simplyswords-forge-1.56.0-1.20.1.jar",
+      "sha256": "318f1c362b69db22324cc87307549643b795d7c57b652cebdc9d946f03a21c5f",
+      "name": "Simply Swords",
+      "mods": [
+        "simplyswords"
+      ],
+      "project": "https://github.com/Sweenus/SimplySwords/issues",
+      "license": "Timefall Development License",
+      "included": false
+    },
+    {
+      "file": "slayersbeasts-forge-1.20.1-1.5.3.jar",
+      "sha256": "812e2f332e1d4b1855971410ab7f593971943a03c1a55dfa569ecf173529b89d",
+      "name": "Slayer's Beasts",
+      "mods": [
+        "slayersbeasts"
+      ],
+      "project": "https://modrinth.com/mod/slayersbeasts",
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "smallships-forge-1.20.1-2.0.0-b1.4.jar",
+      "sha256": "f79a4dcab3e1c8e4d14467cbfa655f4a16e0f0d0901e8f9bde9e3f5e36735eff",
+      "name": "Small Ships",
+      "mods": [
+        "smallships"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "somakespells-1.0.7-1.20.1-fix.jar",
+      "sha256": "e541bc2eb9e4d23d2c43057cf23ee2123f167844a1ae0c49d38ecd199275f082",
+      "name": "SomakeSpells",
+      "mods": [
+        "somakespells"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "spartanfire-1.20.1-2.1.0.jar",
+      "sha256": "be4413b59cd2619fee2529164b68936c86ac010de43665afdb8fffb43c51fc66",
+      "name": "Spartan Weaponry: Ice and Fire",
+      "mods": [
+        "spartanfire"
+      ],
+      "project": "https://github.com/KreloX/SpartanFire/issues",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "spartantoolkit-1.20.1-1.6.1.jar",
+      "sha256": "e33951b88742d7547c898e1594511bc22329b5638469120ce04e96f806613ca7",
+      "name": "Spartan Weaponry Addon Toolkit",
+      "mods": [
+        "spartantoolkit"
+      ],
+      "project": "https://modrinth.com/mod/spartan-weaponry-addon-toolkit",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
+      "sha256": "2736ac2dd52a7b3a188df454e61a4154cd36e273fa770f3ab89dcf6e732e88ad",
+      "name": "Spartan Weaponry",
+      "mods": [
+        "spartanweaponry"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry",
+      "license": "Apache License v2.0",
+      "included": false
+    },
+    {
+      "file": "specialmobs-1.20.1-4.1.25.jar",
+      "sha256": "38967b103f9a5d7484084870dbef6e0986c16cc1e11e8ef324af42f0e29f7792",
+      "name": "Special Mobs",
+      "mods": [
+        "specialmobs"
+      ],
+      "project": "https://github.com/FatherToast/SpecialMobs/issues/",
+      "license": "GNU General Public License v3.0",
+      "included": false
+    },
+    {
+      "file": "takesapillage-1.0.3-1.20.1.jar",
+      "sha256": "b8ebc7ea467637dc918ffa9c8eaa273f8723e6e81be93cf5f69618f8072baa11",
+      "name": "It Takes A Pillage",
+      "mods": [
+        "takesapillage"
+      ],
+      "project": null,
+      "license": "MIT",
+      "included": false
+    },
+    {
+      "file": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
+      "name": "TerraBlender",
+      "mods": [
+        "terrablender"
+      ],
+      "project": "https://github.com/Glitchfiend/TerraBlender/issues",
+      "license": "LGPLv3",
+      "included": false
+    },
+    {
+      "file": "The_Graveyard_3.1_(FORGE)_for_1.20.1.jar",
+      "sha256": "f26aace5460890b9a46094586530708517b58fc1e8752055882fd4f03912f07d",
+      "name": "The Graveyard",
+      "mods": [
+        "graveyard"
+      ],
+      "project": null,
+      "license": "CC0-1.0",
+      "included": false
+    },
+    {
+      "file": "TheMutantMobsModV1.1.1[MC1.20.1].jar",
+      "sha256": "f8e2379de3d8199a9ffc256f1378775e16a69d63dc46f8f8e0f0c20701e822b4",
+      "name": "TheMutantMobsMod",
+      "mods": [
+        "themutantmobsmod"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "THEUNDEADREVAMPED_1.9P_1.20.1.jar",
+      "sha256": "65a00977df685b71dcf6bff7f32fb85c5d5f60e71eafc6994adbb4feed193ff5",
+      "name": "Undead_revamp2",
+      "mods": [
+        "undead_revamp2"
+      ],
+      "project": null,
+      "license": "Academic Free License v3.0",
+      "included": false
+    },
+    {
+      "file": "traveloptics-6.3.0-1.20.1.jar",
+      "sha256": "878a0fb5a2057de530698fd63091b9fa1c23af0139054af108e9d566840a0fa9",
+      "name": "T.O Magic 'n Extras",
+      "mods": [
+        "traveloptics"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/to-tweaks-irons-spells",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "turtle-dynasty-1.6-1.20.1.jar",
+      "sha256": "76dee6f1d3d8da1501398e596b3cca228fb766cec34ceb9a0ad0d8da558c79d0",
+      "name": "Turtle Dynasty",
+      "mods": [
+        "turtle_dynasty"
+      ],
+      "project": null,
+      "license": "Academic Free License v3.0",
+      "included": false
+    },
+    {
+      "file": "UndeadUnleashed-1.2.2-forge-1.20.1.jar",
+      "sha256": "17bb147e0afcd543e6ebf582dde8f283f79da92d2b1f5d18ab196e2e74485936",
+      "name": "Undead Unleashed!",
+      "mods": [
+        "undead_unleashed"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/undead-unleashed",
+      "license": "All Rights Reserved",
+      "included": false
+    },
+    {
+      "file": "war_horns-1.0.1-forge-1.20.1.jar",
+      "sha256": "4be69de5a0d5cdda8be2dd13aeda911d9f38553047d43752c80738bb05a1e7e2",
+      "name": "War Horns",
+      "mods": [
+        "war_horns"
+      ],
+      "project": "https://modrinth.com/mod/war-horns!",
+      "license": "MIT License",
+      "included": false
+    },
+    {
+      "file": "weaponmaster_ydm-forge-1.20.1-4.2.3.jar",
+      "sha256": "da63af14bd71b0be80376ed5ccc4e3669214e0e8baa5c7c1bbfa83d567513e9a",
+      "name": "YDM's Weapon Master",
+      "mods": [
+        "weaponmaster_ydm"
+      ],
+      "project": "https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master",
+      "license": "All rights reserved",
+      "included": false
+    },
+    {
+      "file": "weather2-1.20.1-2.8.3.jar",
+      "sha256": "5eb828f93b2eb370d7f38ad1893739caf7655f32d58dbbdaabae6075ede635db",
+      "name": "Weather2",
+      "mods": [
+        "weather2"
+      ],
+      "project": null,
+      "license": "All Rights Reserved",
+      "included": false
+    }
+  ]
+}

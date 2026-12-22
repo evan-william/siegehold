@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:bigsucker ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEUndeadRevamped"],CustomName:'{"text":"The Bigger Suck","color":"dark_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

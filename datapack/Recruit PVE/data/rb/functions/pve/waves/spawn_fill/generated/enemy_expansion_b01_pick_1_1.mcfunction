@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:goblin ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Goblin Skirmisher","color":"green"}',CustomNameVisible:0b,PersistenceRequired:1b}

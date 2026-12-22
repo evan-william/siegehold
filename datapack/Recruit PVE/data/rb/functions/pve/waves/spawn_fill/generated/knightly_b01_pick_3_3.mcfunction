@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:stray ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEVanillaWave"],CustomName:'{"text":"Frozen Archer","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b,CanPickUpLoot:0b}

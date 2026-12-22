@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon mowziesmobs:ferrous_wroughtnaut ~ ~ ~ {Tags:["PVEEnemy","PVEMowzie","PVESiege","PVEBoss","PVELord"],PersistenceRequired:1b,active:1b,alwaysActive:1b}

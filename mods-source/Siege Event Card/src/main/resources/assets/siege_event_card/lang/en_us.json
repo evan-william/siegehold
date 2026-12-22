@@ -1,0 +1,12 @@
+{
+  "key.siege_event_card.admin": "Siege Admin Console",
+  "key.siege_event_card.companions": "Companions",
+  "entity.siege_event_card.deck_cannon": "Pirate Deck Cannon",
+  "entity.siege_event_card.hwacha": "Dynasty Hwacha",
+  "entity.siege_event_card.drake_bulwark": "Drake Bulwark Captain",
+  "entity.siege_event_card.warbrand_balloon": "Warbrand Iron Hinden",
+  "entity.siege_event_card.pirate_airship": "Pirate Sky Armada",
+  "entity.siege_event_card.pirate_airship_anchored": "Pirate Sky Armada / Anchored",
+  "entity.siege_event_card.ward_protector": "Hexbound Ward Protector",
+  "entity.siege_event_card.raid_bard": "Raid Bard"
+}

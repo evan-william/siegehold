@@ -1,0 +1,11 @@
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:electric_spark ^ ^0.2 ^2 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:electric_spark ^ ^0.2 ^4 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:electric_spark ^ ^0.2 ^6 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:electric_spark ^ ^0.2 ^8 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:electric_spark ^ ^0.2 ^10 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:end_rod ^ ^0.2 ^12 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:end_rod ^ ^0.2 ^16 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:end_rod ^ ^0.2 ^20 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:end_rod ^ ^0.2 ^24 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:end_rod ^ ^0.2 ^28 0 0 0 0 1 normal
+execute at @e[tag=PVEXbowVisual,distance=..10,limit=1,sort=nearest] facing entity @e[tag=PVEXbowTarget,distance=..58,limit=1,sort=nearest] eyes run particle minecraft:end_rod ^ ^0.2 ^32 0 0 0 0 1 normal

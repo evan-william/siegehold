@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:deepling_angler ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVECataclysmCore","PVEReferenceNew"],CustomName:'{"text":"Deepling Angler","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

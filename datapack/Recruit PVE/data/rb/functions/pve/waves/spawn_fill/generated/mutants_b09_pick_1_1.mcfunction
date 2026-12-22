@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon mutantmonsters:spider_pig ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEMutant"],CustomName:'{"text":"Spider Pig","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

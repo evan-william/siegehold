@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexsmobs:murmur ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEAlexmobs","PVEReferenceNew"],CustomName:'{"text":"Murmur","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

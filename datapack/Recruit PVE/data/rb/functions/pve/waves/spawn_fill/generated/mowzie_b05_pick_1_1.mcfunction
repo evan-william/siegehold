@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon mowziesmobs:umvuthana_follower_player ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEMowzie","PVEMowzieEarly","PVEModdedVariety"],CustomName:'{"text":"Masked Follower","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

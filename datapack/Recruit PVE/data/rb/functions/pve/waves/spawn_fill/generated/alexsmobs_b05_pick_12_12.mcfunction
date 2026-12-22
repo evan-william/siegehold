@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexsmobs:tusklin ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEAlexmobs","PVEReferenceNew"],CustomName:'{"text":"Tusklin","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

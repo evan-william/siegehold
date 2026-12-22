@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon themutantmobsmod:mutant_zombie_villager ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEMutantMore"],CustomName:'{"text":"Mutant Zombie Villager","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

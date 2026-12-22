@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:elite_draugr ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVECataclysmCore","PVEReferenceNew"],CustomName:'{"text":"Elite Draugr","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

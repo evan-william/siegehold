@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon specialmobs:palecavespider ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVEMelee"],CustomName:'{"text":"Pale Cave Spider","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

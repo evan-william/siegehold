@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:theheavy ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEUndeadRevamped"],CustomName:'{"text":"The Heavy","color":"dark_gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

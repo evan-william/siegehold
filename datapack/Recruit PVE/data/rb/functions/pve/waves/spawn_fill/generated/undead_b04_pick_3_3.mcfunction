@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon graveyard:corrupted_pillager ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEGraveyard","PVERanged"],CustomName:'{"text":"Corrupted Pillager","color":"dark_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

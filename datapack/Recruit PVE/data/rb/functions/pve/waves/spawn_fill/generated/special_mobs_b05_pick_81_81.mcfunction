@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon specialmobs:enderman ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVEMelee"],CustomName:'{"text":"Enderman","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

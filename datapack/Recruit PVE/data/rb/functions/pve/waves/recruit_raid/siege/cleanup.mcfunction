@@ -1,0 +1,5 @@
+kill @e[tag=PVEDynastyHwachaVisual,tag=!PVERaidArtilleryPiece]
+kill @e[tag=PVEDynastyHwachaVolley]
+kill @e[tag=PVEPirateCannonVisual,tag=!PVERaidArtilleryPiece]
+kill @e[type=arrow,tag=PVEDynastyHwachaShot]
+kill @e[type=arrow,tag=PVEPirateDeckCannonShell]

@@ -1,0 +1,35 @@
+# RB_EVENT_SCALE_V2
+title @a times 5 55 15
+title @a title {"text":"SMOKE COVER","color":"gray","bold":true}
+title @a subtitle {"text":"Defenders vanish and regroup under smoke.","color":"gray"}
+tellraw @a [{"text":"[Random Event] ","color":"dark_gray"},{"text":"SMOKE COVER","color":"gray","bold":true},{"text":" - Defenders vanish and regroup under smoke.","color":"gray"}]
+effect give @e[team=Defender] minecraft:invisibility 55 0 true
+effect give @e[team=Defender] minecraft:speed 55 1 true
+effect give @e[team=Defender] minecraft:regeneration 20 0 true
+execute at @e[team=Defender,limit=10,sort=random] run particle minecraft:campfire_cosy_smoke ~ ~1 ~ 0.9 0.5 0.9 0.05 60 normal
+playsound minecraft:block.fire.extinguish master @a ~ ~ ~ 10000 0.6
+# Impact upgrade: 75-event expansion
+effect give @e[team=Defender] born_in_chaos_v1:stimulation 45 0 true
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:spirit_guide ~-4 ~ ~-4 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~2 ~ ~2 run summon born_in_chaos_v1:spirit_guide ~-4 ~ ~-4 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+# Mass wave upgrade: smoke decoys added
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon recruits:recruit ~7 ~ ~0 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Decoy Guard","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"magistuarmory:iron_shortsword",Count:1b},{id:"minecraft:shield",Count:1b}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-2 ~ ~2 run summon recruits:recruit ~7 ~ ~0 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Decoy Guard","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"magistuarmory:iron_shortsword",Count:1b},{id:"minecraft:shield",Count:1b}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon recruits:bowman ~-7 ~ ~0 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Cover Archer","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"minecraft:bow",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~2 ~ ~-2 run summon recruits:bowman ~-7 ~ ~0 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Cover Archer","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"minecraft:bow",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon recruits:crossbowman ~0 ~ ~7 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Cover Arbalest","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"minecraft:crossbow",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-2 ~ ~-2 run summon recruits:crossbowman ~0 ~ ~7 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Cover Arbalest","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"minecraft:crossbow",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:spirit_guide_assistant ~0 ~ ~-7 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~4 ~ ~0 run summon born_in_chaos_v1:spirit_guide_assistant ~0 ~ ~-7 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon recruits:horseman ~5 ~ ~5 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Cover Rider","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"magistuarmory:stone_chivalrylance",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-4 ~ ~0 run summon recruits:horseman ~5 ~ ~5 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Cover Rider","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"magistuarmory:stone_chivalrylance",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon recruits:recruit_shieldman ~8 ~ ~8 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Shield Decoy","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"magistuarmory:iron_shortsword",Count:1b},{id:"minecraft:shield",Count:1b}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~0 ~ ~4 run summon recruits:recruit_shieldman ~8 ~ ~8 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Shield Decoy","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"magistuarmory:iron_shortsword",Count:1b},{id:"minecraft:shield",Count:1b}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon recruits:bowman ~-8 ~ ~8 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Rear Archer","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"minecraft:bow",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~0 ~ ~-4 run summon recruits:bowman ~-8 ~ ~8 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Rear Archer","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"minecraft:bow",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon recruits:crossbowman ~8 ~ ~-8 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Rear Arbalest","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"minecraft:crossbow",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~2 ~ ~2 run summon recruits:crossbowman ~8 ~ ~-8 {Tags:["RandomEventMob","PVEAllyEvent","PVEDefender"],CustomName:'{"text":"Smoke Rear Arbalest","color":"gray","bold":true}',Team:"Defender",HandItems:[{id:"minecraft:crossbow",Count:1b},{}],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:spirit_guide_assistant ~-8 ~ ~-8 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] positioned ~-2 ~ ~2 run summon born_in_chaos_v1:spirit_guide_assistant ~-8 ~ ~-8 {Tags:["PVEEnemy","RandomEventMob"],PersistenceRequired:1b}
+function rb:pve/waves/boost_dragons
+function rb:pve/events/tag_event_mobs

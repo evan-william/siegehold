@@ -1,0 +1,17 @@
+execute as @a[team=Defender] at @s run particle minecraft:dragon_breath ~ ~3 ~ 2 1 2 0.02 24 force @s
+execute as @a[team=Defender] at @s positioned ~-2 ~18 ~-2 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~-1 ~18 ~-2 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~1 ~18 ~-2 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~2 ~18 ~-2 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~-2 ~18 ~-1 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~-1 ~18 ~-1 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~1 ~18 ~-1 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~2 ~18 ~-1 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~-2 ~18 ~1 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~-1 ~18 ~1 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~1 ~18 ~1 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~2 ~18 ~1 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~-2 ~18 ~2 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~-1 ~18 ~2 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~1 ~18 ~2 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot
+execute as @a[team=Defender] at @s positioned ~2 ~18 ~2 run function rb:pve/waves/recruit_raid/commanders/dragon/barrage_shot

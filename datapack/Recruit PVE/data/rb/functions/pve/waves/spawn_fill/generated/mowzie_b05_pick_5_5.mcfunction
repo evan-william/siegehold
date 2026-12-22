@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon mowziesmobs:umvuthana_raptor ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEMowzie","PVEMowzieEarly","PVEModdedVariety"],CustomName:'{"text":"Raptor Raider","color":"yellow"}',CustomNameVisible:0b,PersistenceRequired:1b}

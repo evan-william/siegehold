@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon traveloptics:summoned_the_watcher ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVETraveloptics","PVEReferenceNew"],CustomName:'{"text":"Summoned Watcher","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

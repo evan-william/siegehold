@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:mother_lava_squid ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss"],CustomName:'{"text":"Mother Lava Squid","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

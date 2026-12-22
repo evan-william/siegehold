@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon takesapillage:clay_golem ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVETakesAPillage","PVEMelee"],CustomName:'{"text":"Clay Golem","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

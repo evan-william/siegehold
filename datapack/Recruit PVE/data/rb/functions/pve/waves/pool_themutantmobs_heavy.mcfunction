@@ -1,0 +1,11 @@
+scoreboard players set #MutantSpawnedThisCall PVE 0
+scoreboard players set #MutantPick PVE 1
+execute if score #Wave PVE matches 51.. if predicate rb:chance_50 run scoreboard players set #MutantPick PVE 2
+execute if score #MutantWaveCount PVE < #MutantWaveCap PVE if score #MutantPick PVE matches 1 if score #Wave PVE matches 46.. at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon themutantmobsmod:mutant_piglin_brute ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVERare","PVEMutantMore"],CustomName:'{"text":"Mutant Piglin Brute","color":"gold","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute if score #MutantWaveCount PVE < #MutantWaveCap PVE if score #MutantPick PVE matches 1 if score #Wave PVE matches 46.. run scoreboard players set #MutantSpawnedThisCall PVE 1
+execute if score #MutantWaveCount PVE < #MutantWaveCap PVE if score #MutantPick PVE matches 1 if score #Wave PVE matches 46.. run scoreboard players add #MutantWaveCount PVE 1
+execute if score #MutantWaveCount PVE < #MutantWaveCap PVE if score #MutantPick PVE matches 2 if score #Wave PVE matches 51.. at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon themutantmobsmod:mutant_ghast ~ ~8 ~ {Tags:["PVEEnemy","PVEFlying","PVEBoss","PVERare","PVEMutantMore"],CustomName:'{"text":"Mutant Ghast","color":"white","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute if score #MutantWaveCount PVE < #MutantWaveCap PVE if score #MutantPick PVE matches 2 if score #Wave PVE matches 51.. run scoreboard players set #MutantSpawnedThisCall PVE 1
+execute if score #MutantWaveCount PVE < #MutantWaveCap PVE if score #MutantPick PVE matches 2 if score #Wave PVE matches 51.. run scoreboard players add #MutantWaveCount PVE 1
+execute if score #MutantSpawnedThisCall PVE matches 1 if entity @e[tag=PVERare,tag=PVEMutantMore,tag=!PVEDiffApplied] run tellraw @a [{"text":"[Rare Enemy] ","color":"dark_red","bold":true},{"text":"A mutant heavy has joined from Spawn C.","color":"gold"}]
+execute if score #MutantSpawnedThisCall PVE matches 1 if entity @e[tag=PVERare,tag=PVEMutantMore,tag=!PVEDiffApplied] run playsound minecraft:event.raid.horn master @a ~ ~ ~ 10000 0.65

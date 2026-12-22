@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon illagerrevolutionmod:illager_scavenger ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEIllagerRevolution","PVEMelee"],CustomName:'{"text":"Illager Scavenger","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

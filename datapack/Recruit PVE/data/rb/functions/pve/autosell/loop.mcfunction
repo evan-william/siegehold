@@ -1,0 +1,3 @@
+execute as @e[type=armor_stand,tag=PVEAutoSellChest] at @s if block ~ ~ ~ minecraft:chest if data block ~ ~ ~ Items run function rb:pve/autosell/sell
+execute as @e[type=armor_stand,tag=PVEAutoSellChest] at @s unless block ~ ~ ~ minecraft:chest run kill @e[type=armor_stand,tag=PVEAutoSellLabel,distance=..2]
+execute as @e[type=armor_stand,tag=PVEAutoSellChest] at @s unless block ~ ~ ~ minecraft:chest run kill @s

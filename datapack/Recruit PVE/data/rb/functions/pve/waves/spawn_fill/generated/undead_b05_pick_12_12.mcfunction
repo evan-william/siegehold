@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:thesomnolence ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEUndeadRevamped"],CustomName:'{"text":"The Somnolence","color":"blue"}',CustomNameVisible:0b,PersistenceRequired:1b}

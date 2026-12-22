@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon specialmobs:unholyghast ~ ~5 ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVEFlying","PVEBoss","PVERare"],CustomName:'{"text":"Unholy Ghast","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

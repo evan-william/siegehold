@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm_spellbooks:summoned_coralssus ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVECataclysmSpellbooks","PVEReferenceNew","PVERare","PVEReferenceBoss"],CustomName:'{"text":"Summoned Coralssus Prime","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

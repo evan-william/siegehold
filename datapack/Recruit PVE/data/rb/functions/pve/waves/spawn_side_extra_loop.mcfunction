@@ -1,0 +1,5 @@
+execute if score #SideExtraSpawnCount PVE matches 1.. if entity @e[tag=PVESideGate,limit=1] at @e[tag=PVESideGate,sort=nearest,limit=1] at @s run function rb:pve/waves/spawn_side_extra_one
+execute if score #SideExtraSpawnCount PVE matches 1.. unless entity @e[tag=PVESideGate,limit=1] if score #SideGateBreached PVE matches 1.. if entity @e[type=armor_stand,tag=PVEEnemySpawnDIndoor,limit=1] at @e[type=armor_stand,tag=PVEEnemySpawnDIndoor,sort=random,limit=1] run function rb:pve/waves/spawn_side_extra_one
+execute if score #SideExtraSpawnCount PVE matches 1.. unless entity @e[tag=PVESideGate,limit=1] if score #SideGateBreached PVE matches 1.. unless entity @e[type=armor_stand,tag=PVEEnemySpawnDIndoor,limit=1] run function rb:pve/waves/spawn_side_extra_one
+execute if score #SideExtraSpawnCount PVE matches 1.. unless entity @e[tag=PVESideGate,limit=1] unless score #SideGateBreached PVE matches 1.. run function rb:pve/waves/spawn_side_extra_one
+scoreboard players remove #SideExtraSpawnCount PVE 1

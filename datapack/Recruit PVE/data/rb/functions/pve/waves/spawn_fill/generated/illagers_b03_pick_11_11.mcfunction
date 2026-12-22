@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon savage_and_ravage:creepie ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESavageRavage","PVEMelee"],CustomName:'{"text":"Creepie","color":"green"}',CustomNameVisible:0b,PersistenceRequired:1b}

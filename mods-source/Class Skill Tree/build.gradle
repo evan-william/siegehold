@@ -1,0 +1,108 @@
+buildscript {
+    repositories {
+        maven {
+            name = 'MinecraftForge'
+            url = 'https://maven.minecraftforge.net/'
+        }
+        mavenCentral()
+    }
+    dependencies {
+        classpath fileTree(dir: '../Class Progression/libs', include: ['*.jar'])
+    }
+}
+
+plugins {
+    id 'eclipse'
+    id 'idea'
+}
+
+apply plugin: 'net.minecraftforge.gradle'
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            mods {
+                classskilltree {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        server {
+            workingDirectory project.file('run-server')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            args 'nogui'
+            mods {
+                classskilltree {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+repositories {
+    maven {
+        name = 'ForgeGradleCache'
+        url = uri(new File(gradle.gradleUserHomeDir, 'caches/forge_gradle/maven_downloader'))
+    }
+    maven {
+        name = 'MinecraftForge'
+        url = 'https://maven.minecraftforge.net/'
+    }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    compileOnly files(new File(System.getenv('MC_SIEGE_MODS') ?: '../../local-mods', 'irons_spellbooks-1.20.1-3.15.6.jar'))
+    compileOnly files(new File(System.getenv('MC_SIEGE_MODS') ?: '../../local-mods', 'recruits-1.20.1-1.15.0.jar'))
+    compileOnly files(new File(System.getenv('MC_SIEGE_MODS') ?: '../../local-mods', 'corpse-forge-1.20.1-1.0.23.jar'))
+    compileOnly files(new File(System.getenv('MC_SIEGE_MODS') ?: '../../local-mods', 'recruitscorpsepatch-0.1.0.jar'))
+    compileOnly files(new File(System.getenv('MC_SIEGE_MODS') ?: '../../local-mods', 'player-animation-lib-forge-1.0.2-rc1+1.20.jar'))
+    compileOnly files('../Library Mod/Pehkui-3.8.2+1.20.1-forge.jar')
+}
+
+tasks.named('jar', Jar).configure {
+    manifest.attributes('MixinConfigs': 'classskilltree.mixins.json')
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            forge_version          : forge_version,
+            forge_version_range    : forge_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+

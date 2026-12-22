@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon specialmobs:huskzombie ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVEMelee"],CustomName:'{"text":"Husk","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

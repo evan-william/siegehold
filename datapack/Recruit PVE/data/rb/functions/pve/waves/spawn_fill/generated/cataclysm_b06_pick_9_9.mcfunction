@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:deepling ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVECataclysmCore","PVEReferenceNew"],CustomName:'{"text":"Deepling","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

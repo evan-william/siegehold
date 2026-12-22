@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:husk ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEPetrichor","PVEReferenceNew"],CustomName:'{"text":"Young Shroomin","color":"green"}',CustomNameVisible:0b,PersistenceRequired:1b}

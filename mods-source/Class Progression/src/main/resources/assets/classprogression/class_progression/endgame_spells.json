@@ -1,0 +1,14 @@
+{
+  "fire": ["irons_spellbooks:fireball", "irons_spellbooks:dragon_breath", "irons_spellbooks:blaze_storm", "irons_spellbooks:burning_dash", "irons_spellbooks:wall_of_fire", "somakespells:firestorm_vortex"],
+  "ice": ["irons_spellbooks:cone_of_cold", "irons_spellbooks:ray_of_frost", "irons_spellbooks:frost_step", "irons_spellbooks:frostwave", "irons_spellbooks:ice_block", "cataclysm_spellbooks:cryopiercer"],
+  "lightning": ["irons_spellbooks:chain_lightning", "irons_spellbooks:lightning_lance", "irons_spellbooks:thunder_step", "irons_spellbooks:thunderstorm", "irons_spellbooks:ball_lightning", "somakespells:thunder_cloud"],
+  "nature": ["irons_spellbooks:blight", "irons_spellbooks:poison_breath", "irons_spellbooks:root", "irons_spellbooks:oakskin", "irons_spellbooks:earthquake", "somakespells:overgrowth"],
+  "blood": ["irons_spellbooks:blood_slash", "irons_spellbooks:ray_of_siphoning", "irons_spellbooks:blood_step", "irons_spellbooks:blood_needles", "traveloptics:blood_howl", "somakespells:bloodmark"],
+  "holy": ["irons_spellbooks:sunbeam", "irons_spellbooks:divine_smite", "irons_spellbooks:healing_circle", "irons_spellbooks:blessing_of_life", "irons_spellbooks:angel_wing", "irons_spellbooks:greater_heal"],
+  "ender": ["irons_spellbooks:black_hole", "irons_spellbooks:starfall", "irons_spellbooks:teleport", "irons_spellbooks:portal", "cataclysm_spellbooks:dimensional_rift", "cataclysm_spellbooks:void_bulwark"],
+  "evocation": ["irons_spellbooks:fang_strike", "irons_spellbooks:arrow_volley", "irons_spellbooks:shield", "irons_spellbooks:counterspell", "irons_spellbooks:gust", "somakespells:evocation_fortitude"],
+  "aqua": ["somakespells:water_spear", "somakespells:hydro_slash", "somakespells:sea_serpent_jet", "somakespells:water_control", "traveloptics:tsunami", "traveloptics:floodgate"],
+  "abyssal": ["cataclysm_spellbooks:abyssal_blast", "cataclysm_spellbooks:abyssal_slash", "cataclysm_spellbooks:abyssal_predator", "cataclysm_spellbooks:tidal_grab", "cataclysm_spellbooks:depth_charge", "cataclysm_spellbooks:conjure_abyssal_gnawer"],
+  "eldritch": ["irons_spellbooks:eldritch_blast", "irons_spellbooks:sculk_tentacles", "irons_spellbooks:telekinesis", "irons_spellbooks:abyssal_shroud", "irons_spellbooks:sonic_boom", "somakespells:eldritch_gambit"],
+  "technomancy": ["cataclysm_spellbooks:atomic_laser", "cataclysm_spellbooks:emp_blast", "cataclysm_spellbooks:missile_launch", "cataclysm_spellbooks:construct_prowler", "cataclysm_spellbooks:gear_shift", "cataclysm_spellbooks:intrusion_prevention_system"]
+}

@@ -1,0 +1,1 @@
+siegeeventcard reputation accept warbrand

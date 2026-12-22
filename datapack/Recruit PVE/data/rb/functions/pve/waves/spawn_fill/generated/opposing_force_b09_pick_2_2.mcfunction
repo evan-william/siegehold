@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:cave_spider ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVESiege","PVEOpposingForce","PVEReferenceNew"],CustomName:'{"text":"Rambler","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

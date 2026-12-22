@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon specialmobs:brutezombie ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVEMelee","PVEBoss","PVERare"],CustomName:'{"text":"Zombie Brute","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

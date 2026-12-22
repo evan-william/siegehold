@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon slayersbeasts:ent_medium ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESlayerBeasts","PVEMelee"],CustomName:'{"text":"Ent","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

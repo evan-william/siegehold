@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:starved ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Starved","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

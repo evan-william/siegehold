@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:phantom_creeper_copy ~ ~8 ~ {Tags:["PVEEnemy","PVEFlying","PVEBornChaosEarly"],PersistenceRequired:1b}

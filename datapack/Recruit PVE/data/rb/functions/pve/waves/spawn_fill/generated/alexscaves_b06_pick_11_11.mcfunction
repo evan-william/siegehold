@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:relicheirus ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEAlexcaves","PVEReferenceNew"],CustomName:'{"text":"Relicheirus","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

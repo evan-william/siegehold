@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon illageandspillage:crashager ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEIllageSpillage","PVEReferenceNew"],PersistenceRequired:1b}

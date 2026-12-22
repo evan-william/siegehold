@@ -1,0 +1,39 @@
+playsound minecraft:block.conduit.attack.target master @a ~ ~ ~ 18 0.7 0.8
+particle minecraft:dust 0.1 0.8 1.0 1.1 ~ ~1 ~ 3.6 0.2 3.6 0.01 40 force @a
+particle minecraft:nautilus ~ ~1 ~ 3.6 0.5 3.6 0.04 110 force @a
+summon cataclysm:coral_spear ~-3 ~15 ~-3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-2 ~15 ~-3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-1 ~15 ~-3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~1 ~15 ~-3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~2 ~15 ~-3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~3 ~15 ~-3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-3 ~15 ~-2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-2 ~15 ~-2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-1 ~15 ~-2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~1 ~15 ~-2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~2 ~15 ~-2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~3 ~15 ~-2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-3 ~15 ~-1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-2 ~15 ~-1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-1 ~15 ~-1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~1 ~15 ~-1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~2 ~15 ~-1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~3 ~15 ~-1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-3 ~15 ~1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-2 ~15 ~1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-1 ~15 ~1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~1 ~15 ~1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~2 ~15 ~1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~3 ~15 ~1 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-3 ~15 ~2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-2 ~15 ~2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-1 ~15 ~2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~1 ~15 ~2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~2 ~15 ~2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~3 ~15 ~2 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-3 ~15 ~3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-2 ~15 ~3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~-1 ~15 ~3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~1 ~15 ~3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~2 ~15 ~3 {Tags:["PVEHexboundCoralSpear"]}
+summon cataclysm:coral_spear ~3 ~15 ~3 {Tags:["PVEHexboundCoralSpear"]}

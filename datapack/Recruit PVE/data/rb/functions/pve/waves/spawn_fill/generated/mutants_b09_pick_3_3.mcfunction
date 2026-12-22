@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon mutantmonsters:mutant_snow_golem ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEMutant"],CustomName:'{"text":"Mutant Snow Golem","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

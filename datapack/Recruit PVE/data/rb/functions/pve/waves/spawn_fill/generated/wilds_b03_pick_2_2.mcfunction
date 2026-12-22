@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon slayersbeasts:ant_soldier ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESlayerBeasts","PVEMelee"],CustomName:'{"text":"Soldier Ant Vanguard","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,2932 @@
+{
+  "ui.open": {
+    "sounds": [
+      "classskilltree:ui/open"
+    ]
+  },
+  "ui.select": {
+    "sounds": [
+      "classskilltree:ui/select"
+    ]
+  },
+  "ui.confirm": {
+    "sounds": [
+      "classskilltree:ui/confirm"
+    ]
+  },
+  "ui.error": {
+    "sounds": [
+      "classskilltree:ui/error"
+    ]
+  },
+  "ui.scroll": {
+    "sounds": [
+      "classskilltree:ui/scroll"
+    ]
+  },
+  "ui.close": {
+    "sounds": [
+      "classskilltree:ui/close"
+    ]
+  },
+  "ui.special": {
+    "sounds": [
+      "classskilltree:ui/special"
+    ]
+  },
+  "combat.profile_1.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_1/cast"
+    ]
+  },
+  "combat.profile_1.release": {
+    "sounds": [
+      "classskilltree:combat/profile_1/release"
+    ]
+  },
+  "combat.profile_1.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_1/impact"
+    ]
+  },
+  "combat.profile_1.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_1/miss"
+    ]
+  },
+  "combat.profile_1.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_1/tail"
+    ]
+  },
+  "combat.profile_2.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_2/cast"
+    ]
+  },
+  "combat.profile_2.release": {
+    "sounds": [
+      "classskilltree:combat/profile_2/release"
+    ]
+  },
+  "combat.profile_2.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_2/impact"
+    ]
+  },
+  "combat.profile_2.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_2/miss"
+    ]
+  },
+  "combat.profile_2.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_2/tail"
+    ]
+  },
+  "combat.profile_3.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_3/cast"
+    ]
+  },
+  "combat.profile_3.release": {
+    "sounds": [
+      "classskilltree:combat/profile_3/release"
+    ]
+  },
+  "combat.profile_3.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_3/impact"
+    ]
+  },
+  "combat.profile_3.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_3/miss"
+    ]
+  },
+  "combat.profile_3.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_3/tail"
+    ]
+  },
+  "combat.profile_4.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_4/cast"
+    ]
+  },
+  "combat.profile_4.release": {
+    "sounds": [
+      "classskilltree:combat/profile_4/release"
+    ]
+  },
+  "combat.profile_4.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_4/impact"
+    ]
+  },
+  "combat.profile_4.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_4/miss"
+    ]
+  },
+  "combat.profile_4.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_4/tail"
+    ]
+  },
+  "combat.profile_5.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_5/cast"
+    ]
+  },
+  "combat.profile_5.release": {
+    "sounds": [
+      "classskilltree:combat/profile_5/release"
+    ]
+  },
+  "combat.profile_5.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_5/impact"
+    ]
+  },
+  "combat.profile_5.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_5/miss"
+    ]
+  },
+  "combat.profile_5.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_5/tail"
+    ]
+  },
+  "combat.profile_6.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_6/cast"
+    ]
+  },
+  "combat.profile_6.release": {
+    "sounds": [
+      "classskilltree:combat/profile_6/release"
+    ]
+  },
+  "combat.profile_6.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_6/impact"
+    ]
+  },
+  "combat.profile_6.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_6/miss"
+    ]
+  },
+  "combat.profile_6.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_6/tail"
+    ]
+  },
+  "combat.profile_7.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_7/cast"
+    ]
+  },
+  "combat.profile_7.release": {
+    "sounds": [
+      "classskilltree:combat/profile_7/release"
+    ]
+  },
+  "combat.profile_7.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_7/impact"
+    ]
+  },
+  "combat.profile_7.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_7/miss"
+    ]
+  },
+  "combat.profile_7.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_7/tail"
+    ]
+  },
+  "combat.profile_8.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_8/cast"
+    ]
+  },
+  "combat.profile_8.release": {
+    "sounds": [
+      "classskilltree:combat/profile_8/release"
+    ]
+  },
+  "combat.profile_8.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_8/impact"
+    ]
+  },
+  "combat.profile_8.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_8/miss"
+    ]
+  },
+  "combat.profile_8.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_8/tail"
+    ]
+  },
+  "combat.profile_9.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_9/cast"
+    ]
+  },
+  "combat.profile_9.release": {
+    "sounds": [
+      "classskilltree:combat/profile_9/release"
+    ]
+  },
+  "combat.profile_9.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_9/impact"
+    ]
+  },
+  "combat.profile_9.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_9/miss"
+    ]
+  },
+  "combat.profile_9.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_9/tail"
+    ]
+  },
+  "combat.profile_10.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_10/cast"
+    ]
+  },
+  "combat.profile_10.release": {
+    "sounds": [
+      "classskilltree:combat/profile_10/release"
+    ]
+  },
+  "combat.profile_10.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_10/impact"
+    ]
+  },
+  "combat.profile_10.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_10/miss"
+    ]
+  },
+  "combat.profile_10.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_10/tail"
+    ]
+  },
+  "combat.profile_11.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_11/cast"
+    ]
+  },
+  "combat.profile_11.release": {
+    "sounds": [
+      "classskilltree:combat/profile_11/release"
+    ]
+  },
+  "combat.profile_11.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_11/impact"
+    ]
+  },
+  "combat.profile_11.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_11/miss"
+    ]
+  },
+  "combat.profile_11.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_11/tail"
+    ]
+  },
+  "combat.profile_12.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_12/cast"
+    ]
+  },
+  "combat.profile_12.release": {
+    "sounds": [
+      "classskilltree:combat/profile_12/release"
+    ]
+  },
+  "combat.profile_12.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_12/impact"
+    ]
+  },
+  "combat.profile_12.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_12/miss"
+    ]
+  },
+  "combat.profile_12.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_12/tail"
+    ]
+  },
+  "combat.profile_13.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_13/cast"
+    ]
+  },
+  "combat.profile_13.release": {
+    "sounds": [
+      "classskilltree:combat/profile_13/release"
+    ]
+  },
+  "combat.profile_13.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_13/impact"
+    ]
+  },
+  "combat.profile_13.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_13/miss"
+    ]
+  },
+  "combat.profile_13.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_13/tail"
+    ]
+  },
+  "combat.profile_14.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_14/cast"
+    ]
+  },
+  "combat.profile_14.release": {
+    "sounds": [
+      "classskilltree:combat/profile_14/release"
+    ]
+  },
+  "combat.profile_14.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_14/impact"
+    ]
+  },
+  "combat.profile_14.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_14/miss"
+    ]
+  },
+  "combat.profile_14.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_14/tail"
+    ]
+  },
+  "combat.profile_15.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_15/cast"
+    ]
+  },
+  "combat.profile_15.release": {
+    "sounds": [
+      "classskilltree:combat/profile_15/release"
+    ]
+  },
+  "combat.profile_15.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_15/impact"
+    ]
+  },
+  "combat.profile_15.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_15/miss"
+    ]
+  },
+  "combat.profile_15.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_15/tail"
+    ]
+  },
+  "combat.profile_16.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_16/cast"
+    ]
+  },
+  "combat.profile_16.release": {
+    "sounds": [
+      "classskilltree:combat/profile_16/release"
+    ]
+  },
+  "combat.profile_16.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_16/impact"
+    ]
+  },
+  "combat.profile_16.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_16/miss"
+    ]
+  },
+  "combat.profile_16.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_16/tail"
+    ]
+  },
+  "combat.profile_17.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_17/cast"
+    ]
+  },
+  "combat.profile_17.release": {
+    "sounds": [
+      "classskilltree:combat/profile_17/release"
+    ]
+  },
+  "combat.profile_17.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_17/impact"
+    ]
+  },
+  "combat.profile_17.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_17/miss"
+    ]
+  },
+  "combat.profile_17.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_17/tail"
+    ]
+  },
+  "combat.profile_18.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_18/cast"
+    ]
+  },
+  "combat.profile_18.release": {
+    "sounds": [
+      "classskilltree:combat/profile_18/release"
+    ]
+  },
+  "combat.profile_18.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_18/impact"
+    ]
+  },
+  "combat.profile_18.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_18/miss"
+    ]
+  },
+  "combat.profile_18.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_18/tail"
+    ]
+  },
+  "combat.profile_19.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_19/cast"
+    ]
+  },
+  "combat.profile_19.release": {
+    "sounds": [
+      "classskilltree:combat/profile_19/release"
+    ]
+  },
+  "combat.profile_19.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_19/impact"
+    ]
+  },
+  "combat.profile_19.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_19/miss"
+    ]
+  },
+  "combat.profile_19.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_19/tail"
+    ]
+  },
+  "combat.profile_20.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_20/cast"
+    ]
+  },
+  "combat.profile_20.release": {
+    "sounds": [
+      "classskilltree:combat/profile_20/release"
+    ]
+  },
+  "combat.profile_20.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_20/impact"
+    ]
+  },
+  "combat.profile_20.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_20/miss"
+    ]
+  },
+  "combat.profile_20.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_20/tail"
+    ]
+  },
+  "combat.profile_21.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_21/cast"
+    ]
+  },
+  "combat.profile_21.release": {
+    "sounds": [
+      "classskilltree:combat/profile_21/release"
+    ]
+  },
+  "combat.profile_21.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_21/impact"
+    ]
+  },
+  "combat.profile_21.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_21/miss"
+    ]
+  },
+  "combat.profile_21.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_21/tail"
+    ]
+  },
+  "combat.profile_22.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_22/cast"
+    ]
+  },
+  "combat.profile_22.release": {
+    "sounds": [
+      "classskilltree:combat/profile_22/release"
+    ]
+  },
+  "combat.profile_22.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_22/impact"
+    ]
+  },
+  "combat.profile_22.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_22/miss"
+    ]
+  },
+  "combat.profile_22.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_22/tail"
+    ]
+  },
+  "combat.profile_23.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_23/cast"
+    ]
+  },
+  "combat.profile_23.release": {
+    "sounds": [
+      "classskilltree:combat/profile_23/release"
+    ]
+  },
+  "combat.profile_23.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_23/impact"
+    ]
+  },
+  "combat.profile_23.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_23/miss"
+    ]
+  },
+  "combat.profile_23.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_23/tail"
+    ]
+  },
+  "combat.profile_24.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_24/cast"
+    ]
+  },
+  "combat.profile_24.release": {
+    "sounds": [
+      "classskilltree:combat/profile_24/release"
+    ]
+  },
+  "combat.profile_24.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_24/impact"
+    ]
+  },
+  "combat.profile_24.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_24/miss"
+    ]
+  },
+  "combat.profile_24.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_24/tail"
+    ]
+  },
+  "combat.profile_25.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_25/cast"
+    ]
+  },
+  "combat.profile_25.release": {
+    "sounds": [
+      "classskilltree:combat/profile_25/release"
+    ]
+  },
+  "combat.profile_25.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_25/impact"
+    ]
+  },
+  "combat.profile_25.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_25/miss"
+    ]
+  },
+  "combat.profile_25.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_25/tail"
+    ]
+  },
+  "combat.profile_26.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_26/cast"
+    ]
+  },
+  "combat.profile_26.release": {
+    "sounds": [
+      "classskilltree:combat/profile_26/release"
+    ]
+  },
+  "combat.profile_26.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_26/impact"
+    ]
+  },
+  "combat.profile_26.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_26/miss"
+    ]
+  },
+  "combat.profile_26.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_26/tail"
+    ]
+  },
+  "combat.profile_27.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_27/cast"
+    ]
+  },
+  "combat.profile_27.release": {
+    "sounds": [
+      "classskilltree:combat/profile_27/release"
+    ]
+  },
+  "combat.profile_27.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_27/impact"
+    ]
+  },
+  "combat.profile_27.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_27/miss"
+    ]
+  },
+  "combat.profile_27.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_27/tail"
+    ]
+  },
+  "combat.profile_28.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_28/cast"
+    ]
+  },
+  "combat.profile_28.release": {
+    "sounds": [
+      "classskilltree:combat/profile_28/release"
+    ]
+  },
+  "combat.profile_28.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_28/impact"
+    ]
+  },
+  "combat.profile_28.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_28/miss"
+    ]
+  },
+  "combat.profile_28.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_28/tail"
+    ]
+  },
+  "combat.profile_29.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_29/cast"
+    ]
+  },
+  "combat.profile_29.release": {
+    "sounds": [
+      "classskilltree:combat/profile_29/release"
+    ]
+  },
+  "combat.profile_29.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_29/impact"
+    ]
+  },
+  "combat.profile_29.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_29/miss"
+    ]
+  },
+  "combat.profile_29.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_29/tail"
+    ]
+  },
+  "combat.profile_30.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_30/cast"
+    ]
+  },
+  "combat.profile_30.release": {
+    "sounds": [
+      "classskilltree:combat/profile_30/release"
+    ]
+  },
+  "combat.profile_30.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_30/impact"
+    ]
+  },
+  "combat.profile_30.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_30/miss"
+    ]
+  },
+  "combat.profile_30.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_30/tail"
+    ]
+  },
+  "combat.profile_31.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_31/cast"
+    ]
+  },
+  "combat.profile_31.release": {
+    "sounds": [
+      "classskilltree:combat/profile_31/release"
+    ]
+  },
+  "combat.profile_31.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_31/impact"
+    ]
+  },
+  "combat.profile_31.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_31/miss"
+    ]
+  },
+  "combat.profile_31.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_31/tail"
+    ]
+  },
+  "combat.profile_32.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_32/cast"
+    ]
+  },
+  "combat.profile_32.release": {
+    "sounds": [
+      "classskilltree:combat/profile_32/release"
+    ]
+  },
+  "combat.profile_32.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_32/impact"
+    ]
+  },
+  "combat.profile_32.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_32/miss"
+    ]
+  },
+  "combat.profile_32.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_32/tail"
+    ]
+  },
+  "combat.profile_33.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_33/cast"
+    ]
+  },
+  "combat.profile_33.release": {
+    "sounds": [
+      "classskilltree:combat/profile_33/release"
+    ]
+  },
+  "combat.profile_33.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_33/impact"
+    ]
+  },
+  "combat.profile_33.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_33/miss"
+    ]
+  },
+  "combat.profile_33.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_33/tail"
+    ]
+  },
+  "combat.profile_34.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_34/cast"
+    ]
+  },
+  "combat.profile_34.release": {
+    "sounds": [
+      "classskilltree:combat/profile_34/release"
+    ]
+  },
+  "combat.profile_34.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_34/impact"
+    ]
+  },
+  "combat.profile_34.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_34/miss"
+    ]
+  },
+  "combat.profile_34.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_34/tail"
+    ]
+  },
+  "combat.profile_35.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_35/cast"
+    ]
+  },
+  "combat.profile_35.release": {
+    "sounds": [
+      "classskilltree:combat/profile_35/release"
+    ]
+  },
+  "combat.profile_35.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_35/impact"
+    ]
+  },
+  "combat.profile_35.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_35/miss"
+    ]
+  },
+  "combat.profile_35.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_35/tail"
+    ]
+  },
+  "combat.profile_36.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_36/cast"
+    ]
+  },
+  "combat.profile_36.release": {
+    "sounds": [
+      "classskilltree:combat/profile_36/release"
+    ]
+  },
+  "combat.profile_36.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_36/impact"
+    ]
+  },
+  "combat.profile_36.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_36/miss"
+    ]
+  },
+  "combat.profile_36.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_36/tail"
+    ]
+  },
+  "combat.profile_37.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_37/cast"
+    ]
+  },
+  "combat.profile_37.release": {
+    "sounds": [
+      "classskilltree:combat/profile_37/release"
+    ]
+  },
+  "combat.profile_37.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_37/impact"
+    ]
+  },
+  "combat.profile_37.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_37/miss"
+    ]
+  },
+  "combat.profile_37.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_37/tail"
+    ]
+  },
+  "combat.profile_38.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_38/cast"
+    ]
+  },
+  "combat.profile_38.release": {
+    "sounds": [
+      "classskilltree:combat/profile_38/release"
+    ]
+  },
+  "combat.profile_38.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_38/impact"
+    ]
+  },
+  "combat.profile_38.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_38/miss"
+    ]
+  },
+  "combat.profile_38.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_38/tail"
+    ]
+  },
+  "combat.profile_39.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_39/cast"
+    ]
+  },
+  "combat.profile_39.release": {
+    "sounds": [
+      "classskilltree:combat/profile_39/release"
+    ]
+  },
+  "combat.profile_39.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_39/impact"
+    ]
+  },
+  "combat.profile_39.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_39/miss"
+    ]
+  },
+  "combat.profile_39.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_39/tail"
+    ]
+  },
+  "combat.profile_40.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_40/cast"
+    ]
+  },
+  "combat.profile_40.release": {
+    "sounds": [
+      "classskilltree:combat/profile_40/release"
+    ]
+  },
+  "combat.profile_40.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_40/impact"
+    ]
+  },
+  "combat.profile_40.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_40/miss"
+    ]
+  },
+  "combat.profile_40.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_40/tail"
+    ]
+  },
+  "combat.profile_41.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_41/cast"
+    ]
+  },
+  "combat.profile_41.release": {
+    "sounds": [
+      "classskilltree:combat/profile_41/release"
+    ]
+  },
+  "combat.profile_41.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_41/impact"
+    ]
+  },
+  "combat.profile_41.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_41/miss"
+    ]
+  },
+  "combat.profile_41.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_41/tail"
+    ]
+  },
+  "combat.profile_42.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_42/cast"
+    ]
+  },
+  "combat.profile_42.release": {
+    "sounds": [
+      "classskilltree:combat/profile_42/release"
+    ]
+  },
+  "combat.profile_42.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_42/impact"
+    ]
+  },
+  "combat.profile_42.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_42/miss"
+    ]
+  },
+  "combat.profile_42.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_42/tail"
+    ]
+  },
+  "combat.profile_43.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_43/cast"
+    ]
+  },
+  "combat.profile_43.release": {
+    "sounds": [
+      "classskilltree:combat/profile_43/release"
+    ]
+  },
+  "combat.profile_43.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_43/impact"
+    ]
+  },
+  "combat.profile_43.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_43/miss"
+    ]
+  },
+  "combat.profile_43.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_43/tail"
+    ]
+  },
+  "combat.profile_44.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_44/cast"
+    ]
+  },
+  "combat.profile_44.release": {
+    "sounds": [
+      "classskilltree:combat/profile_44/release"
+    ]
+  },
+  "combat.profile_44.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_44/impact"
+    ]
+  },
+  "combat.profile_44.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_44/miss"
+    ]
+  },
+  "combat.profile_44.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_44/tail"
+    ]
+  },
+  "combat.profile_45.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_45/cast"
+    ]
+  },
+  "combat.profile_45.release": {
+    "sounds": [
+      "classskilltree:combat/profile_45/release"
+    ]
+  },
+  "combat.profile_45.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_45/impact"
+    ]
+  },
+  "combat.profile_45.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_45/miss"
+    ]
+  },
+  "combat.profile_45.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_45/tail"
+    ]
+  },
+  "combat.profile_46.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_46/cast"
+    ]
+  },
+  "combat.profile_46.release": {
+    "sounds": [
+      "classskilltree:combat/profile_46/release"
+    ]
+  },
+  "combat.profile_46.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_46/impact"
+    ]
+  },
+  "combat.profile_46.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_46/miss"
+    ]
+  },
+  "combat.profile_46.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_46/tail"
+    ]
+  },
+  "combat.profile_47.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_47/cast"
+    ]
+  },
+  "combat.profile_47.release": {
+    "sounds": [
+      "classskilltree:combat/profile_47/release"
+    ]
+  },
+  "combat.profile_47.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_47/impact"
+    ]
+  },
+  "combat.profile_47.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_47/miss"
+    ]
+  },
+  "combat.profile_47.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_47/tail"
+    ]
+  },
+  "combat.profile_48.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_48/cast"
+    ]
+  },
+  "combat.profile_48.release": {
+    "sounds": [
+      "classskilltree:combat/profile_48/release"
+    ]
+  },
+  "combat.profile_48.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_48/impact"
+    ]
+  },
+  "combat.profile_48.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_48/miss"
+    ]
+  },
+  "combat.profile_48.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_48/tail"
+    ]
+  },
+  "combat.profile_49.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_49/cast"
+    ]
+  },
+  "combat.profile_49.release": {
+    "sounds": [
+      "classskilltree:combat/profile_49/release"
+    ]
+  },
+  "combat.profile_49.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_49/impact"
+    ]
+  },
+  "combat.profile_49.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_49/miss"
+    ]
+  },
+  "combat.profile_49.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_49/tail"
+    ]
+  },
+  "combat.profile_50.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_50/cast"
+    ]
+  },
+  "combat.profile_50.release": {
+    "sounds": [
+      "classskilltree:combat/profile_50/release"
+    ]
+  },
+  "combat.profile_50.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_50/impact"
+    ]
+  },
+  "combat.profile_50.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_50/miss"
+    ]
+  },
+  "combat.profile_50.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_50/tail"
+    ]
+  },
+  "combat.profile_51.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_51/cast"
+    ]
+  },
+  "combat.profile_51.release": {
+    "sounds": [
+      "classskilltree:combat/profile_51/release"
+    ]
+  },
+  "combat.profile_51.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_51/impact"
+    ]
+  },
+  "combat.profile_51.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_51/miss"
+    ]
+  },
+  "combat.profile_51.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_51/tail"
+    ]
+  },
+  "combat.profile_52.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_52/cast"
+    ]
+  },
+  "combat.profile_52.release": {
+    "sounds": [
+      "classskilltree:combat/profile_52/release"
+    ]
+  },
+  "combat.profile_52.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_52/impact"
+    ]
+  },
+  "combat.profile_52.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_52/miss"
+    ]
+  },
+  "combat.profile_52.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_52/tail"
+    ]
+  },
+  "combat.profile_53.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_53/cast"
+    ]
+  },
+  "combat.profile_53.release": {
+    "sounds": [
+      "classskilltree:combat/profile_53/release"
+    ]
+  },
+  "combat.profile_53.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_53/impact"
+    ]
+  },
+  "combat.profile_53.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_53/miss"
+    ]
+  },
+  "combat.profile_53.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_53/tail"
+    ]
+  },
+  "combat.profile_54.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_54/cast"
+    ]
+  },
+  "combat.profile_54.release": {
+    "sounds": [
+      "classskilltree:combat/profile_54/release"
+    ]
+  },
+  "combat.profile_54.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_54/impact"
+    ]
+  },
+  "combat.profile_54.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_54/miss"
+    ]
+  },
+  "combat.profile_54.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_54/tail"
+    ]
+  },
+  "combat.profile_55.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_55/cast"
+    ]
+  },
+  "combat.profile_55.release": {
+    "sounds": [
+      "classskilltree:combat/profile_55/release"
+    ]
+  },
+  "combat.profile_55.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_55/impact"
+    ]
+  },
+  "combat.profile_55.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_55/miss"
+    ]
+  },
+  "combat.profile_55.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_55/tail"
+    ]
+  },
+  "combat.profile_56.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_56/cast"
+    ]
+  },
+  "combat.profile_56.release": {
+    "sounds": [
+      "classskilltree:combat/profile_56/release"
+    ]
+  },
+  "combat.profile_56.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_56/impact"
+    ]
+  },
+  "combat.profile_56.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_56/miss"
+    ]
+  },
+  "combat.profile_56.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_56/tail"
+    ]
+  },
+  "combat.profile_57.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_57/cast"
+    ]
+  },
+  "combat.profile_57.release": {
+    "sounds": [
+      "classskilltree:combat/profile_57/release"
+    ]
+  },
+  "combat.profile_57.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_57/impact"
+    ]
+  },
+  "combat.profile_57.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_57/miss"
+    ]
+  },
+  "combat.profile_57.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_57/tail"
+    ]
+  },
+  "combat.profile_58.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_58/cast"
+    ]
+  },
+  "combat.profile_58.release": {
+    "sounds": [
+      "classskilltree:combat/profile_58/release"
+    ]
+  },
+  "combat.profile_58.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_58/impact"
+    ]
+  },
+  "combat.profile_58.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_58/miss"
+    ]
+  },
+  "combat.profile_58.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_58/tail"
+    ]
+  },
+  "combat.profile_59.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_59/cast"
+    ]
+  },
+  "combat.profile_59.release": {
+    "sounds": [
+      "classskilltree:combat/profile_59/release"
+    ]
+  },
+  "combat.profile_59.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_59/impact"
+    ]
+  },
+  "combat.profile_59.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_59/miss"
+    ]
+  },
+  "combat.profile_59.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_59/tail"
+    ]
+  },
+  "combat.profile_60.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_60/cast"
+    ]
+  },
+  "combat.profile_60.release": {
+    "sounds": [
+      "classskilltree:combat/profile_60/release"
+    ]
+  },
+  "combat.profile_60.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_60/impact"
+    ]
+  },
+  "combat.profile_60.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_60/miss"
+    ]
+  },
+  "combat.profile_60.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_60/tail"
+    ]
+  },
+  "combat.profile_61.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_61/cast"
+    ]
+  },
+  "combat.profile_61.release": {
+    "sounds": [
+      "classskilltree:combat/profile_61/release"
+    ]
+  },
+  "combat.profile_61.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_61/impact"
+    ]
+  },
+  "combat.profile_61.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_61/miss"
+    ]
+  },
+  "combat.profile_61.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_61/tail"
+    ]
+  },
+  "combat.profile_62.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_62/cast"
+    ]
+  },
+  "combat.profile_62.release": {
+    "sounds": [
+      "classskilltree:combat/profile_62/release"
+    ]
+  },
+  "combat.profile_62.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_62/impact"
+    ]
+  },
+  "combat.profile_62.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_62/miss"
+    ]
+  },
+  "combat.profile_62.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_62/tail"
+    ]
+  },
+  "combat.profile_63.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_63/cast"
+    ]
+  },
+  "combat.profile_63.release": {
+    "sounds": [
+      "classskilltree:combat/profile_63/release"
+    ]
+  },
+  "combat.profile_63.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_63/impact"
+    ]
+  },
+  "combat.profile_63.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_63/miss"
+    ]
+  },
+  "combat.profile_63.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_63/tail"
+    ]
+  },
+  "combat.profile_64.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_64/cast"
+    ]
+  },
+  "combat.profile_64.release": {
+    "sounds": [
+      "classskilltree:combat/profile_64/release"
+    ]
+  },
+  "combat.profile_64.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_64/impact"
+    ]
+  },
+  "combat.profile_64.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_64/miss"
+    ]
+  },
+  "combat.profile_64.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_64/tail"
+    ]
+  },
+  "combat.profile_65.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_65/cast"
+    ]
+  },
+  "combat.profile_65.release": {
+    "sounds": [
+      "classskilltree:combat/profile_65/release"
+    ]
+  },
+  "combat.profile_65.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_65/impact"
+    ]
+  },
+  "combat.profile_65.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_65/miss"
+    ]
+  },
+  "combat.profile_65.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_65/tail"
+    ]
+  },
+  "combat.profile_66.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_66/cast"
+    ]
+  },
+  "combat.profile_66.release": {
+    "sounds": [
+      "classskilltree:combat/profile_66/release"
+    ]
+  },
+  "combat.profile_66.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_66/impact"
+    ]
+  },
+  "combat.profile_66.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_66/miss"
+    ]
+  },
+  "combat.profile_66.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_66/tail"
+    ]
+  },
+  "combat.profile_67.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_67/cast"
+    ]
+  },
+  "combat.profile_67.release": {
+    "sounds": [
+      "classskilltree:combat/profile_67/release"
+    ]
+  },
+  "combat.profile_67.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_67/impact"
+    ]
+  },
+  "combat.profile_67.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_67/miss"
+    ]
+  },
+  "combat.profile_67.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_67/tail"
+    ]
+  },
+  "combat.profile_68.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_68/cast"
+    ]
+  },
+  "combat.profile_68.release": {
+    "sounds": [
+      "classskilltree:combat/profile_68/release"
+    ]
+  },
+  "combat.profile_68.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_68/impact"
+    ]
+  },
+  "combat.profile_68.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_68/miss"
+    ]
+  },
+  "combat.profile_68.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_68/tail"
+    ]
+  },
+  "combat.profile_69.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_69/cast"
+    ]
+  },
+  "combat.profile_69.release": {
+    "sounds": [
+      "classskilltree:combat/profile_69/release"
+    ]
+  },
+  "combat.profile_69.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_69/impact"
+    ]
+  },
+  "combat.profile_69.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_69/miss"
+    ]
+  },
+  "combat.profile_69.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_69/tail"
+    ]
+  },
+  "combat.profile_70.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_70/cast"
+    ]
+  },
+  "combat.profile_70.release": {
+    "sounds": [
+      "classskilltree:combat/profile_70/release"
+    ]
+  },
+  "combat.profile_70.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_70/impact"
+    ]
+  },
+  "combat.profile_70.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_70/miss"
+    ]
+  },
+  "combat.profile_70.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_70/tail"
+    ]
+  },
+  "combat.profile_71.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_71/cast"
+    ]
+  },
+  "combat.profile_71.release": {
+    "sounds": [
+      "classskilltree:combat/profile_71/release"
+    ]
+  },
+  "combat.profile_71.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_71/impact"
+    ]
+  },
+  "combat.profile_71.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_71/miss"
+    ]
+  },
+  "combat.profile_71.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_71/tail"
+    ]
+  },
+  "combat.profile_72.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_72/cast"
+    ]
+  },
+  "combat.profile_72.release": {
+    "sounds": [
+      "classskilltree:combat/profile_72/release"
+    ]
+  },
+  "combat.profile_72.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_72/impact"
+    ]
+  },
+  "combat.profile_72.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_72/miss"
+    ]
+  },
+  "combat.profile_72.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_72/tail"
+    ]
+  },
+  "combat.profile_73.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_73/cast"
+    ]
+  },
+  "combat.profile_73.release": {
+    "sounds": [
+      "classskilltree:combat/profile_73/release"
+    ]
+  },
+  "combat.profile_73.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_73/impact"
+    ]
+  },
+  "combat.profile_73.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_73/miss"
+    ]
+  },
+  "combat.profile_73.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_73/tail"
+    ]
+  },
+  "combat.profile_74.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_74/cast"
+    ]
+  },
+  "combat.profile_74.release": {
+    "sounds": [
+      "classskilltree:combat/profile_74/release"
+    ]
+  },
+  "combat.profile_74.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_74/impact"
+    ]
+  },
+  "combat.profile_74.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_74/miss"
+    ]
+  },
+  "combat.profile_74.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_74/tail"
+    ]
+  },
+  "combat.profile_75.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_75/cast"
+    ]
+  },
+  "combat.profile_75.release": {
+    "sounds": [
+      "classskilltree:combat/profile_75/release"
+    ]
+  },
+  "combat.profile_75.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_75/impact"
+    ]
+  },
+  "combat.profile_75.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_75/miss"
+    ]
+  },
+  "combat.profile_75.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_75/tail"
+    ]
+  },
+  "combat.profile_76.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_76/cast"
+    ]
+  },
+  "combat.profile_76.release": {
+    "sounds": [
+      "classskilltree:combat/profile_76/release"
+    ]
+  },
+  "combat.profile_76.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_76/impact"
+    ]
+  },
+  "combat.profile_76.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_76/miss"
+    ]
+  },
+  "combat.profile_76.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_76/tail"
+    ]
+  },
+  "combat.profile_77.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_77/cast"
+    ]
+  },
+  "combat.profile_77.release": {
+    "sounds": [
+      "classskilltree:combat/profile_77/release"
+    ]
+  },
+  "combat.profile_77.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_77/impact"
+    ]
+  },
+  "combat.profile_77.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_77/miss"
+    ]
+  },
+  "combat.profile_77.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_77/tail"
+    ]
+  },
+  "combat.profile_78.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_78/cast"
+    ]
+  },
+  "combat.profile_78.release": {
+    "sounds": [
+      "classskilltree:combat/profile_78/release"
+    ]
+  },
+  "combat.profile_78.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_78/impact"
+    ]
+  },
+  "combat.profile_78.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_78/miss"
+    ]
+  },
+  "combat.profile_78.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_78/tail"
+    ]
+  },
+  "combat.profile_79.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_79/cast"
+    ]
+  },
+  "combat.profile_79.release": {
+    "sounds": [
+      "classskilltree:combat/profile_79/release"
+    ]
+  },
+  "combat.profile_79.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_79/impact"
+    ]
+  },
+  "combat.profile_79.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_79/miss"
+    ]
+  },
+  "combat.profile_79.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_79/tail"
+    ]
+  },
+  "combat.profile_80.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_80/cast"
+    ]
+  },
+  "combat.profile_80.release": {
+    "sounds": [
+      "classskilltree:combat/profile_80/release"
+    ]
+  },
+  "combat.profile_80.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_80/impact"
+    ]
+  },
+  "combat.profile_80.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_80/miss"
+    ]
+  },
+  "combat.profile_80.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_80/tail"
+    ]
+  },
+  "combat.profile_81.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_81/cast"
+    ]
+  },
+  "combat.profile_81.release": {
+    "sounds": [
+      "classskilltree:combat/profile_81/release"
+    ]
+  },
+  "combat.profile_81.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_81/impact"
+    ]
+  },
+  "combat.profile_81.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_81/miss"
+    ]
+  },
+  "combat.profile_81.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_81/tail"
+    ]
+  },
+  "combat.profile_82.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_82/cast"
+    ]
+  },
+  "combat.profile_82.release": {
+    "sounds": [
+      "classskilltree:combat/profile_82/release"
+    ]
+  },
+  "combat.profile_82.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_82/impact"
+    ]
+  },
+  "combat.profile_82.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_82/miss"
+    ]
+  },
+  "combat.profile_82.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_82/tail"
+    ]
+  },
+  "combat.profile_83.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_83/cast"
+    ]
+  },
+  "combat.profile_83.release": {
+    "sounds": [
+      "classskilltree:combat/profile_83/release"
+    ]
+  },
+  "combat.profile_83.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_83/impact"
+    ]
+  },
+  "combat.profile_83.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_83/miss"
+    ]
+  },
+  "combat.profile_83.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_83/tail"
+    ]
+  },
+  "combat.profile_84.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_84/cast"
+    ]
+  },
+  "combat.profile_84.release": {
+    "sounds": [
+      "classskilltree:combat/profile_84/release"
+    ]
+  },
+  "combat.profile_84.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_84/impact"
+    ]
+  },
+  "combat.profile_84.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_84/miss"
+    ]
+  },
+  "combat.profile_84.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_84/tail"
+    ]
+  },
+  "combat.profile_85.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_85/cast"
+    ]
+  },
+  "combat.profile_85.release": {
+    "sounds": [
+      "classskilltree:combat/profile_85/release"
+    ]
+  },
+  "combat.profile_85.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_85/impact"
+    ]
+  },
+  "combat.profile_85.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_85/miss"
+    ]
+  },
+  "combat.profile_85.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_85/tail"
+    ]
+  },
+  "combat.profile_86.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_86/cast"
+    ]
+  },
+  "combat.profile_86.release": {
+    "sounds": [
+      "classskilltree:combat/profile_86/release"
+    ]
+  },
+  "combat.profile_86.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_86/impact"
+    ]
+  },
+  "combat.profile_86.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_86/miss"
+    ]
+  },
+  "combat.profile_86.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_86/tail"
+    ]
+  },
+  "combat.profile_87.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_87/cast"
+    ]
+  },
+  "combat.profile_87.release": {
+    "sounds": [
+      "classskilltree:combat/profile_87/release"
+    ]
+  },
+  "combat.profile_87.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_87/impact"
+    ]
+  },
+  "combat.profile_87.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_87/miss"
+    ]
+  },
+  "combat.profile_87.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_87/tail"
+    ]
+  },
+  "combat.profile_88.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_88/cast"
+    ]
+  },
+  "combat.profile_88.release": {
+    "sounds": [
+      "classskilltree:combat/profile_88/release"
+    ]
+  },
+  "combat.profile_88.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_88/impact"
+    ]
+  },
+  "combat.profile_88.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_88/miss"
+    ]
+  },
+  "combat.profile_88.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_88/tail"
+    ]
+  },
+  "combat.profile_89.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_89/cast"
+    ]
+  },
+  "combat.profile_89.release": {
+    "sounds": [
+      "classskilltree:combat/profile_89/release"
+    ]
+  },
+  "combat.profile_89.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_89/impact"
+    ]
+  },
+  "combat.profile_89.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_89/miss"
+    ]
+  },
+  "combat.profile_89.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_89/tail"
+    ]
+  },
+  "combat.profile_90.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_90/cast"
+    ]
+  },
+  "combat.profile_90.release": {
+    "sounds": [
+      "classskilltree:combat/profile_90/release"
+    ]
+  },
+  "combat.profile_90.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_90/impact"
+    ]
+  },
+  "combat.profile_90.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_90/miss"
+    ]
+  },
+  "combat.profile_90.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_90/tail"
+    ]
+  },
+  "combat.profile_91.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_91/cast"
+    ]
+  },
+  "combat.profile_91.release": {
+    "sounds": [
+      "classskilltree:combat/profile_91/release"
+    ]
+  },
+  "combat.profile_91.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_91/impact"
+    ]
+  },
+  "combat.profile_91.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_91/miss"
+    ]
+  },
+  "combat.profile_91.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_91/tail"
+    ]
+  },
+  "combat.profile_92.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_92/cast"
+    ]
+  },
+  "combat.profile_92.release": {
+    "sounds": [
+      "classskilltree:combat/profile_92/release"
+    ]
+  },
+  "combat.profile_92.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_92/impact"
+    ]
+  },
+  "combat.profile_92.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_92/miss"
+    ]
+  },
+  "combat.profile_92.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_92/tail"
+    ]
+  },
+  "combat.profile_93.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_93/cast"
+    ]
+  },
+  "combat.profile_93.release": {
+    "sounds": [
+      "classskilltree:combat/profile_93/release"
+    ]
+  },
+  "combat.profile_93.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_93/impact"
+    ]
+  },
+  "combat.profile_93.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_93/miss"
+    ]
+  },
+  "combat.profile_93.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_93/tail"
+    ]
+  },
+  "combat.profile_94.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_94/cast"
+    ]
+  },
+  "combat.profile_94.release": {
+    "sounds": [
+      "classskilltree:combat/profile_94/release"
+    ]
+  },
+  "combat.profile_94.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_94/impact"
+    ]
+  },
+  "combat.profile_94.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_94/miss"
+    ]
+  },
+  "combat.profile_94.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_94/tail"
+    ]
+  },
+  "combat.profile_95.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_95/cast"
+    ]
+  },
+  "combat.profile_95.release": {
+    "sounds": [
+      "classskilltree:combat/profile_95/release"
+    ]
+  },
+  "combat.profile_95.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_95/impact"
+    ]
+  },
+  "combat.profile_95.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_95/miss"
+    ]
+  },
+  "combat.profile_95.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_95/tail"
+    ]
+  },
+  "combat.profile_96.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_96/cast"
+    ]
+  },
+  "combat.profile_96.release": {
+    "sounds": [
+      "classskilltree:combat/profile_96/release"
+    ]
+  },
+  "combat.profile_96.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_96/impact"
+    ]
+  },
+  "combat.profile_96.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_96/miss"
+    ]
+  },
+  "combat.profile_96.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_96/tail"
+    ]
+  },
+  "combat.profile_97.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_97/cast"
+    ]
+  },
+  "combat.profile_97.release": {
+    "sounds": [
+      "classskilltree:combat/profile_97/release"
+    ]
+  },
+  "combat.profile_97.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_97/impact"
+    ]
+  },
+  "combat.profile_97.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_97/miss"
+    ]
+  },
+  "combat.profile_97.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_97/tail"
+    ]
+  },
+  "combat.profile_98.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_98/cast"
+    ]
+  },
+  "combat.profile_98.release": {
+    "sounds": [
+      "classskilltree:combat/profile_98/release"
+    ]
+  },
+  "combat.profile_98.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_98/impact"
+    ]
+  },
+  "combat.profile_98.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_98/miss"
+    ]
+  },
+  "combat.profile_98.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_98/tail"
+    ]
+  },
+  "combat.profile_99.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_99/cast"
+    ]
+  },
+  "combat.profile_99.release": {
+    "sounds": [
+      "classskilltree:combat/profile_99/release"
+    ]
+  },
+  "combat.profile_99.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_99/impact"
+    ]
+  },
+  "combat.profile_99.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_99/miss"
+    ]
+  },
+  "combat.profile_99.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_99/tail"
+    ]
+  },
+  "combat.profile_100.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_100/cast"
+    ]
+  },
+  "combat.profile_100.release": {
+    "sounds": [
+      "classskilltree:combat/profile_100/release"
+    ]
+  },
+  "combat.profile_100.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_100/impact"
+    ]
+  },
+  "combat.profile_100.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_100/miss"
+    ]
+  },
+  "combat.profile_100.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_100/tail"
+    ]
+  },
+  "combat.profile_101.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_101/cast"
+    ]
+  },
+  "combat.profile_101.release": {
+    "sounds": [
+      "classskilltree:combat/profile_101/release"
+    ]
+  },
+  "combat.profile_101.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_101/impact"
+    ]
+  },
+  "combat.profile_101.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_101/miss"
+    ]
+  },
+  "combat.profile_101.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_101/tail"
+    ]
+  },
+  "combat.profile_102.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_102/cast"
+    ]
+  },
+  "combat.profile_102.release": {
+    "sounds": [
+      "classskilltree:combat/profile_102/release"
+    ]
+  },
+  "combat.profile_102.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_102/impact"
+    ]
+  },
+  "combat.profile_102.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_102/miss"
+    ]
+  },
+  "combat.profile_102.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_102/tail"
+    ]
+  },
+  "combat.profile_103.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_103/cast"
+    ]
+  },
+  "combat.profile_103.release": {
+    "sounds": [
+      "classskilltree:combat/profile_103/release"
+    ]
+  },
+  "combat.profile_103.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_103/impact"
+    ]
+  },
+  "combat.profile_103.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_103/miss"
+    ]
+  },
+  "combat.profile_103.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_103/tail"
+    ]
+  },
+  "combat.profile_104.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_104/cast"
+    ]
+  },
+  "combat.profile_104.release": {
+    "sounds": [
+      "classskilltree:combat/profile_104/release"
+    ]
+  },
+  "combat.profile_104.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_104/impact"
+    ]
+  },
+  "combat.profile_104.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_104/miss"
+    ]
+  },
+  "combat.profile_104.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_104/tail"
+    ]
+  },
+  "combat.profile_105.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_105/cast"
+    ]
+  },
+  "combat.profile_105.release": {
+    "sounds": [
+      "classskilltree:combat/profile_105/release"
+    ]
+  },
+  "combat.profile_105.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_105/impact"
+    ]
+  },
+  "combat.profile_105.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_105/miss"
+    ]
+  },
+  "combat.profile_105.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_105/tail"
+    ]
+  },
+  "combat.profile_106.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_106/cast"
+    ]
+  },
+  "combat.profile_106.release": {
+    "sounds": [
+      "classskilltree:combat/profile_106/release"
+    ]
+  },
+  "combat.profile_106.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_106/impact"
+    ]
+  },
+  "combat.profile_106.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_106/miss"
+    ]
+  },
+  "combat.profile_106.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_106/tail"
+    ]
+  },
+  "combat.profile_107.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_107/cast"
+    ]
+  },
+  "combat.profile_107.release": {
+    "sounds": [
+      "classskilltree:combat/profile_107/release"
+    ]
+  },
+  "combat.profile_107.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_107/impact"
+    ]
+  },
+  "combat.profile_107.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_107/miss"
+    ]
+  },
+  "combat.profile_107.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_107/tail"
+    ]
+  },
+  "combat.profile_108.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_108/cast"
+    ]
+  },
+  "combat.profile_108.release": {
+    "sounds": [
+      "classskilltree:combat/profile_108/release"
+    ]
+  },
+  "combat.profile_108.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_108/impact"
+    ]
+  },
+  "combat.profile_108.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_108/miss"
+    ]
+  },
+  "combat.profile_108.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_108/tail"
+    ]
+  },
+  "combat.profile_109.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_109/cast"
+    ]
+  },
+  "combat.profile_109.release": {
+    "sounds": [
+      "classskilltree:combat/profile_109/release"
+    ]
+  },
+  "combat.profile_109.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_109/impact"
+    ]
+  },
+  "combat.profile_109.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_109/miss"
+    ]
+  },
+  "combat.profile_109.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_109/tail"
+    ]
+  },
+  "combat.profile_110.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_110/cast"
+    ]
+  },
+  "combat.profile_110.release": {
+    "sounds": [
+      "classskilltree:combat/profile_110/release"
+    ]
+  },
+  "combat.profile_110.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_110/impact"
+    ]
+  },
+  "combat.profile_110.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_110/miss"
+    ]
+  },
+  "combat.profile_110.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_110/tail"
+    ]
+  },
+  "combat.profile_111.cast": {
+    "sounds": [
+      "classskilltree:combat/profile_111/cast"
+    ]
+  },
+  "combat.profile_111.release": {
+    "sounds": [
+      "classskilltree:combat/profile_111/release"
+    ]
+  },
+  "combat.profile_111.impact": {
+    "sounds": [
+      "classskilltree:combat/profile_111/impact"
+    ]
+  },
+  "combat.profile_111.miss": {
+    "sounds": [
+      "classskilltree:combat/profile_111/miss"
+    ]
+  },
+  "combat.profile_111.tail": {
+    "sounds": [
+      "classskilltree:combat/profile_111/tail"
+    ]
+  },
+  "creature.0.cast": {
+    "sounds": [
+      "classskilltree:creature/0/cast"
+    ]
+  },
+  "creature.0.impact": {
+    "sounds": [
+      "classskilltree:creature/0/impact"
+    ]
+  },
+  "creature.0.tail": {
+    "sounds": [
+      "classskilltree:creature/0/tail"
+    ]
+  },
+  "creature.1.cast": {
+    "sounds": [
+      "classskilltree:creature/1/cast"
+    ]
+  },
+  "creature.1.impact": {
+    "sounds": [
+      "classskilltree:creature/1/impact"
+    ]
+  },
+  "creature.1.tail": {
+    "sounds": [
+      "classskilltree:creature/1/tail"
+    ]
+  },
+  "creature.2.cast": {
+    "sounds": [
+      "classskilltree:creature/2/cast"
+    ]
+  },
+  "creature.2.impact": {
+    "sounds": [
+      "classskilltree:creature/2/impact"
+    ]
+  },
+  "creature.2.tail": {
+    "sounds": [
+      "classskilltree:creature/2/tail"
+    ]
+  },
+  "creature.3.cast": {
+    "sounds": [
+      "classskilltree:creature/3/cast"
+    ]
+  },
+  "creature.3.impact": {
+    "sounds": [
+      "classskilltree:creature/3/impact"
+    ]
+  },
+  "creature.3.tail": {
+    "sounds": [
+      "classskilltree:creature/3/tail"
+    ]
+  },
+  "creature.4.cast": {
+    "sounds": [
+      "classskilltree:creature/4/cast"
+    ]
+  },
+  "creature.4.impact": {
+    "sounds": [
+      "classskilltree:creature/4/impact"
+    ]
+  },
+  "creature.4.tail": {
+    "sounds": [
+      "classskilltree:creature/4/tail"
+    ]
+  },
+  "creature.5.cast": {
+    "sounds": [
+      "classskilltree:creature/5/cast"
+    ]
+  },
+  "creature.5.impact": {
+    "sounds": [
+      "classskilltree:creature/5/impact"
+    ]
+  },
+  "creature.5.tail": {
+    "sounds": [
+      "classskilltree:creature/5/tail"
+    ]
+  },
+  "creature.6.cast": {
+    "sounds": [
+      "classskilltree:creature/6/cast"
+    ]
+  },
+  "creature.6.impact": {
+    "sounds": [
+      "classskilltree:creature/6/impact"
+    ]
+  },
+  "creature.6.tail": {
+    "sounds": [
+      "classskilltree:creature/6/tail"
+    ]
+  },
+  "creature.7.cast": {
+    "sounds": [
+      "classskilltree:creature/7/cast"
+    ]
+  },
+  "creature.7.impact": {
+    "sounds": [
+      "classskilltree:creature/7/impact"
+    ]
+  },
+  "creature.7.tail": {
+    "sounds": [
+      "classskilltree:creature/7/tail"
+    ]
+  }
+}

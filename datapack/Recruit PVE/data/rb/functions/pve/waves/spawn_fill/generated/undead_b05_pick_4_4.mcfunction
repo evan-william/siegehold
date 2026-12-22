@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon graveyard:reaper ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEGraveyard","PVERanged"],CustomName:'{"text":"Reaper","color":"dark_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

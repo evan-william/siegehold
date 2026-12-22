@@ -1,0 +1,16 @@
+kill @e[type=arrow,tag=PVEPirateCannonShell,nbt={inGround:1b}]
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run particle minecraft:smoke ~ ~10 ~ 2.2 1.2 2.2 0.08 70 force @a
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run particle minecraft:flame ~ ~10 ~ 2.2 1.2 2.2 0.07 45 force @a
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run playsound minecraft:entity.firework_rocket.large_blast master @a ~ ~ ~ 2.6 0.75
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~-2 ~12 ~-2 {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~ ~12 ~-2 {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~2 ~12 ~-2 {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~-2 ~12 ~ {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~ ~12 ~ {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~2 ~12 ~ {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~-2 ~12 ~2 {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~ ~12 ~2 {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] as @a[team=Defender] at @s run summon spartanweaponry:dynamite ~2 ~12 ~2 {Tags:["PVEPirateDynamite"],Motion:[0.0d,-0.35d,0.0d]}
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] run scoreboard players remove #PirateCannonStep PVE 1
+execute if score #RecruitRaidActive PVE matches 1 if entity @e[tag=PVEPirateCaptain,tag=!SECAllianceCommander] if score #PirateCannonStep PVE matches 1.. run schedule function rb:pve/waves/recruit_raid/commanders/pirate/cannon_tick 14t replace
+execute unless score #RecruitRaidActive PVE matches 1 run function rb:pve/waves/recruit_raid/commanders/cleanup

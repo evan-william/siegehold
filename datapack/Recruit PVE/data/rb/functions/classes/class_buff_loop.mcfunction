@@ -1,0 +1,103 @@
+tag @e[type=wolf,name="Beast Master's Wolf 1"] add BeastWolf
+tag @e[type=wolf,name="Beast Master's Wolf 2"] add BeastWolf
+tag @e[type=wolf,name="Houndmaster's Wolf 1"] add BeastWolf
+tag @e[type=wolf,name="Houndmaster's Wolf 2"] add BeastWolf
+tag @e[type=wolf,name="Houndmaster's Wolf 3"] add BeastWolf
+effect give @e[tag=BeastWolf] minecraft:resistance 5 4 true
+effect give @e[tag=BeastWolf] minecraft:regeneration 5 2 true
+effect give @e[tag=BeastWolf] minecraft:speed 5 1 true
+effect give @e[tag=BeastWolf] minecraft:strength 5 1 true
+effect give @e[tag=BeastWolf,tag=!BeastWolfHealthBoosted] minecraft:health_boost 310 4 true
+tag @e[tag=BeastWolf,tag=!BeastWolfHealthBoosted] add BeastWolfHealthBoosted
+effect give @e[tag=BeastWolf] minecraft:instant_health 1 3 true
+scoreboard players add #ClassHealthBoostTimer PVE_Timer 1
+execute if score #ClassHealthBoostTimer PVE_Timer matches 6000.. run function rb:classes/health_boost_pulse
+execute if score #ClassHealthBoostTimer PVE_Timer matches 6000.. run scoreboard players set #ClassHealthBoostTimer PVE_Timer 0
+effect give @a[tag=ClassFireDragonTamer] magistuarmory:laceration 9 4 true
+effect give @a[tag=ClassIceDragonTamer] magistuarmory:laceration 9 4 true
+effect give @a[tag=ClassSculkWarlock] magistuarmory:laceration 9 5 true
+effect give @a[tag=ClassBloodChampion] magistuarmory:laceration 9 5 true
+# New spellbook class permanent effects
+effect give @a[tag=ClassVoidObliteratorWarlord] magistuarmory:laceration 9 5 true
+effect give @a[tag=ClassAncientPharaoh] magistuarmory:laceration 9 7 true
+effect give @a[tag=ClassCyberpunkHarbinger] minecraft:slowness 9 1 true
+effect give @a[tag=ClassRimeMaliceSovereign] magistuarmory:laceration 9 1 true
+effect give @a[tag=ClassMaelstromSovereign] magistuarmory:laceration 9 2 true
+effect give @a[tag=ClassStormtideOracle] magistuarmory:laceration 9 2 true
+effect give @a[tag=ClassOceanEmperor] magistuarmory:laceration 9 3 true
+effect give @a[tag=ClassAbyssalGravityGuru] magistuarmory:laceration 9 4 true
+effect give @a[tag=ClassAbyssalTempestOracle] magistuarmory:laceration 9 4 true
+effect give @a[tag=ClassApexAbyssPredator] magistuarmory:laceration 9 6 true
+effect give @a[tag=ClassVoidTomeArchon] magistuarmory:laceration 9 5 true
+effect give @a[tag=ClassSupernovaStarbinder] magistuarmory:laceration 9 5 true
+effect give @a[tag=ClassCinderwingFirelord] magistuarmory:laceration 9 5 true
+effect give @a[tag=ClassFlameAnnihilator] magistuarmory:laceration 9 6 true
+effect give @a[tag=ClassSunscarDesertEmperor] magistuarmory:laceration 9 2 true
+effect give @a[tag=ClassAccursedWormKnight] magistuarmory:laceration 9 2 true
+effect give @a[tag=ClassDoomedWraithBerserker] magistuarmory:laceration 9 4 true
+effect give @a[tag=ClassMechaHarbinger] magistuarmory:laceration 9 1 true
+effect give @a[tag=ClassMechaHarbinger] minecraft:slowness 9 1 true
+effect give @a[tag=ClassPrimordialShellboundTitan] magistuarmory:laceration 9 3 true
+effect give @a[tag=ClassPrimordialShellboundTitan] minecraft:slowness 9 0 true
+
+effect give @a[tag=ClassDesertWrathStarhunter] magistuarmory:laceration 9 2 true
+effect give @a[tag=ClassWraithcurseBowstalker] magistuarmory:laceration 9 3 true
+effect give @a[tag=ClassSomakeEmberSparkReader] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeStormPulseInitiate] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeBloodmarkApprentice] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeDawnlitAcolyte] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeVoidCorruptionNeophyte] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeVerdantSproutSage] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeFangInvokerNovice] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeFrostveinApprentice] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeOvergrowthHerbalist] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeVineheartMender] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeEvokerFortitudeScribe] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeCrimsonBloodletter] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeCeraunusSparkcaller] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakePermafrostChanneler] minecraft:haste 9 0 true
+effect give @a[tag=ClassSomakeGlacialSerpentAdept] minecraft:haste 9 0 true
+effect give @a[tag=ClassSomakeWildrootWarden] minecraft:haste 9 0 true
+effect give @a[tag=ClassSomakePhantomInvoker] minecraft:haste 9 0 true
+effect give @a[tag=ClassSomakeSanguineMarkbinder] minecraft:haste 9 0 true
+effect give @a[tag=ClassSomakeCrimsonRushDuelist] minecraft:haste 9 0 true
+effect give @a[tag=ClassSomakeThundercloudSavant] minecraft:haste 9 0 true
+effect give @a[tag=ClassSomakeDawnGuardianSage] minecraft:haste 9 0 true
+effect give @a[tag=ClassSomakeSanguineTestamentArchon] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeCursedBloodConnectionist] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeVoidboundReaper] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeEnderCorruptionArchon] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeDawnlitSanctifier] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeGuardianGospelWarden] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeRoyalInvokerCanon] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeZombieFangCourtier] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeVerdantOvergrowthArchon] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeWorldrootTestamentSage] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeStarlessGambitWarlock] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeSculkborneMindcarver] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeAbyssiumOrbArchon] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeAbyssalBurnProphet] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeCeraniumExoArtificer] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeAxiomaticCoreEngineer] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeTideboundSerpentArchon] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeAquamancerLeviathanSage] minecraft:resistance 9 0 true
+effect give @a[tag=ClassSomakeStormScriptureTempest] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeVerdantWorldrootHierophant] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeNaturePrimalSage] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeDawnlitSeraphSage] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeAbyssiumApocalypseOracle] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeAbyssalOrbSovereign] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeStarlessHorrorArchon] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeSculkborneOmenlord] minecraft:regeneration 9 0 true
+effect give @a[tag=ClassSomakeInfernalApocalypseLord] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeFrostveinAbsoluteZero] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeCeraunusThunderEmperor] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeSanguineCrimsonSeraph] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeDawnlitSolarArchangel] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeVoidboundEclipseReaper] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeVerdantWorldrootTitan] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeInvokerCanonEmperor] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeTideboundOceanEmperor] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeStarlessSculkMoon] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeAbyssiumKrakenOverlord] minecraft:resistance 9 1 true
+effect give @a[tag=ClassSomakeAxiomaticOrbitalOverseer] minecraft:resistance 9 1 true

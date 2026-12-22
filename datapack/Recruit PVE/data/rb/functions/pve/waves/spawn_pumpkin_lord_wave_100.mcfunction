@@ -1,0 +1,4 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon born_in_chaos_v1:lord_pumpkinhead_withouta_horse ~2 ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVELord","PVERare"],CustomName:'{"text":"Wave 100 Pumpkin Lord","color":"gold","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon born_in_chaos_v1:lord_pumpkinhead_withouta_horse ~-2 ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVELord","PVERare"],CustomName:'{"text":"Wave 100 Pumpkin Lord","color":"gold","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
+tellraw @a [{"text":"[Wave 100] ","color":"gold","bold":true},{"text":"Two Pumpkin Lords are marching from Spawn C.","color":"dark_red"}]
+playsound minecraft:event.raid.horn master @a ~ ~ ~ 10000 0.6

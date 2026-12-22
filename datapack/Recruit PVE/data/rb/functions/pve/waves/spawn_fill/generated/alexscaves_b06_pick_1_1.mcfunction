@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:deep_one_mage ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEAlexcaves","PVEReferenceNew"],CustomName:'{"text":"Deep One Mage","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

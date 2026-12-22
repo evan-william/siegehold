@@ -1,0 +1,24 @@
+# Extra modded variety. These pools are RNG one-pick or small common packs, so they add spread without flooding the wave.
+execute if score #Wave PVE matches 2.. if predicate rb:chance_20 run function rb:pve/waves/pool_enemy_expansion_all
+execute if score #Wave PVE matches 2.. if predicate rb:chance_15 run function rb:pve/waves/pool_monster_plus_all
+execute if score #Wave PVE matches 2.. if predicate rb:chance_20 run function rb:pve/waves/pool_undead_revamped_common
+execute if score #Wave PVE matches 2.. if predicate rb:chance_20 run function rb:pve/waves/pool_undead_unleashed_common
+execute if score #Wave PVE matches 2.. if predicate rb:chance_15 run function rb:pve/waves/pool_reference_knightly_all
+execute if score #Wave PVE matches 3.. if predicate rb:chance_20 run function rb:pve/waves/pool_takesapillage_all
+execute if score #Wave PVE matches 3.. if predicate rb:chance_20 run function rb:pve/waves/pool_illagerrevolution_common
+execute if score #Wave PVE matches 3.. if predicate rb:chance_20 run function rb:pve/waves/pool_savageandravage_common
+execute if score #Wave PVE matches 3.. if predicate rb:chance_20 run function rb:pve/waves/pool_slayersbeasts_common
+execute if score #Wave PVE matches 3.. if predicate rb:chance_20 run function rb:pve/waves/pool_thegraveyard_common
+execute if score #Wave PVE matches 10.. if predicate rb:chance_10 run function rb:pve/waves/pool_mutantmonsters_common
+execute if score #Wave PVE matches 5.. if predicate rb:chance_20 run function rb:pve/waves/pool_irons_spells_all
+execute if score #Wave PVE matches 5.. if predicate rb:chance_20 run function rb:pve/waves/pool_born_in_chaos_early
+execute if score #Wave PVE matches 10.. if predicate rb:chance_15 run function rb:pve/waves/pool_iceandfire_early
+execute if score #Wave PVE matches 10.. if predicate rb:chance_15 run function rb:pve/waves/pool_mowzie_early
+execute if score #Wave PVE matches 35.. if predicate rb:chance_8 run function rb:pve/waves/pool_iceandfire_all
+execute if score #Wave PVE matches 35.. if predicate rb:chance_5 run function rb:pve/waves/spawn_mowzie_rare
+execute if score #Wave PVE matches 13.. if predicate rb:chance_20 run function rb:pve/waves/pool_custom_recruit_enemy
+execute if score #Wave PVE matches 16.. if predicate rb:chance_15 run function rb:pve/waves/pool_undead_revamped_heavy
+execute if score #Wave PVE matches 18.. if predicate rb:chance_15 run function rb:pve/waves/pool_illagerrevolution_heavy
+execute if score #Wave PVE matches 21.. if predicate rb:chance_15 run function rb:pve/waves/pool_savageandravage_heavy
+execute if score #Wave PVE matches 23.. if predicate rb:chance_15 run function rb:pve/waves/pool_slayersbeasts_heavy
+execute if score #Wave PVE matches 28.. if predicate rb:chance_10 run function rb:pve/waves/pool_thegraveyard_heavy

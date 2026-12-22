@@ -1,0 +1,11 @@
+[
+  {
+    "function": "minecraft:enchant_with_levels",
+    "levels": {
+      "type": "minecraft:uniform",
+      "min": 26,
+      "max": 36
+    },
+    "treasure": true
+  }
+]

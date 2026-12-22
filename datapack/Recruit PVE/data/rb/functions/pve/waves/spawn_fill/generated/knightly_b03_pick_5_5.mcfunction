@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon samurai_dynasty:enenra ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEDynasty","PVEMelee"],CustomName:'{"text":"Enenra","color":"red","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}

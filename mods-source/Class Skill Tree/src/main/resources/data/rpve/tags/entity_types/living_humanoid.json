@@ -1,0 +1,4 @@
+{
+  "replace": false,
+  "values": ["#minecraft:raiders", "minecraft:piglin", "minecraft:piglin_brute", "recruits:recruit", "recruits:bowman", "recruits:recruit_shieldman"]
+}

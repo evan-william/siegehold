@@ -1,0 +1,4 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:goblin ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Goblin Skirmisher","color":"green"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:intruder ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Intruder","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:glow_skeleton ~ ~ ~ {Tags:["PVEEnemy","PVERanged"],CustomName:'{"text":"Glow Skeleton","color":"yellow"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:swamp_zombie ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Swamp Monster","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

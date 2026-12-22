@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:magma_cube ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEAncientGolem","PVEReferenceNew"],CustomName:'{"text":"Primordial Snow Golem","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

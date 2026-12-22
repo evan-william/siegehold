@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexsmobs:skreecher ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEAlexmobs","PVEReferenceNew"],CustomName:'{"text":"Skreecher","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

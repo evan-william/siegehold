@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:ravager ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVESiege","PVEBoss","PVERare","PVEAncientGolem","PVEReferenceNew"],CustomName:'{"text":"Golem of the Origin","color":"dark_green","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}

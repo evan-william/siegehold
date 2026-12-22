@@ -1,0 +1,4 @@
+execute as @p[team=Defender,distance=..7,limit=1] run scoreboard players add @s PVE_EmeraldSpent 15
+execute at @s run summon recruits:recruit ~ ~ ~ {CustomName:'{"text":"Halberd Knight","color":"dark_aqua","bold":true}',CustomNameVisible:1b,Team:"Defender",Tags:["PVEDefender","PVEBoughtUnit","PVEHalberdKnight"],PersistenceRequired:1b,ArmorItems:[{id:"magistuarmory:kastenbrust_boots",Count:1b},{id:"magistuarmory:kastenbrust_leggings",Count:1b},{id:"magistuarmory:kastenbrust_chestplate",Count:1b},{id:"magistuarmory:grand_bascinet",Count:1b}],HandItems:[{id:"simplyswords:iron_halberd",Count:1b},{id:"magistuarmory:iron_pavese",Count:1b}],Attributes:[{Name:"generic.max_health",Base:36.0d},{Name:"generic.attack_damage",Base:7.0d},{Name:"generic.movement_speed",Base:0.29d},{Name:"generic.knockback_resistance",Base:0.25d},{Name:"generic.follow_range",Base:42.0d}]}
+execute as @e[tag=PVEHalberdKnight,sort=nearest,limit=1] at @s run data merge entity @s {Health:36f}
+kill @s

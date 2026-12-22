@@ -1,0 +1,314 @@
+{
+  "holy_knight": {
+    "title": "Holy Knight",
+    "ability": "Sanctified Blood",
+    "description": "Undead deal 30% less damage to you. You deal 15% more damage to undead and receive 22% more healing.",
+    "stats": {
+      "healing_bonus": 0.02
+    }
+  },
+  "dark_knight": {
+    "title": "Death Knight",
+    "ability": "Death Mark",
+    "description": "Each damaging melee hit on a PvE enemy has an 8% base chance to apply Death Mark for 30 seconds. Applying a second mark within that time kills the enemy instantly. Bosses follow the same rule.",
+    "stats": {}
+  },
+  "great_knight": {
+    "title": "Great Knight",
+    "ability": "Knight Discipline",
+    "description": "Permanently gain 10/14/20/38% melee damage, 12/18/24/40% movement speed, and 4/8/16/30 Armor at tiers B/A/S/SS. Gain 20/30/40/50% Max Health at passive levels 1/2/3/4.",
+    "stats": {
+      "melee_damage": 0.04,
+      "movement_speed": 0.02,
+      "armor": 2
+    }
+  },
+  "sword_saint": {
+    "title": "Sword Saint",
+    "ability": "Riposte",
+    "description": "While wielding a sword or katana, have an 8/10/12/20% chance to negate incoming enemy hits at tiers B/A/S/SS. At SS, always negate arrows.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "polearm_master": {
+    "title": "Blood Samurai",
+    "ability": "Crimson Oath",
+    "description": "Losing health builds Bloodlust, up to 10. Melee hits apply Bleed for 20/28/38/50% Physical Attack Damage per second for 4s. Hitting an already bleeding target heals 2% of your max HP.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "landsknecht": {
+    "title": "Landsknecht",
+    "ability": "Blood Price",
+    "description": "Every third melee hit on the same enemy deals 80/110/140/180% bonus Physical Attack Damage and contracts the enemy for 8s. When it dies, you and nearby Recruits gain 20% Attack Speed for 5s.",
+    "stats": {
+      "attack_speed": 0.02
+    }
+  },
+  "monster_hunter": {
+    "title": "Monster Hunter",
+    "ability": "Break Hide",
+    "description": "A melee hit against a heavy PvE enemy deals 2/3/4/5 bonus HP, capped at 2% of the target's maximum health. Cooldown: 12 seconds.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "packmaster": {
+    "title": "Packmaster",
+    "ability": "Pack Instinct",
+    "description": "Three melee or javelin hits on the same enemy rally your pack. The next hit calls a spirit wolf for 120/170/235/320% Physical Attack Damage. Nearby wolves you own hunt the marked enemy.",
+    "stats": {
+      "movement_speed": 0.01
+    }
+  },
+  "drake_rider": {
+    "title": "Drake Rider",
+    "ability": "Ember Momentum",
+    "description": "Travel 4 blocks while mounted or 6 blocks while sprinting to store embers. Your next melee hit releases drake breath for 120/170/240/330% Physical Attack Damage and ignites nearby enemies.",
+    "stats": {
+      "movement_speed": 0.01
+    }
+  },
+  "sapper": {
+    "title": "Sapper",
+    "ability": "Breach Charge",
+    "description": "Place a charge at a loaded location. Your next weapon hit close to it detonates the charge for 3/4/5/6 HP against up to four enemies. The terrain remains intact. Cooldown: 20 seconds.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "iron_engineer": {
+    "title": "Iron Engineer",
+    "ability": "Field Plating",
+    "description": "Activate a 3/4/5/6 HP ward for 5 seconds. When it breaks or expires, it pushes back up to three nearby light enemies. Cooldown: 20 seconds.",
+    "stats": {
+      "armor": 1
+    }
+  },
+  "blood_reaver": {
+    "title": "Blood Reaver",
+    "ability": "Blood Rush",
+    "description": "Land three melee hits to prime your next melee hit to heal you for 1/2/3/4 HP. Cooldown: 7 seconds.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "dread_breaker": {
+    "title": "Dread Breaker",
+    "ability": "Rage Break",
+    "description": "Taking a heavy PvE hit primes your next melee attack for 12/16/20/24% bonus damage and knockback. Cooldown: 12 seconds.",
+    "stats": {
+      "max_health": 2
+    }
+  },
+  "sharpshooter": {
+    "title": "Sharpshooter",
+    "ability": "Deadeye",
+    "description": "Arrows and bolts gain 20/22/24/30% bonus damage per block beyond 10 at tiers B/A/S/SS, capped at 40 blocks.",
+    "stats": {
+      "projectile_damage": 0.02
+    }
+  },
+  "volley_captain": {
+    "title": "Volley Captain",
+    "ability": "Volley Mark",
+    "description": "Arrows make PvE enemies Vulnerable for 3 seconds. Vulnerable targets take double damage from all sources. Echo Draw arrows can refresh the mark.",
+    "stats": {
+      "projectile_damage": 0.01
+    }
+  },
+  "siege_marksman": {
+    "title": "Siege Marksman",
+    "ability": "Braced Bolt",
+    "description": "Crossbow bolts pierce 10/15/20/25% armor. Standing still for one second grants Brace, doubling armor penetration and adding 25/30/35/45% damage. Penetration is capped on heavy enemies.",
+    "stats": {
+      "projectile_damage": 0.02
+    }
+  },
+  "arcane_artillerist": {
+    "title": "Arcane Artillerist",
+    "ability": "Conduit",
+    "description": "A bolt hit arcs to a second enemy within four blocks for 15/20/25/35% Arrow Damage. Cooldown: 0.5 seconds.",
+    "stats": {
+      "projectile_damage": 0.02
+    }
+  },
+  "windblade": {
+    "title": "Windblade",
+    "ability": "Gale Step",
+    "description": "Strafing shots deal +20/25/30/40% Arrow Damage and push light enemies. Weapon hits grant Speed I for 2/2/3/4 seconds.",
+    "stats": {
+      "movement_speed": 0.01
+    }
+  },
+  "trailwarden": {
+    "title": "Trailwarden",
+    "ability": "Seedshot",
+    "description": "Arrows plant up to five seeds which sprout into slowing Briars. Your shots deal 6/8/10/12% extra damage to heavy enemies inside Briars.",
+    "stats": {
+      "armor": 1
+    }
+  },
+  "pyrostorm": {
+    "title": "Pyrostorm",
+    "ability": "Fire and Thunder",
+    "description": "Fire spells deal 2/3/4/5 bonus HP and burn the target. Lightning spells arc to one nearby enemy for that bonus damage. Cooldown: 10 seconds.",
+    "stats": {
+      "fire_spell_power": 0.02,
+      "lightning_spell_power": 0.02
+    }
+  },
+  "tidefrost": {
+    "title": "Tidefrost",
+    "ability": "Frozen Tide",
+    "description": "An Ice or Aqua spell affects up to three nearby light enemies. Ice slows them for 1/2/2/3 seconds. Aqua pushes them away. Cooldown: 12 seconds.",
+    "stats": {
+      "ice_spell_power": 0.02,
+      "aqua_spell_power": 0.02
+    }
+  },
+  "lightweaver": {
+    "title": "Lightweaver",
+    "ability": "Dawn Seal",
+    "description": "A Holy hit or healing spell grants a 2/3/4/5 HP ward for 5 seconds to an ally, Recruit, or yourself. Cooldown: 12 seconds.",
+    "stats": {
+      "healing_bonus": 0.02
+    }
+  },
+  "wildspeaker": {
+    "title": "Wildspeaker",
+    "ability": "Briar Ward",
+    "description": "A Nature hit slows up to two nearby light enemies for 1/1/2/2 seconds. Cooldown: 12 seconds.",
+    "stats": {
+      "nature_spell_power": 0.02
+    }
+  },
+  "bloodmancer": {
+    "title": "Bloodmancer",
+    "ability": "Blood Debt",
+    "description": "Three Blood hits on the same enemy prime your next Blood hit on it to heal you for 1/2/3/4 HP. Cooldown: 9 seconds.",
+    "stats": {
+      "blood_spell_power": 0.02
+    }
+  },
+  "necromancer": {
+    "title": "Necromancer",
+    "ability": "Funeral Register",
+    "description": "Recent Recruit deaths in a 30 x 30 area grant Armor, Armor Toughness, Attack Damage, Spell Power, and Movement Speed. One corpse grants 3% and twelve grant 50%. Paid levels raise that range to 5-65%, 7-70%, 9-80%, or 12-100%. Fallen Recruits can be raised for a short time.",
+    "stats": {
+      "abyssal_spell_power": 0.02
+    }
+  },
+  "abyss_warlock": {
+    "title": "Abyss Warlock",
+    "ability": "Abyssal Toll",
+    "description": "Damaging enemies branded by Hunger Sigil stores power for the closing glyph burst.",
+    "stats": {
+      "abyssal_spell_power": 0.03
+    }
+  },
+  "voidcaller": {
+    "title": "Voidcaller",
+    "ability": "Gravity Seal",
+    "description": "An Ender, Abyssal, or Eldritch hit pulls up to three light enemies within 2/3/3/4 blocks. Your active Rift suppresses the extra pull in its area. Cooldown: 12 seconds.",
+    "stats": {
+      "ender_spell_power": 0.02,
+      "abyssal_spell_power": 0.02,
+      "eldritch_spell_power": 0.02
+    }
+  },
+  "machinist": {
+    "title": "Machinist",
+    "ability": "Repair Charge",
+    "description": "Casting a Technomancy spell grants a 2/3/4/5 HP ward for 5 seconds to a nearby allied Recruit, or to yourself if none is nearby. Cooldown: 12 seconds.",
+    "stats": {
+      "technomancy_spell_power": 0.02
+    }
+  },
+  "arc_artillerist": {
+    "title": "Arc Artillerist",
+    "ability": "Capacitor",
+    "description": "Land three Technomancy hits to charge your next Technomancy hit for 8/12/16/20% bonus damage. Cooldown: 10 seconds.",
+    "stats": {
+      "technomancy_spell_power": 0.02
+    }
+  },
+  "spellblade": {
+    "title": "Spellblade",
+    "ability": "Spell Edge",
+    "description": "Landing a spell primes your next melee hit within 4 seconds for 8/12/16/20% bonus damage. Cooldown: 8 seconds.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "invoker": {
+    "title": "Invoker",
+    "ability": "Rift Echo",
+    "description": "Your Rift's first successful burst hit gains 2/3/4/5 bonus HP. If Rift is unequipped, a direct Evocation spell can deliver that bonus on a 15-second cooldown.",
+    "stats": {
+      "evocation_spell_power": 0.02
+    }
+  },
+  "assassin": {
+    "title": "Assassin",
+    "ability": "Held Breath",
+    "description": "Backstabs deal 35% immediately and store the remainder as Debt, enhanced by 40/55/70/90%. Store up to 8× Attack Damage on each of five targets. Expired Debt deals 60%.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "shadow_shinobi": {
+    "title": "Shadow Shinobi",
+    "ability": "Smoke Exit",
+    "description": "Dashes and swaps leave Smoke Doubles. Backstabs or swaps grant Speed I and a ward. A heavy incoming hit can swap you to a nearby Double and halve its damage.",
+    "stats": {
+      "movement_speed": 0.01
+    }
+  },
+  "blade_dancer": {
+    "title": "Blade Dancer",
+    "ability": "Crosscut",
+    "description": "Alternate melee weapon types to build a three-hit combo. The finisher deals 9/12/15/18% bonus damage. Cooldown: 7 seconds.",
+    "stats": {
+      "attack_speed": 0.02
+    }
+  },
+  "soul_duelist": {
+    "title": "Soul Eater Duelist",
+    "ability": "Soul Harvest",
+    "description": "Earn one soul for each valid PvE kill. Each stored soul grants 0.1 Attack Damage. Spending souls lowers that bonus.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "poisoner": {
+    "title": "Poisoner",
+    "ability": "Contagion",
+    "description": "Melee inflicts Venom for 2/3/4/5 seconds. Poison-immune targets take bonus physical damage. On death, Venom spreads to up to three nearby foes for up to two generations.",
+    "stats": {
+      "movement_speed": 0.01
+    }
+  },
+  "trapmaster": {
+    "title": "Trapmaster",
+    "ability": "Link Network",
+    "description": "Tripwires slow up to three light enemies. Your traps within eight blocks relay triggers in placement order, gaining 20/25/30/40% damage per link, up to 100%.",
+    "stats": {
+      "melee_damage": 0.02
+    }
+  },
+  "creature_archangel": {
+    "title": "Archangel",
+    "ability": "Seraphic Awakening",
+    "description": "+10% physical and magic damage, +25% weapon damage, +35% damage to undead. Take 15% less from undead and 5% more from projectiles.",
+    "stats": {}
+  },
+  "creature_lich": {
+    "title": "Lich",
+    "ability": "Phylactery",
+    "description": "1 HP floor and Lockdown. Nearby deaths grant Soul Orbs. Holy Stun lasts 50% as long. Ultimate temporarily overrides Lockdown.",
+    "stats": {}
+  }
+}

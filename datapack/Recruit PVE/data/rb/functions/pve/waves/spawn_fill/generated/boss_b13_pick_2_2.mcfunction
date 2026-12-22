@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:forsaken ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVEAlexcaves","PVEReferenceNew","PVERare","PVEReferenceBoss"],CustomName:'{"text":"Forsaken Horror","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

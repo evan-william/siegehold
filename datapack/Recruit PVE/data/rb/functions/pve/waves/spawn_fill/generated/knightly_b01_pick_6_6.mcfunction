@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:zombie ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEVanillaWave"],CustomName:'{"text":"Rotten Attacker","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b,CanPickUpLoot:0b}

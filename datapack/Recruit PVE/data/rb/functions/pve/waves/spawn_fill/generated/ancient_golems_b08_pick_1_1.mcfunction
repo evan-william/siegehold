@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:stray ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVESiege","PVEAncientGolem","PVEReferenceNew"],CustomName:'{"text":"Wrought Golem Type I","color":"dark_gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

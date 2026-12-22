@@ -1,0 +1,4 @@
+execute as @p[team=Defender,distance=..7,limit=1] run scoreboard players add @s PVE_EmeraldSpent 9
+execute at @s run summon recruits:bowman ~ ~ ~ {CustomName:'{"text":"Archer","color":"dark_green"}',CustomNameVisible:1b,Team:"Defender",Tags:["PVEDefender","PVEBoughtUnit","PVEArcher"],PersistenceRequired:1b,ArmorItems:[{id:"slavicarmory:rus_gambeson_boots",Count:1b},{},{id:"slavicarmory:rus_gambeson",Count:1b},{id:"slavicarmory:shapka",Count:1b}],HandItems:[{id:"magistuarmory:longbow",Count:1b},{}],Attributes:[{Name:"generic.max_health",Base:27.0d},{Name:"generic.attack_damage",Base:4.0d},{Name:"generic.movement_speed",Base:0.32d},{Name:"generic.knockback_resistance",Base:0.12d},{Name:"generic.follow_range",Base:48.0d}]}
+execute as @e[tag=PVEArcher,sort=nearest,limit=1] at @s run data merge entity @s {Health:27f}
+kill @s

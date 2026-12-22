@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:huntsman ~ ~ ~ {Tags:["PVEEnemy","PVERanged"],CustomName:'{"text":"Huntsman","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

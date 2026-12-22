@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon iceandfire:myrmex_queen ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVERare","PVESiege","PVEIceFire","PVEReferenceNew"],PersistenceRequired:1b}

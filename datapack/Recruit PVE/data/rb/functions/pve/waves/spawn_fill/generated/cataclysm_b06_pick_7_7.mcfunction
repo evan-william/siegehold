@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:urchinkin ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVECataclysmCore","PVEReferenceNew"],CustomName:'{"text":"Urchinkin","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

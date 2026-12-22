@@ -1,0 +1,1 @@
+siegeeventcard force clear_law diplomation

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon specialmobs:giantwitherskeleton ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVERanged","PVEBoss","PVERare"],CustomName:'{"text":"Giant Wither Skeleton","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

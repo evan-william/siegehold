@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon themutantmobsmod:mutant_piglin_brute ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVERare","PVEMutantMore"],CustomName:'{"text":"Mutant Piglin Brute","color":"gold","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}

@@ -1,0 +1,2203 @@
+{
+  "commander.king.hit_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/king/hit_01"
+      }
+    ]
+  },
+  "commander.king.hit_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/king/hit_02"
+      }
+    ]
+  },
+  "commander.king.hit_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/king/hit_03"
+      }
+    ]
+  },
+  "commander.king.phase_one_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/king/phase_one_01"
+      }
+    ]
+  },
+  "commander.king.phase_two_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/king/phase_two_01"
+      }
+    ]
+  },
+  "commander.dragon.barrage_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dragon/barrage_start_01"
+      }
+    ]
+  },
+  "commander.dragon.buff_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dragon/buff_01"
+      }
+    ]
+  },
+  "commander.dragon.spawn_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dragon/spawn_01"
+      }
+    ]
+  },
+  "commander.dragon.ultimate_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dragon/ultimate_01"
+      }
+    ]
+  },
+  "commander.dynasty.dash_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/dash_01"
+      }
+    ]
+  },
+  "commander.dynasty.dash_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/dash_02"
+      }
+    ]
+  },
+  "commander.dynasty.dash_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/dash_03"
+      }
+    ]
+  },
+  "commander.dynasty.lightning_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/lightning_start_01"
+      }
+    ]
+  },
+  "commander.dynasty.lightning_start_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/lightning_start_02"
+      }
+    ]
+  },
+  "commander.dynasty.lightning_start_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/lightning_start_03"
+      }
+    ]
+  },
+  "commander.dynasty.spawn_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/spawn_01"
+      }
+    ]
+  },
+  "commander.dynasty.ultimate_charge_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/ultimate_charge_01"
+      }
+    ]
+  },
+  "commander.dynasty.ultimate_slash_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/ultimate_slash_01"
+      }
+    ]
+  },
+  "commander.dynasty.ultimate_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/dynasty/ultimate_start_01"
+      }
+    ]
+  },
+  "commander.hexbound.coral_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/hexbound/coral_start_01"
+      }
+    ]
+  },
+  "commander.hexbound.mind_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/hexbound/mind_start_01"
+      }
+    ]
+  },
+  "commander.hexbound.phantom_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/hexbound/phantom_start_01"
+      }
+    ]
+  },
+  "commander.hexbound.scatter_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/hexbound/scatter_start_01"
+      }
+    ]
+  },
+  "commander.hexbound.spawn_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/hexbound/spawn_01"
+      }
+    ]
+  },
+  "commander.hexbound.spear_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/hexbound/spear_start_01"
+      }
+    ]
+  },
+  "commander.hexbound.volley_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/hexbound/volley_01"
+      }
+    ]
+  },
+  "commander.hexbound.weakness_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/hexbound/weakness_01"
+      }
+    ]
+  },
+  "commander.pirate.backup_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/backup_01"
+      }
+    ]
+  },
+  "commander.pirate.backup_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/backup_02"
+      }
+    ]
+  },
+  "commander.pirate.backup_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/backup_03"
+      }
+    ]
+  },
+  "commander.pirate.cannon_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/cannon_start_01"
+      }
+    ]
+  },
+  "commander.pirate.cannon_start_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/cannon_start_02"
+      }
+    ]
+  },
+  "commander.pirate.cannon_start_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/cannon_start_03"
+      }
+    ]
+  },
+  "commander.pirate.spawn_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/spawn_01"
+      }
+    ]
+  },
+  "commander.pirate.ultimate_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/ultimate_start_01"
+      }
+    ]
+  },
+  "commander.pirate.ultimate_start_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/ultimate_start_02"
+      }
+    ]
+  },
+  "commander.pirate.ultimate_start_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/pirate/ultimate_start_03"
+      }
+    ]
+  },
+  "commander.warbrand.backup_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/backup_01"
+      }
+    ]
+  },
+  "commander.warbrand.backup_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/backup_02"
+      }
+    ]
+  },
+  "commander.warbrand.backup_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/backup_03"
+      }
+    ]
+  },
+  "commander.warbrand.barrage_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/barrage_start_01"
+      }
+    ]
+  },
+  "commander.warbrand.barrage_start_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/barrage_start_02"
+      }
+    ]
+  },
+  "commander.warbrand.barrage_start_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/barrage_start_03"
+      }
+    ]
+  },
+  "commander.warbrand.spawn_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/spawn_01"
+      }
+    ]
+  },
+  "commander.warbrand.ultimate_start_01": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/ultimate_start_01"
+      }
+    ]
+  },
+  "commander.warbrand.ultimate_start_02": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/ultimate_start_02"
+      }
+    ]
+  },
+  "commander.warbrand.ultimate_start_03": {
+    "sounds": [
+      {
+        "name": "recruitvoice:commander/warbrand/ultimate_start_03"
+      }
+    ]
+  },
+  "bark.defender.melee": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/melee_1"
+      },
+      {
+        "name": "recruitvoice:bark/defender/melee_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.melee"
+  },
+  "bark.defender.melee.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/melee_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.melee"
+  },
+  "bark.defender.melee.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/melee_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.melee"
+  },
+  "bark.defender.melee.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/melee_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.melee"
+  },
+  "bark.defender.melee.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/melee_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.melee"
+  },
+  "bark.defender.ranged": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/ranged_1"
+      },
+      {
+        "name": "recruitvoice:bark/defender/ranged_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.ranged"
+  },
+  "bark.defender.ranged.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/ranged_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.ranged"
+  },
+  "bark.defender.ranged.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/ranged_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.ranged"
+  },
+  "bark.defender.ranged.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/ranged_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.ranged"
+  },
+  "bark.defender.ranged.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/ranged_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.ranged"
+  },
+  "bark.defender.cast": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/cast_1"
+      },
+      {
+        "name": "recruitvoice:bark/defender/cast_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.cast"
+  },
+  "bark.defender.cast.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/cast_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.cast"
+  },
+  "bark.defender.cast.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/cast_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.cast"
+  },
+  "bark.defender.cast.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/cast_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.cast"
+  },
+  "bark.defender.cast.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/cast_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.cast"
+  },
+  "bark.defender.heal": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/heal_1"
+      },
+      {
+        "name": "recruitvoice:bark/defender/heal_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.heal"
+  },
+  "bark.defender.heal.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/heal_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.heal"
+  },
+  "bark.defender.heal.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/heal_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.heal"
+  },
+  "bark.defender.heal.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/heal_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.heal"
+  },
+  "bark.defender.heal.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/heal_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.heal"
+  },
+  "bark.attacker.melee": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/melee_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/melee_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.melee"
+  },
+  "bark.attacker.melee.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/melee_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.melee"
+  },
+  "bark.attacker.melee.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/melee_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.melee"
+  },
+  "bark.attacker.melee.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/melee_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.melee"
+  },
+  "bark.attacker.melee.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/melee_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.melee"
+  },
+  "bark.attacker.ranged": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/ranged_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/ranged_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.ranged"
+  },
+  "bark.attacker.ranged.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/ranged_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.ranged"
+  },
+  "bark.attacker.ranged.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/ranged_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.ranged"
+  },
+  "bark.attacker.ranged.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/ranged_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.ranged"
+  },
+  "bark.attacker.ranged.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/ranged_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.ranged"
+  },
+  "bark.attacker.cast": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/cast_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/cast_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.cast"
+  },
+  "bark.attacker.cast.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/cast_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.cast"
+  },
+  "bark.attacker.cast.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/cast_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.cast"
+  },
+  "bark.attacker.cast.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/cast_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.cast"
+  },
+  "bark.attacker.cast.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/cast_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.cast"
+  },
+  "bark.attacker.heal": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/heal_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/heal_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.heal"
+  },
+  "bark.attacker.heal.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/heal_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.heal"
+  },
+  "bark.attacker.heal.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/heal_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.heal"
+  },
+  "bark.attacker.heal.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/heal_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.heal"
+  },
+  "bark.attacker.heal.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/heal_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.heal"
+  },
+  "bark.defender.idle.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/idle_1_1"
+      },
+      {
+        "name": "recruitvoice:bark/defender/idle_1_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.idle"
+  },
+  "bark.defender.idle.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/idle_2_1"
+      },
+      {
+        "name": "recruitvoice:bark/defender/idle_2_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.idle"
+  },
+  "bark.defender.idle.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/idle_3_1"
+      },
+      {
+        "name": "recruitvoice:bark/defender/idle_3_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.idle"
+  },
+  "bark.defender.idle.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/defender/idle_4_1"
+      },
+      {
+        "name": "recruitvoice:bark/defender/idle_4_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.defender.idle"
+  },
+  "bark.attacker.idle.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/idle_1_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/idle_1_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.idle"
+  },
+  "bark.attacker.idle.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/idle_2_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/idle_2_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.idle"
+  },
+  "bark.attacker.idle.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/idle_3_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/idle_3_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.idle"
+  },
+  "bark.attacker.idle.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:bark/attacker/idle_4_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/idle_4_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.bark.attacker.idle"
+  },
+  "raid.melee.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/melee_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/melee_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.melee"
+  },
+  "raid.melee.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/melee_2"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/melee_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.melee"
+  },
+  "raid.melee.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/melee_3"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/melee_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.melee"
+  },
+  "raid.melee.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/melee_4"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/melee_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.melee"
+  },
+  "raid.ranged.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/ranged_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/ranged_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.ranged"
+  },
+  "raid.ranged.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/ranged_2"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/ranged_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.ranged"
+  },
+  "raid.ranged.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/ranged_3"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/ranged_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.ranged"
+  },
+  "raid.ranged.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/ranged_4"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/ranged_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.ranged"
+  },
+  "raid.cast.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/cast_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/cast_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.cast"
+  },
+  "raid.cast.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/cast_2"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/cast_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.cast"
+  },
+  "raid.cast.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/cast_3"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/cast_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.cast"
+  },
+  "raid.cast.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/cast_4"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/cast_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.cast"
+  },
+  "raid.heal.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/heal_1"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/heal_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.heal"
+  },
+  "raid.heal.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/heal_2"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/heal_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.heal"
+  },
+  "raid.heal.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/heal_3"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/heal_female_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.heal"
+  },
+  "raid.heal.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/heal_4"
+      },
+      {
+        "name": "recruitvoice:bark/attacker/heal_female_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.heal"
+  },
+  "raid.charge.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/charge_1"
+      },
+      {
+        "name": "recruitvoice:raid/rally_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.charge"
+  },
+  "raid.charge.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/charge_2"
+      },
+      {
+        "name": "recruitvoice:raid/rally_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.charge"
+  },
+  "raid.charge.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/charge_3"
+      },
+      {
+        "name": "recruitvoice:raid/rally_3"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.charge"
+  },
+  "raid.charge.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/charge_4"
+      },
+      {
+        "name": "recruitvoice:raid/rally_4"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.charge"
+  },
+  "raid.rally.actor_1": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/rally_1"
+      },
+      {
+        "name": "recruitvoice:raid/charge_1"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.rally"
+  },
+  "raid.rally.actor_2": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/rally_2"
+      },
+      {
+        "name": "recruitvoice:raid/charge_2"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.rally"
+  },
+  "raid.rally.actor_3": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/rally_3"
+      },
+      {
+        "name": "recruitvoice:raid/charge_3"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.rally"
+  },
+  "raid.rally.actor_4": {
+    "sounds": [
+      {
+        "name": "recruitvoice:raid/rally_4"
+      },
+      {
+        "name": "recruitvoice:raid/charge_4"
+      }
+    ],
+    "subtitle": "subtitles.recruitvoice.raid.rally"
+  },
+  "faction.defender.idle.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/idle/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/idle/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/idle/1_3"
+      }
+    ]
+  },
+  "faction.defender.melee.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/melee/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/melee/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/melee/1_3"
+      }
+    ]
+  },
+  "faction.defender.ranged.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/ranged/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/ranged/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/ranged/1_3"
+      }
+    ]
+  },
+  "faction.defender.cast.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/cast/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/cast/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/cast/1_3"
+      }
+    ]
+  },
+  "faction.defender.heal.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/heal/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/heal/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/heal/1_3"
+      }
+    ]
+  },
+  "faction.defender.charge.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/charge/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/charge/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/charge/1_3"
+      }
+    ]
+  },
+  "faction.defender.rally.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/rally/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/rally/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/rally/1_3"
+      }
+    ]
+  },
+  "faction.defender.idle.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/idle/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/idle/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/idle/2_3"
+      }
+    ]
+  },
+  "faction.defender.melee.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/melee/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/melee/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/melee/2_3"
+      }
+    ]
+  },
+  "faction.defender.ranged.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/ranged/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/ranged/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/ranged/2_3"
+      }
+    ]
+  },
+  "faction.defender.cast.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/cast/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/cast/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/cast/2_3"
+      }
+    ]
+  },
+  "faction.defender.heal.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/heal/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/heal/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/heal/2_3"
+      }
+    ]
+  },
+  "faction.defender.charge.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/charge/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/charge/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/charge/2_3"
+      }
+    ]
+  },
+  "faction.defender.rally.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.defender.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/defender/rally/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/defender/rally/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/defender/rally/2_3"
+      }
+    ]
+  },
+  "faction.warbrand.idle.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/idle/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/idle/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/idle/1_3"
+      }
+    ]
+  },
+  "faction.warbrand.melee.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/melee/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/melee/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/melee/1_3"
+      }
+    ]
+  },
+  "faction.warbrand.ranged.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/ranged/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/ranged/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/ranged/1_3"
+      }
+    ]
+  },
+  "faction.warbrand.cast.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/cast/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/cast/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/cast/1_3"
+      }
+    ]
+  },
+  "faction.warbrand.heal.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/heal/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/heal/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/heal/1_3"
+      }
+    ]
+  },
+  "faction.warbrand.charge.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/charge/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/charge/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/charge/1_3"
+      }
+    ]
+  },
+  "faction.warbrand.rally.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/rally/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/rally/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/rally/1_3"
+      }
+    ]
+  },
+  "faction.warbrand.idle.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/idle/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/idle/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/idle/2_3"
+      }
+    ]
+  },
+  "faction.warbrand.melee.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/melee/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/melee/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/melee/2_3"
+      }
+    ]
+  },
+  "faction.warbrand.ranged.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/ranged/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/ranged/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/ranged/2_3"
+      }
+    ]
+  },
+  "faction.warbrand.cast.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/cast/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/cast/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/cast/2_3"
+      }
+    ]
+  },
+  "faction.warbrand.heal.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/heal/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/heal/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/heal/2_3"
+      }
+    ]
+  },
+  "faction.warbrand.charge.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/charge/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/charge/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/charge/2_3"
+      }
+    ]
+  },
+  "faction.warbrand.rally.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.warbrand.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/warbrand/rally/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/rally/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/warbrand/rally/2_3"
+      }
+    ]
+  },
+  "faction.dynasty.idle.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/idle/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/idle/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/idle/1_3"
+      }
+    ]
+  },
+  "faction.dynasty.melee.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/melee/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/melee/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/melee/1_3"
+      }
+    ]
+  },
+  "faction.dynasty.ranged.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/ranged/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/ranged/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/ranged/1_3"
+      }
+    ]
+  },
+  "faction.dynasty.cast.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/cast/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/cast/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/cast/1_3"
+      }
+    ]
+  },
+  "faction.dynasty.heal.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/heal/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/heal/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/heal/1_3"
+      }
+    ]
+  },
+  "faction.dynasty.charge.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/charge/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/charge/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/charge/1_3"
+      }
+    ]
+  },
+  "faction.dynasty.rally.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/rally/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/rally/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/rally/1_3"
+      }
+    ]
+  },
+  "faction.dynasty.idle.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/idle/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/idle/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/idle/2_3"
+      }
+    ]
+  },
+  "faction.dynasty.melee.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/melee/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/melee/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/melee/2_3"
+      }
+    ]
+  },
+  "faction.dynasty.ranged.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/ranged/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/ranged/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/ranged/2_3"
+      }
+    ]
+  },
+  "faction.dynasty.cast.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/cast/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/cast/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/cast/2_3"
+      }
+    ]
+  },
+  "faction.dynasty.heal.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/heal/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/heal/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/heal/2_3"
+      }
+    ]
+  },
+  "faction.dynasty.charge.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/charge/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/charge/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/charge/2_3"
+      }
+    ]
+  },
+  "faction.dynasty.rally.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dynasty.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dynasty/rally/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/rally/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dynasty/rally/2_3"
+      }
+    ]
+  },
+  "faction.pirate.idle.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/idle/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/idle/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/idle/1_3"
+      }
+    ]
+  },
+  "faction.pirate.melee.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/melee/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/melee/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/melee/1_3"
+      }
+    ]
+  },
+  "faction.pirate.ranged.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/ranged/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/ranged/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/ranged/1_3"
+      }
+    ]
+  },
+  "faction.pirate.cast.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/cast/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/cast/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/cast/1_3"
+      }
+    ]
+  },
+  "faction.pirate.heal.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/heal/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/heal/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/heal/1_3"
+      }
+    ]
+  },
+  "faction.pirate.charge.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/charge/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/charge/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/charge/1_3"
+      }
+    ]
+  },
+  "faction.pirate.rally.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/rally/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/rally/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/rally/1_3"
+      }
+    ]
+  },
+  "faction.pirate.idle.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/idle/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/idle/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/idle/2_3"
+      }
+    ]
+  },
+  "faction.pirate.melee.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/melee/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/melee/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/melee/2_3"
+      }
+    ]
+  },
+  "faction.pirate.ranged.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/ranged/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/ranged/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/ranged/2_3"
+      }
+    ]
+  },
+  "faction.pirate.cast.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/cast/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/cast/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/cast/2_3"
+      }
+    ]
+  },
+  "faction.pirate.heal.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/heal/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/heal/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/heal/2_3"
+      }
+    ]
+  },
+  "faction.pirate.charge.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/charge/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/charge/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/charge/2_3"
+      }
+    ]
+  },
+  "faction.pirate.rally.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.pirate.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/pirate/rally/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/rally/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/pirate/rally/2_3"
+      }
+    ]
+  },
+  "faction.dragon.idle.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/idle/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/idle/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/idle/1_3"
+      }
+    ]
+  },
+  "faction.dragon.melee.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/melee/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/melee/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/melee/1_3"
+      }
+    ]
+  },
+  "faction.dragon.ranged.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/ranged/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/ranged/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/ranged/1_3"
+      }
+    ]
+  },
+  "faction.dragon.cast.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/cast/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/cast/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/cast/1_3"
+      }
+    ]
+  },
+  "faction.dragon.heal.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/heal/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/heal/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/heal/1_3"
+      }
+    ]
+  },
+  "faction.dragon.charge.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/charge/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/charge/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/charge/1_3"
+      }
+    ]
+  },
+  "faction.dragon.rally.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/rally/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/rally/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/rally/1_3"
+      }
+    ]
+  },
+  "faction.dragon.idle.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/idle/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/idle/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/idle/2_3"
+      }
+    ]
+  },
+  "faction.dragon.melee.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/melee/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/melee/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/melee/2_3"
+      }
+    ]
+  },
+  "faction.dragon.ranged.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/ranged/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/ranged/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/ranged/2_3"
+      }
+    ]
+  },
+  "faction.dragon.cast.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/cast/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/cast/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/cast/2_3"
+      }
+    ]
+  },
+  "faction.dragon.heal.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/heal/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/heal/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/heal/2_3"
+      }
+    ]
+  },
+  "faction.dragon.charge.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/charge/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/charge/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/charge/2_3"
+      }
+    ]
+  },
+  "faction.dragon.rally.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.dragon.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/dragon/rally/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/rally/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/dragon/rally/2_3"
+      }
+    ]
+  },
+  "faction.hexbound.idle.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/idle/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/idle/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/idle/1_3"
+      }
+    ]
+  },
+  "faction.hexbound.melee.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/melee/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/melee/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/melee/1_3"
+      }
+    ]
+  },
+  "faction.hexbound.ranged.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/ranged/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/ranged/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/ranged/1_3"
+      }
+    ]
+  },
+  "faction.hexbound.cast.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/cast/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/cast/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/cast/1_3"
+      }
+    ]
+  },
+  "faction.hexbound.heal.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/heal/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/heal/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/heal/1_3"
+      }
+    ]
+  },
+  "faction.hexbound.charge.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/charge/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/charge/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/charge/1_3"
+      }
+    ]
+  },
+  "faction.hexbound.rally.actor_1": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/rally/1_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/rally/1_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/rally/1_3"
+      }
+    ]
+  },
+  "faction.hexbound.idle.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.idle",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/idle/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/idle/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/idle/2_3"
+      }
+    ]
+  },
+  "faction.hexbound.melee.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.melee",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/melee/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/melee/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/melee/2_3"
+      }
+    ]
+  },
+  "faction.hexbound.ranged.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.ranged",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/ranged/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/ranged/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/ranged/2_3"
+      }
+    ]
+  },
+  "faction.hexbound.cast.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.cast",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/cast/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/cast/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/cast/2_3"
+      }
+    ]
+  },
+  "faction.hexbound.heal.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.heal",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/heal/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/heal/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/heal/2_3"
+      }
+    ]
+  },
+  "faction.hexbound.charge.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.charge",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/charge/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/charge/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/charge/2_3"
+      }
+    ]
+  },
+  "faction.hexbound.rally.actor_2": {
+    "subtitle": "subtitles.recruitvoice.faction.hexbound.rally",
+    "sounds": [
+      {
+        "name": "recruitvoice:faction/hexbound/rally/2_1"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/rally/2_2"
+      },
+      {
+        "name": "recruitvoice:faction/hexbound/rally/2_3"
+      }
+    ]
+  }
+}

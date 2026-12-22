@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:the_moonflower ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEUndeadRevamped"],CustomName:'{"text":"The Moonflower","color":"light_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

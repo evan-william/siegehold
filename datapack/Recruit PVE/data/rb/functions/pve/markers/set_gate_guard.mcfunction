@@ -1,0 +1,5 @@
+summon recruits:recruit_shieldman ~ ~ ~ {CustomName:'{"text":"Gate Guard","color":"dark_aqua","bold":true}',CustomNameVisible:1b,Team:"Defender",Tags:["PVEDefender","PVEBoughtUnit","PVEGateGuard"],PersistenceRequired:1b,ArmorItems:[{id:"darkagesarmory:common_hauberk_boots",Count:1b},{id:"magistuarmoryaddon:dark_knight_leggings",Count:1b},{id:"darkagesarmory:common_hauberk",Count:1b},{id:"darkagesarmory:leiden_bandhelmet",Count:1b}],HandItems:[{id:"magistuarmoryaddon:steel_swiss_halberd",Count:1b},{id:"magistuarmory:iron_pavese",Count:1b}],Attributes:[{Name:"generic.max_health",Base:46.0d},{Name:"generic.attack_damage",Base:6.0d},{Name:"generic.movement_speed",Base:0.29d},{Name:"generic.knockback_resistance",Base:0.35d},{Name:"generic.follow_range",Base:42.0d}]}
+data merge entity @e[tag=PVEGateGuard,sort=nearest,limit=1] {Health:46f}
+tellraw @a [{"text":"[Setup] ","color":"gold","bold":true},{"text":"Gate Guard deployed.","color":"dark_aqua"}]
+playsound minecraft:item.armor.equip_iron master @a[distance=..32] ~ ~ ~ 1.5 0.8
+kill @s

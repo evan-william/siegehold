@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon traveloptics:summoned_kobolediator ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVETraveloptics","PVEReferenceNew"],CustomName:'{"text":"TO Kobolediator","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:gum_worm ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVEAlexcaves","PVEReferenceNew","PVERare","PVEReferenceBoss"],CustomName:'{"text":"Gum Worm Queen","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

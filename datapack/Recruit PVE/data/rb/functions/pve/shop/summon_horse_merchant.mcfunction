@@ -1,0 +1,6 @@
+execute at @s align xz positioned ~0.5 ~ ~0.5 run summon villager ~ ~ ~ {Tags:["PVEShopNPC","PVEHorseMerchant"],CustomName:'{"text":"Horse Merchant","color":"blue","bold":true}',CustomNameVisible:1b,NoAI:1b,Silent:1b,Invulnerable:1b,VillagerData:{level:5,profession:"minecraft:leatherworker",type:"minecraft:plains"},Offers:{Recipes:[{buy:{id:"minecraft:emerald",Count:3b},sell:{id:"minecraft:hay_block",Count:4b},rewardExp:0b,maxUses:9999999},{buy:{id:"minecraft:emerald",Count:18b},sell:{id:"minecraft:saddle",Count:1b},rewardExp:0b,maxUses:9999999},{buy:{id:"minecraft:emerald",Count:38b},sell:{id:"minecraft:horse_spawn_egg",Count:1b},rewardExp:0b,maxUses:9999999},{buy:{id:"minecraft:emerald",Count:6b},sell:{id:"minecraft:leather_horse_armor",Count:1b},rewardExp:0b,maxUses:9999999},{buy:{id:"minecraft:emerald",Count:15b},sell:{id:"minecraft:iron_horse_armor",Count:1b},rewardExp:0b,maxUses:9999999},{buy:{id:"minecraft:emerald",Count:26b},sell:{id:"minecraft:golden_horse_armor",Count:1b},rewardExp:0b,maxUses:9999999},{buy:{id:"minecraft:emerald",Count:42b},sell:{id:"minecraft:diamond_horse_armor",Count:1b},rewardExp:0b,maxUses:9999999}]}}
+execute at @s align xz positioned ~0.5 ~ ~0.5 rotated as @s run tp @e[tag=PVEShopNPC,distance=..2,limit=1] ~ ~ ~ ~ 0
+tag @e[tag=PVEShopNPC] remove PVEShopNPC
+kill @s
+
+kill @s

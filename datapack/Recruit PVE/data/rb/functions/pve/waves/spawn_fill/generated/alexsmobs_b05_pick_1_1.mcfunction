@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexsmobs:tarantula_hawk ~ ~6 ~ {Tags:["PVEEnemy","PVEFlying","PVEAlexmobs","PVEReferenceNew"],CustomName:'{"text":"Tarantula Hawk","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

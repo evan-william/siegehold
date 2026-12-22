@@ -1,0 +1,7 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:lord_pumpkinhead ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVELord"],PersistenceRequired:1b,CustomName:'{"text":"Walking Pumpkin Lord","color":"gold","bold":true}',CustomNameVisible:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:lord_pumpkinhead_withouta_horse ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVELord"],PersistenceRequired:1b,CustomName:'{"text":"Foot Lord","color":"dark_gold","bold":true}',CustomNameVisible:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:lord_the_headless ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVELord"],PersistenceRequired:1b,CustomName:'{"text":"Headless Lord","color":"dark_red","bold":true}',CustomNameVisible:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:riding_lords_felsteed ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVELord"],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:lords_felsteed ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss"],PersistenceRequired:1b}
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon born_in_chaos_v1:sir_the_headless ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVELord"],PersistenceRequired:1b}
+playsound minecraft:entity.wither.spawn master @a ~ ~ ~ 10000 0.8

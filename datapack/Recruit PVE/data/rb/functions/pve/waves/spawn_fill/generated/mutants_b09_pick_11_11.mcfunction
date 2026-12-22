@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon themutantmobsmod:mutantstray ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEMutantMore"],CustomName:'{"text":"Mutant Stray","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

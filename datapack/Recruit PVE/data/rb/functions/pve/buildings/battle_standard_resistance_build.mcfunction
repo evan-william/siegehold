@@ -1,0 +1,10 @@
+setblock ~ ~ ~ minecraft:chiseled_stone_bricks
+setblock ~ ~1 ~ minecraft:oak_fence
+setblock ~ ~2 ~ minecraft:oak_fence
+setblock ~ ~3 ~ minecraft:blue_banner
+setblock ~1 ~ ~ minecraft:blue_carpet
+setblock ~-1 ~ ~ minecraft:blue_carpet
+setblock ~ ~ ~1 minecraft:blue_carpet
+setblock ~ ~ ~-1 minecraft:blue_carpet
+setblock ~1 ~1 ~ minecraft:lantern
+setblock ~-1 ~1 ~ minecraft:lantern

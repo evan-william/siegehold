@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon specialmobs:cinderblaze ~ ~5 ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVEFlying"],CustomName:'{"text":"Cinder","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

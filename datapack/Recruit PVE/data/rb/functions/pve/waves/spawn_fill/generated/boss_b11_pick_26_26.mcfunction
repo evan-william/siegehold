@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon mutantmonsters:mutant_enderman ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEMutant"],CustomName:'{"text":"Mutant Enderman","color":"dark_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

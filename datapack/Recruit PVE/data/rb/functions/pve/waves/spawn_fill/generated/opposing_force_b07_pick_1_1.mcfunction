@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:pillager ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEOpposingForce","PVEReferenceNew"],CustomName:'{"text":"Dicer","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

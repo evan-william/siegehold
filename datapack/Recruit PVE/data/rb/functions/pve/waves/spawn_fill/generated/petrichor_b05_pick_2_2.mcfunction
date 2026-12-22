@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon minecraft:vex ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEPetrichor","PVEReferenceNew"],CustomName:'{"text":"Shade","color":"dark_gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

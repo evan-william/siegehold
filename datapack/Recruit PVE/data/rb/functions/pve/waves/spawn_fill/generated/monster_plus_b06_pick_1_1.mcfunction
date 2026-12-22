@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:crystal_zombie ~ ~ ~ {Tags:["PVEEnemy","PVESiege"],CustomName:'{"text":"Crystalian","color":"light_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

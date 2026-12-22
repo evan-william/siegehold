@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:the_harbinger ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVECataclysmCore","PVEReferenceNew","PVERare","PVEReferenceBoss"],CustomName:'{"text":"The Harbinger","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:ignited_berserker ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVECataclysmCore","PVEReferenceNew"],CustomName:'{"text":"Ignited Berserker","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

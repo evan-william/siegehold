@@ -1,0 +1,4 @@
+execute as @p[team=Defender,distance=..7,limit=1] run scoreboard players add @s PVE_EmeraldSpent 38
+execute at @s run summon recruits:recruit_shieldman ~ ~ ~ {CustomName:'{"text":"Captain","color":"gold","bold":true}',CustomNameVisible:1b,Team:"Defender",Tags:["PVEDefender","PVEBoughtUnit","PVECaptain"],PersistenceRequired:1b,ArmorItems:[{id:"magistuarmory:steel_boots",Count:1b},{id:"magistuarmory:steel_leggings",Count:1b},{id:"magistuarmory:brigandine_chestplate",Count:1b},{id:"minecraft:blue_banner",Count:1b}],HandItems:[{id:"minecraft:diamond_sword",Count:1b},{id:"minecraft:shield",Count:1b}],Attributes:[{Name:"generic.max_health",Base:55.0d},{Name:"generic.attack_damage",Base:8.0d},{Name:"generic.follow_range",Base:60.0d}]}
+execute as @e[tag=PVECaptain,sort=nearest,limit=1] at @s run data merge entity @s {Health:55f}
+kill @s

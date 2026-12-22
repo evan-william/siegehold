@@ -1,0 +1,9 @@
+{
+  "ui.open": { "sounds": ["attributeskilltreeview:ui/open"] },
+  "ui.select": { "sounds": ["attributeskilltreeview:ui/select"] },
+  "ui.confirm": { "sounds": ["attributeskilltreeview:ui/confirm"] },
+  "ui.error": { "sounds": ["attributeskilltreeview:ui/error"] },
+  "ui.scroll": { "sounds": ["attributeskilltreeview:ui/scroll"] },
+  "ui.close": { "sounds": ["attributeskilltreeview:ui/close"] },
+  "ui.special": { "sounds": ["attributeskilltreeview:ui/special"] }
+}

@@ -1,0 +1,9 @@
+{
+  "ui.open": { "sounds": ["classprogression:ui/open"] },
+  "ui.select": { "sounds": ["classprogression:ui/select"] },
+  "ui.confirm": { "sounds": ["classprogression:ui/confirm"] },
+  "ui.error": { "sounds": ["classprogression:ui/error"] },
+  "ui.scroll": { "sounds": ["classprogression:ui/scroll"] },
+  "ui.close": { "sounds": ["classprogression:ui/close"] },
+  "ui.special": { "sounds": ["classprogression:ui/special"] }
+}

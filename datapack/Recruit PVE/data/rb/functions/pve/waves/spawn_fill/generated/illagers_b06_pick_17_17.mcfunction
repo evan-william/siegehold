@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon illagerrevolutionmod:illager_beast_tamer ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEIllagerRevolution","PVERanged"],CustomName:'{"text":"Illager Beast Tamer","color":"yellow"}',CustomNameVisible:0b,PersistenceRequired:1b}

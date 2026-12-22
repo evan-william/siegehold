@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon iceandfire:ice_dragon ~ ~ ~ {Tags:["PVEFreshDragon","PVEEnemy","PVESiege","PVEBoss"],PersistenceRequired:1b,AgeTicks:1200000}

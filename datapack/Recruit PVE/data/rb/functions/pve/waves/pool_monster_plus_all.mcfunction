@@ -1,0 +1,15 @@
+scoreboard players set #MonsterPlusPick RNG 1
+execute if predicate rb:chance_50 run scoreboard players add #MonsterPlusPick RNG 1
+execute if predicate rb:chance_50 run scoreboard players add #MonsterPlusPick RNG 2
+execute if predicate rb:chance_50 run scoreboard players add #MonsterPlusPick RNG 4
+execute if predicate rb:chance_50 run scoreboard players add #MonsterPlusPick RNG 8
+execute if score #MonsterPlusPick RNG matches 10.. run function rb:pve/waves/pool_monster_plus_all
+execute if score #MonsterPlusPick RNG matches 1 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:glow_skeleton ~ ~ ~ {Tags:["PVEEnemy","PVERanged"],CustomName:'{"text":"Glow Skeleton","color":"yellow"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute if score #MonsterPlusPick RNG matches 2 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:swamp_zombie ~ ~ ~ {Tags:["PVEEnemy","PVEMelee"],CustomName:'{"text":"Swamp Monster","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute if score #MonsterPlusPick RNG matches 3 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:spectral_skeleton ~ ~ ~ {Tags:["PVEEnemy","PVERanged"],CustomName:'{"text":"Spectral Minion","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute if score #MonsterPlusPick RNG matches 4 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:overgrown_skeleton ~ ~ ~ {Tags:["PVEEnemy","PVERanged"],CustomName:'{"text":"Overgrown Skeleton","color":"green"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute if score #MonsterPlusPick RNG matches 5 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:crystal_zombie ~ ~ ~ {Tags:["PVEEnemy","PVESiege"],CustomName:'{"text":"Crystalian","color":"light_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute if score #MonsterPlusPick RNG matches 6 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:opalescent_eye ~ ~5 ~ {Tags:["PVEEnemy","PVERanged","PVEFlying"],CustomName:'{"text":"Opalescent Eye","color":"light_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute if score #MonsterPlusPick RNG matches 7 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:abyssologer ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVESiege"],CustomName:'{"text":"Abyssologer","color":"dark_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute if score #Wave PVE matches 31.. if score #MonsterPlusPick RNG matches 8 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:lava_squid ~ ~ ~ {Tags:["PVEEnemy","PVERanged"],CustomName:'{"text":"Lava Squid","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}
+execute if score #Wave PVE matches 31.. if score #MonsterPlusPick RNG matches 9 at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:mother_lava_squid ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss"],CustomName:'{"text":"Mother Lava Squid","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

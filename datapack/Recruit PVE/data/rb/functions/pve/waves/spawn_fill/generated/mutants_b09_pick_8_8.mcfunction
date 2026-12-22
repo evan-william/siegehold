@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon themutantmobsmod:mutant_zombified_piglin ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEMutantMore"],CustomName:'{"text":"Mutant Zombified Piglin","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

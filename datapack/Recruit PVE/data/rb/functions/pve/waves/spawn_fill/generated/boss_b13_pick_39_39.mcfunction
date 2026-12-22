@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon slayersbeasts:ant_queen ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESlayerBeasts","PVEMelee","PVEBoss","PVERare"],CustomName:'{"text":"Queen Ant","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

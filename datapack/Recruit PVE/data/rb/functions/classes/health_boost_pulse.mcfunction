@@ -1,0 +1,11 @@
+effect give @e[tag=BeastWolf] minecraft:health_boost 310 4 true
+effect give @a[tag=Classguardian] minecraft:health_boost 310 2 true
+effect give @a[tag=Classarchevokerguard] minecraft:health_boost 310 1 true
+effect give @a[tag=Classcrystalsentinel] minecraft:health_boost 310 2 true
+effect give @a[tag=Classdarkmetaljuggernaut] minecraft:health_boost 310 3 true
+effect give @a[tag=Classgorgonwarden] minecraft:health_boost 310 2 true
+effect give @a[tag=Classtideguardian] minecraft:health_boost 310 2 true
+effect give @a[tag=Classvoidsentinel] minecraft:health_boost 310 2 true
+effect give @a[tag=Classstormaegis] minecraft:health_boost 310 2 true
+effect give @a[tag=ClassCyberpunkHarbinger] minecraft:health_boost 310 7 true
+effect give @a[tag=ClassMagispellerLegacySage] minecraft:health_boost 310 1 true

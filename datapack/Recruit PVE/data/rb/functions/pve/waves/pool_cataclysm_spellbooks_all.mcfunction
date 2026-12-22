@@ -1,0 +1,3 @@
+function rb:pve/waves/pool_cataclysm_spellbooks_common
+function rb:pve/waves/pool_cataclysm_spellbooks_heavy
+function rb:pve/waves/pool_cataclysm_spellbooks_rare

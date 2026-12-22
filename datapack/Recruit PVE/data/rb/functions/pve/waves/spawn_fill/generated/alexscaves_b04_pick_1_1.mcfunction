@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:vesper ~ ~6 ~ {Tags:["PVEEnemy","PVEFlying","PVEAlexcaves","PVEReferenceNew"],CustomName:'{"text":"Vesper","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon specialmobs:gatlingskeleton ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVERanged"],CustomName:'{"text":"Gatling Skeleton","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

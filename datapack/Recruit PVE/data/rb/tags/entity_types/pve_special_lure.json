@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:blaze",
+    "minecraft:enderman",
+    "specialmobs:armoredblaze",
+    "specialmobs:blaze",
+    "specialmobs:cinderblaze",
+    "specialmobs:emberblaze",
+    "specialmobs:joltblaze",
+    "specialmobs:conflagrationblaze",
+    "specialmobs:hellfireblaze",
+    "specialmobs:infernoblaze",
+    "specialmobs:wildfireblaze",
+    "specialmobs:blindingenderman",
+    "specialmobs:enderman",
+    "specialmobs:flameenderman",
+    "specialmobs:icyenderman",
+    "specialmobs:lightningenderman",
+    "specialmobs:minienderman",
+    "specialmobs:mirageenderman",
+    "specialmobs:runicenderman",
+    "specialmobs:thiefenderman"
+  ]
+}

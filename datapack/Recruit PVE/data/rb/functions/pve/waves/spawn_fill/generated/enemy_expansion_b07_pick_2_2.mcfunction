@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:drone ~ ~6 ~ {Tags:["PVEEnemy","PVEFlying"],CustomName:'{"text":"Drone","color":"yellow"}',CustomNameVisible:0b,PersistenceRequired:1b}

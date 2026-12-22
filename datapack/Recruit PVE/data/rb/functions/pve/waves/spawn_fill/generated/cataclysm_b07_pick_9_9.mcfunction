@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:modern_remnant ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVECataclysmCore","PVEReferenceNew"],CustomName:'{"text":"Modern Remnant","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

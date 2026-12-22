@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:nucleeper ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEAlexcaves","PVEReferenceNew"],CustomName:'{"text":"Nucleeper","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

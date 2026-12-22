@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon illageandspillage:trick_or_treat ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEIllageSpillage","PVEReferenceNew"],PersistenceRequired:1b}

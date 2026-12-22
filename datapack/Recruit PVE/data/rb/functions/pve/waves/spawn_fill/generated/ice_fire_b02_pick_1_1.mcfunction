@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon iceandfire:myrmex_worker ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEIceFire","PVEIceFireEarly","PVEModdedVariety"],CustomName:'{"text":"Myrmex Worker","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

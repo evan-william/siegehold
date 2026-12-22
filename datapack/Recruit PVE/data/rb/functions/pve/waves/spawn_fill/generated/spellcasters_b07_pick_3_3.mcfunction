@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm_spellbooks:summoned_amethyst_crab ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVECataclysmSpellbooks","PVEReferenceNew"],CustomName:'{"text":"Summoned Amethyst Crab","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

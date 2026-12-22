@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon iceandfire:ghost ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEIceFire","PVEIceFireEarly","PVEModdedVariety"],CustomName:'{"text":"Grave Wisp","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

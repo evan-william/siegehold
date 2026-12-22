@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon iceandfire:dread_thrall ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEIceFire","PVEIceFireEarly","PVEModdedVariety"],CustomName:'{"text":"Dread Thrall","color":"dark_aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon iceandfire:pixie ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEIceFire","PVEIceFireEarly","PVEModdedVariety"],CustomName:'{"text":"Fey Skirmisher","color":"light_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

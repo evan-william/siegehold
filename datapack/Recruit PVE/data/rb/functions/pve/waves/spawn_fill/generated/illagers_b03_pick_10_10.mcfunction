@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon savage_and_ravage:skeleton_villager ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVESavageRavage","PVERanged"],CustomName:'{"text":"Skeleton Villager","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

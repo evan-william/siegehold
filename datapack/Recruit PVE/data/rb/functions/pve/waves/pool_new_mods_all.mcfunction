@@ -1,0 +1,10 @@
+function rb:pve/waves/pool_thegraveyard_all
+function rb:pve/waves/pool_takesapillage_all
+function rb:pve/waves/pool_slayersbeasts_all
+function rb:pve/waves/pool_specialmobs_all
+function rb:pve/waves/pool_alexmobs_all
+function rb:pve/waves/pool_alexcaves_all
+function rb:pve/waves/pool_cataclysm_core_all
+function rb:pve/waves/pool_cataclysm_spellbooks_all
+function rb:pve/waves/pool_traveloptics_all
+function rb:pve/waves/pool_ias_spellbooks_all

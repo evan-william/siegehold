@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon ias_spellbooks:summoned_ragno ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVERare","PVESpellcaster","PVEReferenceNew"],PersistenceRequired:1b}

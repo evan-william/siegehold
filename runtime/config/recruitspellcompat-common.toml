@@ -1,0 +1,38 @@
+
+[recruit_spellcasting]
+	#Master switch for recruit spellcasting.
+	enabled = true
+	#Base internal mana pool used by recruits. The effective pool can grow to fit more expensive equipped spells.
+	#Range: 1.0 ~ 10000.0
+	maxMana = 1500.0
+	#Internal mana regenerated per second.
+	#Range: 0.0 ~ 1000.0
+	manaRegenPerSecond = 6.0
+	#Multiplier applied to spell mana costs for recruits.
+	#Range: 0.0 ~ 100.0
+	manaCostMultiplier = 1.0
+	#Minimum global delay after a recruit casts.
+	#Range: 1 ~ 72000
+	minCastIntervalTicks = 60
+	#Maximum global delay after a recruit casts.
+	#Range: 1 ~ 72000
+	maxCastIntervalTicks = 120
+	#Maximum target range for spellcasting.
+	#Range: 1.0 ~ 128.0
+	maxCastRange = 24.0
+	#If true, recruits only cast when they can see the target.
+	requireLineOfSight = true
+	#If false, likely summon spells are skipped.
+	allowSummonSpells = true
+	#Maximum nearby tagged summons owned by one recruit.
+	#Range: 0 ~ 64
+	maxSummonsPerRecruit = 2
+	#Tagged recruit summons are removed after this many ticks.
+	#Range: 20 ~ 72000
+	summonLifetimeTicks = 600
+	#Likely summon spells get longer cooldowns.
+	#Range: 1.0 ~ 20.0
+	summonCooldownMultiplier = 2.0
+	#Spell ids to skip, for example irons_spellbooks:raise_dead.
+	blacklistedSpells = []
+

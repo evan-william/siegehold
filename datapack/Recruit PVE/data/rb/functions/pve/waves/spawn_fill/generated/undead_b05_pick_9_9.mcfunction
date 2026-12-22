@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon undead_revamp2:thehunter ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVEUndeadRevamped"],CustomName:'{"text":"The Hunter","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

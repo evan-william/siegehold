@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon themutantmobsmod:mutant_strider ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEMutantMore"],CustomName:'{"text":"Mutant Strider","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

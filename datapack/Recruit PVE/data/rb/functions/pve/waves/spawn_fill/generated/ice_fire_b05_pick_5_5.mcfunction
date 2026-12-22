@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon iceandfire:dread_ghoul ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEIceFire","PVEIceFireEarly","PVEModdedVariety"],CustomName:'{"text":"Dread Ghoul","color":"dark_aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

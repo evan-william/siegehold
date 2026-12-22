@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:netherite_monstrosity ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVECataclysmCore","PVEReferenceNew","PVERare","PVEReferenceBoss"],CustomName:'{"text":"Netherite Monstrosity","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

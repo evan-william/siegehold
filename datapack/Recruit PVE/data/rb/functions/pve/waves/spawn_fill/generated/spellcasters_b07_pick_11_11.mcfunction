@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm_spellbooks:summoned_coral_golem ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVECataclysmSpellbooks","PVEReferenceNew"],CustomName:'{"text":"Summoned Coral Golem","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

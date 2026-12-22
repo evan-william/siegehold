@@ -1,0 +1,16 @@
+execute if score #Wave PVE matches 6..20 if predicate rb:chance_30 run item replace entity @s armor.chest with magistuarmory:gambeson_chestplate
+execute if score #Wave PVE matches 6..20 if predicate rb:chance_30 run item replace entity @s armor.head with magistuarmory:coif
+execute if score #Wave PVE matches 21..40 if predicate rb:chance_50 run item replace entity @s armor.chest with magistuarmory:chainmail_chestplate
+execute if score #Wave PVE matches 21..40 if predicate rb:chance_50 run item replace entity @s armor.head with magistuarmory:kettlehat
+execute if score #Wave PVE matches 21..40 if predicate rb:chance_30 run item replace entity @s weapon.mainhand with magistuarmory:iron_shortsword
+execute if score #Wave PVE matches 41..60 if predicate rb:chance_50 run item replace entity @s armor.chest with magistuarmory:brigandine_chestplate
+execute if score #Wave PVE matches 41..60 if predicate rb:chance_50 run item replace entity @s armor.head with magistuarmory:bascinet
+execute if score #Wave PVE matches 41..60 if predicate rb:chance_50 run item replace entity @s weapon.mainhand with magistuarmoryaddon:steel_longsword
+execute if score #Wave PVE matches 61..80 if predicate rb:chance_50 run item replace entity @s armor.chest with magistuarmory:platemail_chestplate
+execute if score #Wave PVE matches 61..80 if predicate rb:chance_50 run item replace entity @s armor.head with magistuarmory:greathelm
+execute if score #Wave PVE matches 61..80 if predicate rb:chance_50 run item replace entity @s weapon.mainhand with magistuarmory:steel_heavymace
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s armor.chest with fantasy_armor:old_knight_chestplate
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s armor.head with fantasy_armor:old_knight_helmet
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s armor.legs with fantasy_armor:old_knight_leggings
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s armor.feet with fantasy_armor:old_knight_boots
+execute if score #Wave PVE matches 81.. if predicate rb:chance_50 run item replace entity @s weapon.mainhand with magistuarmory:diamond_bastardsword

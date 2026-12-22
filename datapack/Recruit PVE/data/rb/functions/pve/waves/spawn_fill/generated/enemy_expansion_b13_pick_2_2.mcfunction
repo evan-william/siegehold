@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:vampflyer ~ ~6 ~ {Tags:["PVEEnemy","PVEFlying"],CustomName:'{"text":"Vamp Flyer","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

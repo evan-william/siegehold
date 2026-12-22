@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon alexscaves:hullbreaker ~ ~ ~ {Tags:["PVEEnemy","PVEBoss","PVEAlexcaves","PVEReferenceNew","PVERare","PVEReferenceBoss"],CustomName:'{"text":"Hullbreaker","color":"dark_red"}',CustomNameVisible:0b,PersistenceRequired:1b}

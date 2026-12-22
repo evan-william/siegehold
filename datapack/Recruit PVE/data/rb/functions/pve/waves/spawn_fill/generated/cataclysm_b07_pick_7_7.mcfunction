@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm:netherite_ministrosity ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVECataclysmCore","PVEReferenceNew"],CustomName:'{"text":"Netherite Ministrosity","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

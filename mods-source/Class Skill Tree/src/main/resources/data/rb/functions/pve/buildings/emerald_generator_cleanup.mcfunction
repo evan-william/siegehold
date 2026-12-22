@@ -1,0 +1,15 @@
+fill ~-1 ~-1 ~-1 ~1 ~-1 ~1 minecraft:air replace minecraft:stone_bricks
+fill ~-1 ~-1 ~-1 ~1 ~-1 ~1 minecraft:air replace minecraft:deepslate_tiles
+fill ~-1 ~-1 ~-1 ~1 ~-1 ~1 minecraft:air replace minecraft:polished_deepslate
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:copper_block
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:cut_copper
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:waxed_cut_copper
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:emerald_block
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:green_stained_glass
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:lime_stained_glass
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:sea_lantern
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:amethyst_block
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:lodestone
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:chain
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:end_rod
+fill ~-1 ~0 ~-1 ~1 ~5 ~1 minecraft:air replace minecraft:lightning_rod

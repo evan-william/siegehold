@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon traveloptics:summoned_gum_worm ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVETraveloptics","PVEReferenceNew"],CustomName:'{"text":"Summoned Gum Worm","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

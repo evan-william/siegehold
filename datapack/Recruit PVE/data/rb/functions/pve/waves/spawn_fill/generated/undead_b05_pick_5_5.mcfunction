@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon graveyard:wraith ~ ~5 ~ {Tags:["PVEEnemy","PVESiege","PVEGraveyard","PVEFlying"],CustomName:'{"text":"Wraith","color":"dark_purple"}',CustomNameVisible:0b,PersistenceRequired:1b}

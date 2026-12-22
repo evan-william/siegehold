@@ -1,0 +1,4 @@
+kill @e[type=villager,tag=PVEReviveMerchant,distance=..4]
+summon villager ~ ~ ~ {Tags:["PVEReviveMerchant"],CustomName:'{"text":"Revive Merchant","color":"dark_purple","bold":true}',CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,VillagerData:{profession:"minecraft:cleric",level:5,type:"minecraft:swamp"},Offers:{Recipes:[{rewardExp:0b,maxUses:9999999,buy:{id:"minecraft:emerald_block",Count:27b},buyB:{id:"minecraft:emerald",Count:7b},sell:{id:"minecraft:armor_stand",Count:1b,tag:{display:{Name:'{"text":"Revive Fallen Defender","color":"light_purple","bold":true,"italic":false}',Lore:['{"text":"Revives 1 random dead player.","color":"gray"}','{"text":"Cost: 250 emerald value.","color":"gold"}']},EntityTag:{Tags:["PVEReviveRandom"],Invisible:1b,Marker:1b,NoGravity:1b}}}}]}}
+tellraw @a [{"text":"[Siege PVE] ","color":"gold","bold":true},{"text":"Revive Merchant placed. One revive costs 250 emerald value.","color":"light_purple"}]
+kill @s

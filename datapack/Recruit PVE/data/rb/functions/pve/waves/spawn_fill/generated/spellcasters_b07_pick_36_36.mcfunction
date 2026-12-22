@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon traveloptics:summoned_ignited_revenant ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVETraveloptics","PVEReferenceNew"],CustomName:'{"text":"TO Ignited Revenant","color":"red"}',CustomNameVisible:0b,PersistenceRequired:1b}

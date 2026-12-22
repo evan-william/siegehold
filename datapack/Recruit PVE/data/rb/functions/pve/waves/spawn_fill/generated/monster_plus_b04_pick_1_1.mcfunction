@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon monsterplus:spectral_skeleton ~ ~ ~ {Tags:["PVEEnemy","PVERanged"],CustomName:'{"text":"Spectral Minion","color":"aqua"}',CustomNameVisible:0b,PersistenceRequired:1b}

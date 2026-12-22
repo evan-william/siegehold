@@ -1,0 +1,960 @@
+{
+  "knight": {"D": [{"name": "Footmen", "items": ["magistuarmory:stone_shortsword", "minecraft:chainmail_helmet", "minecraft:chainmail_chestplate", "minecraft:chainmail_leggings", "minecraft:chainmail_boots", "magistuarmory:stone_heatershield"]}, {"name": "Gate Sentry", "items": ["magistuarmory:stone_heavymace", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "magistuarmory:stone_pavese"]}, {"name": "Longwatch", "items": ["magistuarmory:stone_ahlspiess", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots"]}], "C": [{"name": "Shield Company", "items": ["magistuarmory:iron_bastardsword", "minecraft:chainmail_helmet", "minecraft:iron_chestplate", "minecraft:chainmail_leggings", "minecraft:iron_boots", "magistuarmory:iron_heatershield"]}, {"name": "Rampart Guard", "items": ["magistuarmory:iron_morgenstern", "minecraft:iron_helmet", "magistuarmory:knight_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "magistuarmory:iron_tartsche"]}, {"name": "Watch Pike Captain", "items": ["magistuarmory:iron_pike", "minecraft:chainmail_helmet", "magistuarmory:brigandine_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots"]}]},
+  "holy_knight": {"B": [{"name": "Dawn Reliquary", "items": ["magistuarmory:steel_heavymace", "minecraft:iron_helmet", "magistuarmory:crusader_chestplate", "magistuarmory:crusader_leggings", "magistuarmory:crusader_boots", "magistuarmory:steel_heatershield"]}, {"name": "Gilded Vigil", "items": ["fantasy_weapons:weapon_marika_hammer", "fantasy_armor:redeemer_helmet", "fantasy_armor:redeemer_chestplate", "fantasy_armor:redeemer_leggings", "fantasy_armor:redeemer_boots"]}], "A": [{"name": "Dawn Reliquary Veteran", "items": ["magistuarmory:diamond_heavymace", "minecraft:iron_helmet", "magistuarmory:crusader_chestplate", "magistuarmory:crusader_leggings", "magistuarmory:crusader_boots", "magistuarmory:diamond_heatershield", "spartanweaponry:iron_flanged_mace"]}, {"name": "Gilded Vigil Veteran", "items": ["fantasy_weapons:weapon_marika_hammer", "fantasy_armor:redeemer_helmet", "fantasy_armor:redeemer_chestplate", "fantasy_armor:redeemer_leggings", "fantasy_armor:redeemer_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Dawn Reliquary Exalted", "items": ["magistuarmory:netherite_heavymace", "fantasy_armor:silver_knight_helmet", "fantasy_armor:silver_knight_chestplate", "fantasy_armor:silver_knight_leggings", "fantasy_armor:silver_knight_boots", "magistuarmory:netherite_heatershield", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Gilded Vigil Exalted", "items": ["fantasy_weapons:weapon_marika_hammer", "fantasy_armor:redeemer_helmet", "fantasy_armor:redeemer_chestplate", "fantasy_armor:redeemer_leggings", "fantasy_armor:redeemer_boots", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "Dawn Reliquary Ascendant", "items": ["magistuarmory:netherite_heavymace", "fantasy_armor:spark_of_dawn_helmet", "fantasy_armor:spark_of_dawn_chestplate", "fantasy_armor:spark_of_dawn_leggings", "fantasy_armor:spark_of_dawn_boots", "magistuarmory:netherite_heatershield", "spartanweaponry:netherite_flanged_mace", "fantasy_weapons:weapon_marika_hammer", "minecraft:enchanted_golden_apple"]}, {"name": "Gilded Vigil Ascendant", "items": ["fantasy_weapons:weapon_marika_hammer", "fantasy_armor:ornstein_helmet", "fantasy_armor:ornstein_chestplate", "fantasy_armor:ornstein_leggings", "fantasy_armor:ornstein_boots", "spartanweaponry:netherite_spear", "fantasy_weapons:weapon_dark_moon_greatsword", "minecraft:enchanted_golden_apple"]}]},
+  "dark_knight": {"B": [{"name": "Grave Banner", "items": ["spartanweaponry:steel_scythe", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots"]}, {"name": "Sepulcher Guard", "items": ["fantasy_weapons:weapon_dark_lord_sword", "fantasy_armor:dark_lord_helmet", "fantasy_armor:dark_lord_chestplate", "fantasy_armor:dark_lord_leggings", "fantasy_armor:dark_lord_boots", "magistuarmory:steel_tartsche"]}], "A": [{"name": "Grave Banner Veteran", "items": ["spartanweaponry:diamond_scythe", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Sepulcher Guard Veteran", "items": ["fantasy_weapons:weapon_dark_lord_sword", "fantasy_armor:dark_lord_helmet", "fantasy_armor:dark_lord_chestplate", "fantasy_armor:dark_lord_leggings", "fantasy_armor:dark_lord_boots", "magistuarmory:diamond_tartsche", "spartanweaponry:iron_spear"]}], "S": [{"name": "Grave Banner Exalted", "items": ["spartanweaponry:netherite_scythe", "fantasy_armor:grave_sentinel_helmet", "fantasy_armor:grave_sentinel_chestplate", "fantasy_armor:grave_sentinel_leggings", "fantasy_armor:grave_sentinel_boots", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Sepulcher Guard Exalted", "items": ["fantasy_weapons:weapon_dark_lord_sword", "fantasy_armor:dark_lord_helmet", "fantasy_armor:dark_lord_chestplate", "fantasy_armor:dark_lord_leggings", "fantasy_armor:dark_lord_boots", "magistuarmory:netherite_tartsche", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "Grave Banner Ascendant", "items": ["spartanweaponry:netherite_scythe", "cataclysm:cursium_helmet", "cataclysm:cursium_chestplate", "cataclysm:cursium_leggings", "cataclysm:cursium_boots", "spartanweaponry:netherite_flanged_mace", "fantasy_weapons:weapon_cursed_blade", "minecraft:enchanted_golden_apple"]}, {"name": "Sepulcher Guard Ascendant", "items": ["fantasy_weapons:weapon_dark_lord_sword", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots", "magistuarmory:netherite_tartsche", "spartanweaponry:netherite_spear", "fantasy_weapons:weapon_crimson_reaper", "minecraft:enchanted_golden_apple"]}]},
+  "great_knight": {"B": [{"name": "High Marshal", "items": ["magistuarmory:steel_zweihander", "minecraft:iron_helmet", "magistuarmory:gothic_chestplate", "magistuarmory:gothic_leggings", "magistuarmory:gothic_boots"]}, {"name": "Iron Bastion", "items": ["magistuarmory:steel_heavywarhammer", "magistuarmory:maximilian_helmet", "magistuarmory:maximilian_chestplate", "magistuarmory:maximilian_leggings", "magistuarmory:maximilian_boots", "magistuarmory:steel_pavese"]}], "A": [{"name": "High Marshal Veteran", "items": ["magistuarmory:diamond_zweihander", "minecraft:iron_helmet", "magistuarmory:gothic_chestplate", "magistuarmory:gothic_leggings", "magistuarmory:gothic_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Iron Bastion Veteran", "items": ["magistuarmory:diamond_heavywarhammer", "magistuarmory:maximilian_helmet", "magistuarmory:maximilian_chestplate", "magistuarmory:maximilian_leggings", "magistuarmory:maximilian_boots", "magistuarmory:diamond_pavese", "spartanweaponry:iron_spear"]}], "S": [{"name": "High Marshal Exalted", "items": ["magistuarmory:netherite_zweihander", "fantasy_armor:old_knight_helmet", "fantasy_armor:old_knight_chestplate", "fantasy_armor:old_knight_leggings", "fantasy_armor:old_knight_boots", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Iron Bastion Exalted", "items": ["magistuarmory:netherite_heavywarhammer", "fantasy_armor:chess_board_knight_helmet", "fantasy_armor:chess_board_knight_chestplate", "fantasy_armor:chess_board_knight_leggings", "fantasy_armor:chess_board_knight_boots", "magistuarmory:netherite_pavese", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "High Marshal Ascendant", "items": ["magistuarmory:netherite_zweihander", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots", "spartanweaponry:netherite_flanged_mace", "fantasy_weapons:weapon_crucible_greatsword", "minecraft:enchanted_golden_apple"]}, {"name": "Iron Bastion Ascendant", "items": ["magistuarmory:netherite_heavywarhammer", "cataclysm:ignitium_helmet", "cataclysm:ignitium_chestplate", "cataclysm:ignitium_leggings", "cataclysm:ignitium_boots", "magistuarmory:netherite_pavese", "spartanweaponry:netherite_spear", "fantasy_weapons:weapon_banished_knight_greatsword", "minecraft:enchanted_golden_apple"]}]},
+  "kensei": {"D": [{"name": "Road Ronin", "items": ["spartanweaponry:stone_katana", "samurai_dynasty:iron_samurai_helmet", "samurai_dynasty:iron_samurai_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_samurai_boots"]}, {"name": "Dojo Warden", "items": ["spartanweaponry:stone_quarterstaff", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots"]}], "C": [{"name": "Iron Road Ronin", "items": ["spartanweaponry:iron_katana", "samurai_dynasty:iron_samurai_helmet", "samurai_dynasty:iron_samurai_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_samurai_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Jade Dojo Sentinel", "items": ["spartanweaponry:iron_quarterstaff", "minecraft:leather_helmet", "magistuarmory:lamellar_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots"]}]},
+  "sword_saint": {"B": [{"name": "Moon Dojo", "items": ["spartanweaponry:steel_katana", "samurai_dynasty:iron_samurai_helmet", "samurai_dynasty:iron_samurai_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_samurai_boots"]}, {"name": "Blade Shrine", "items": ["fantasy_weapons:weapon_nagakiba", "fantasy_armor:ronin_helmet", "fantasy_armor:ronin_chestplate", "fantasy_armor:ronin_leggings", "fantasy_armor:ronin_boots"]}], "A": [{"name": "Moon Dojo Veteran", "items": ["spartanweaponry:diamond_katana", "samurai_dynasty:diamond_samurai_helmet", "samurai_dynasty:diamond_samurai_chestplate", "samurai_dynasty:diamond_samurai_leggings", "samurai_dynasty:diamond_samurai_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Blade Shrine Veteran", "items": ["fantasy_weapons:weapon_nagakiba", "fantasy_armor:ronin_helmet", "fantasy_armor:ronin_chestplate", "fantasy_armor:ronin_leggings", "fantasy_armor:ronin_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Moon Dojo Exalted", "items": ["spartanweaponry:netherite_katana", "samurai_dynasty:netherite_samurai_helmet", "samurai_dynasty:netherite_samurai_chestplate", "samurai_dynasty:netherite_samurai_leggings", "samurai_dynasty:netherite_samurai_boots", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Blade Shrine Exalted", "items": ["fantasy_weapons:weapon_nagakiba", "fantasy_armor:ronin_helmet", "fantasy_armor:ronin_chestplate", "fantasy_armor:ronin_leggings", "fantasy_armor:ronin_boots", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "Moon Dojo Ascendant", "items": ["spartanweaponry:netherite_katana", "samurai_dynasty:netherite_samurai_helmet_master", "samurai_dynasty:netherite_samurai_chestplate_master", "samurai_dynasty:netherite_samurai_leggings_master", "samurai_dynasty:netherite_samurai_boots_master", "spartanweaponry:netherite_flanged_mace", "simplyswords:runic_katana", "minecraft:enchanted_golden_apple"]}, {"name": "Blade Shrine Ascendant", "items": ["fantasy_weapons:weapon_nagakiba", "samurai_dynasty:white_samurai_helmet", "samurai_dynasty:white_samurai_chestplate", "samurai_dynasty:white_samurai_leggings", "samurai_dynasty:white_samurai_boots", "spartanweaponry:netherite_spear", "fantasy_weapons:weapon_black_katana", "minecraft:enchanted_golden_apple"]}]},
+  "polearm_master": {"B": [{"name": "Cloud Gate", "items": ["magistuarmory:steel_ranseur", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots"]}, {"name": "Storm Lancer", "items": ["fantasy_weapons:weapon_spark_of_dawn_polearm", "fantasy_armor:spark_of_dawn_helmet", "fantasy_armor:spark_of_dawn_chestplate", "fantasy_armor:spark_of_dawn_leggings", "fantasy_armor:spark_of_dawn_boots"]}], "A": [{"name": "Cloud Gate Veteran", "items": ["magistuarmory:diamond_ranseur", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Storm Lancer Veteran", "items": ["fantasy_weapons:weapon_spark_of_dawn_polearm", "fantasy_armor:spark_of_dawn_helmet", "fantasy_armor:spark_of_dawn_chestplate", "fantasy_armor:spark_of_dawn_leggings", "fantasy_armor:spark_of_dawn_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Cloud Gate Exalted", "items": ["magistuarmory:netherite_ranseur", "samurai_dynasty:red_samurai_helmet", "samurai_dynasty:red_samurai_chestplate", "samurai_dynasty:red_samurai_leggings", "samurai_dynasty:red_samurai_boots", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Storm Lancer Exalted", "items": ["fantasy_weapons:weapon_spark_of_dawn_polearm", "fantasy_armor:spark_of_dawn_helmet", "fantasy_armor:spark_of_dawn_chestplate", "fantasy_armor:spark_of_dawn_leggings", "fantasy_armor:spark_of_dawn_boots", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "Cloud Gate Ascendant", "items": ["magistuarmory:netherite_ranseur", "samurai_dynasty:netherite_samurai_helmet_master", "samurai_dynasty:netherite_samurai_chestplate_master", "samurai_dynasty:netherite_samurai_leggings_master", "samurai_dynasty:netherite_samurai_boots_master", "spartanweaponry:netherite_flanged_mace", "fantasy_weapons:weapon_black_katana", "minecraft:enchanted_golden_apple"]}, {"name": "Storm Lancer Ascendant", "items": ["fantasy_weapons:weapon_spark_of_dawn_polearm", "samurai_dynasty:netherite_samurai_helmet_master", "samurai_dynasty:netherite_samurai_chestplate_master", "samurai_dynasty:netherite_samurai_leggings_master", "samurai_dynasty:netherite_samurai_boots_master", "spartanweaponry:netherite_spear", "fantasy_weapons:weapon_crimson_reaper", "minecraft:enchanted_golden_apple"]}]},
+  "mercenary": {"D": [{"name": "Freeblade", "items": ["spartanweaponry:stone_saber", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "magistuarmory:stone_buckler"]}, {"name": "Contract Pike", "items": ["magistuarmory:stone_pike", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots"]}], "C": [{"name": "Company Duelist", "items": ["spartanweaponry:iron_saber", "minecraft:leather_helmet", "magistuarmory:brigandine_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "magistuarmory:iron_buckler"]}, {"name": "Contract Halberd", "items": ["magistuarmory:iron_concavehalberd", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots"]}]},
+  "landsknecht": {"B": [{"name": "Paymaster", "items": ["magistuarmory:steel_flamebladedsword", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots"]}, {"name": "Field Standard", "items": ["magistuarmory:steel_pike", "minecraft:iron_helmet", "magistuarmory:gothic_chestplate", "magistuarmory:gothic_leggings", "magistuarmory:gothic_boots", "magistuarmory:steel_buckler"]}], "A": [{"name": "Paymaster Veteran", "items": ["magistuarmory:diamond_flamebladedsword", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Field Standard Veteran", "items": ["magistuarmory:diamond_pike", "minecraft:iron_helmet", "magistuarmory:gothic_chestplate", "magistuarmory:gothic_leggings", "magistuarmory:gothic_boots", "magistuarmory:diamond_buckler", "spartanweaponry:iron_spear"]}], "S": [{"name": "Paymaster Exalted", "items": ["magistuarmory:netherite_flamebladedsword", "fantasy_armor:chess_board_knight_helmet", "fantasy_armor:chess_board_knight_chestplate", "fantasy_armor:chess_board_knight_leggings", "fantasy_armor:chess_board_knight_boots", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Field Standard Exalted", "items": ["magistuarmory:netherite_pike", "fantasy_armor:old_knight_helmet", "fantasy_armor:old_knight_chestplate", "fantasy_armor:old_knight_leggings", "fantasy_armor:old_knight_boots", "magistuarmory:netherite_buckler", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "Paymaster Ascendant", "items": ["magistuarmory:netherite_flamebladedsword", "fantasy_armor:golden_horns_helmet", "fantasy_armor:golden_horns_chestplate", "fantasy_armor:golden_horns_leggings", "fantasy_armor:golden_horns_boots", "spartanweaponry:netherite_flanged_mace", "simplyswords:runic_claymore", "minecraft:enchanted_golden_apple"]}, {"name": "Field Standard Ascendant", "items": ["magistuarmory:netherite_pike", "fantasy_armor:silver_knight_helmet", "fantasy_armor:silver_knight_chestplate", "fantasy_armor:silver_knight_leggings", "fantasy_armor:silver_knight_boots", "magistuarmory:netherite_buckler", "spartanweaponry:netherite_spear", "fantasy_weapons:weapon_chess_board_knight_polearm", "minecraft:enchanted_golden_apple"]}]},
+  "monster_hunter": {"B": [{"name": "Trophy Butcher", "items": ["spartanweaponry:steel_glaive", "fantasy_armor:gilded_hunt_helmet", "fantasy_armor:gilded_hunt_chestplate", "fantasy_armor:gilded_hunt_leggings", "fantasy_armor:gilded_hunt_boots"]}, {"name": "Beast Pike", "items": ["fantasy_weapons:weapon_forgotten_trace_spear", "fantasy_armor:forgotten_trace_helmet", "fantasy_armor:forgotten_trace_chestplate", "fantasy_armor:forgotten_trace_leggings", "fantasy_armor:forgotten_trace_boots"]}], "A": [{"name": "Trophy Butcher Veteran", "items": ["spartanweaponry:diamond_glaive", "fantasy_armor:gilded_hunt_helmet", "fantasy_armor:gilded_hunt_chestplate", "fantasy_armor:gilded_hunt_leggings", "fantasy_armor:gilded_hunt_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Beast Pike Veteran", "items": ["fantasy_weapons:weapon_forgotten_trace_spear", "fantasy_armor:forgotten_trace_helmet", "fantasy_armor:forgotten_trace_chestplate", "fantasy_armor:forgotten_trace_leggings", "fantasy_armor:forgotten_trace_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Trophy Butcher Exalted", "items": ["spartanweaponry:netherite_glaive", "fantasy_armor:gilded_hunt_helmet", "fantasy_armor:gilded_hunt_chestplate", "fantasy_armor:gilded_hunt_leggings", "fantasy_armor:gilded_hunt_boots", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Beast Pike Exalted", "items": ["fantasy_weapons:weapon_forgotten_trace_spear", "fantasy_armor:forgotten_trace_helmet", "fantasy_armor:forgotten_trace_chestplate", "fantasy_armor:forgotten_trace_leggings", "fantasy_armor:forgotten_trace_boots", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "Trophy Butcher Ascendant", "items": ["spartanweaponry:netherite_glaive", "iceandfire:dragonsteel_ice_helmet", "iceandfire:dragonsteel_ice_chestplate", "iceandfire:dragonsteel_ice_leggings", "iceandfire:dragonsteel_ice_boots", "spartanweaponry:netherite_flanged_mace", "fantasy_weapons:weapon_dragonslayer_halberd", "minecraft:enchanted_golden_apple"]}, {"name": "Beast Pike Ascendant", "items": ["fantasy_weapons:weapon_forgotten_trace_spear", "iceandfire:dragonsteel_lightning_helmet", "iceandfire:dragonsteel_lightning_chestplate", "iceandfire:dragonsteel_lightning_leggings", "iceandfire:dragonsteel_lightning_boots", "spartanweaponry:netherite_spear", "simplyswords:runic_spear", "minecraft:enchanted_golden_apple"]}]},
+  "beast_rider": {"D": [{"name": "Saddle Scout", "items": ["spartanweaponry:stone_lance", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:lead"]}, {"name": "Kennel Handler", "items": ["spartanweaponry:stone_javelin", "minecraft:chainmail_helmet", "minecraft:chainmail_chestplate", "minecraft:chainmail_leggings", "minecraft:chainmail_boots", "minecraft:bone"]}], "C": [{"name": "Trail Lancer", "items": ["spartanweaponry:iron_lance", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:lead"]}, {"name": "Kennel Skirmisher", "items": ["spartanweaponry:iron_javelin", "minecraft:chainmail_helmet", "minecraft:iron_chestplate", "minecraft:chainmail_leggings", "minecraft:chainmail_boots", "minecraft:bone"]}]},
+  "packmaster": {"B": [{"name": "Hound Captain", "items": ["spartanweaponry:steel_javelin", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:lead"]}, {"name": "Pack Quartermaster", "items": ["spartanweaponry:steel_lance", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:bone"]}], "A": [{"name": "Hound Captain Veteran", "items": ["spartanweaponry:diamond_javelin", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:lead", "spartanweaponry:iron_flanged_mace"]}, {"name": "Pack Quartermaster Veteran", "items": ["spartanweaponry:diamond_lance", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:bone", "spartanweaponry:iron_spear"]}], "S": [{"name": "Hound Captain Exalted", "items": ["spartanfire:iced_dragon_bone_javelin", "fantasy_armor:gilded_hunt_helmet", "fantasy_armor:gilded_hunt_chestplate", "fantasy_armor:gilded_hunt_leggings", "fantasy_armor:gilded_hunt_boots", "minecraft:lead", "spartanweaponry:diamond_flanged_mace", "minecraft:wolf_spawn_egg", "minecraft:bone"]}, {"name": "Pack Quartermaster Exalted", "items": ["spartanfire:lightning_dragon_bone_lance", "fantasy_armor:hero_helmet", "fantasy_armor:hero_chestplate", "fantasy_armor:hero_leggings", "fantasy_armor:hero_boots", "minecraft:bone", "spartanweaponry:diamond_spear", "minecraft:saddle", "minecraft:lead"]}], "SS": [{"name": "Hound Captain Ascendant", "items": ["spartanfire:ice_dragonsteel_javelin", "iceandfire:dragonsteel_ice_helmet", "iceandfire:dragonsteel_ice_chestplate", "iceandfire:dragonsteel_ice_leggings", "iceandfire:dragonsteel_ice_boots", "minecraft:lead", "iceandfire:dragonsteel_ice_sword", "minecraft:wolf_spawn_egg", "minecraft:bone", "minecraft:enchanted_golden_apple"]}, {"name": "Pack Quartermaster Ascendant", "items": ["spartanfire:lightning_dragonsteel_lance", "fantasy_armor:golden_horns_helmet", "fantasy_armor:golden_horns_chestplate", "fantasy_armor:golden_horns_leggings", "fantasy_armor:golden_horns_boots", "minecraft:bone", "spartanfire:lightning_dragonsteel_spear", "minecraft:saddle", "minecraft:lead", "minecraft:enchanted_golden_apple"]}]},
+  "drake_rider": {"B": [{"name": "Sky Saddle", "items": ["magistuarmory:steel_chivalrylance", "fantasy_armor:dragonslayer_helmet", "fantasy_armor:dragonslayer_chestplate", "fantasy_armor:dragonslayer_leggings", "fantasy_armor:dragonslayer_boots"]}, {"name": "Ash Harness", "items": ["fantasy_weapons:weapon_dragonslayer_halberd", "fantasy_armor:eclipse_soldier_helmet", "fantasy_armor:eclipse_soldier_chestplate", "fantasy_armor:eclipse_soldier_leggings", "fantasy_armor:eclipse_soldier_boots"]}], "A": [{"name": "Sky Saddle Veteran", "items": ["magistuarmory:diamond_chivalrylance", "fantasy_armor:dragonslayer_helmet", "fantasy_armor:dragonslayer_chestplate", "fantasy_armor:dragonslayer_leggings", "fantasy_armor:dragonslayer_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Ash Harness Veteran", "items": ["fantasy_weapons:weapon_dragonslayer_halberd", "fantasy_armor:eclipse_soldier_helmet", "fantasy_armor:eclipse_soldier_chestplate", "fantasy_armor:eclipse_soldier_leggings", "fantasy_armor:eclipse_soldier_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Sky Saddle Exalted", "items": ["magistuarmory:netherite_chivalrylance", "fantasy_armor:dragonslayer_helmet", "fantasy_armor:dragonslayer_chestplate", "fantasy_armor:dragonslayer_leggings", "fantasy_armor:dragonslayer_boots", "spartanweaponry:diamond_flanged_mace", "minecraft:fire_charge", "iceandfire:dragon_horn"]}, {"name": "Ash Harness Exalted", "items": ["fantasy_weapons:weapon_dragonslayer_halberd", "fantasy_armor:eclipse_soldier_helmet", "fantasy_armor:eclipse_soldier_chestplate", "fantasy_armor:eclipse_soldier_leggings", "fantasy_armor:eclipse_soldier_boots", "spartanweaponry:diamond_spear", "minecraft:fire_charge", "iceandfire:dragon_flute"]}], "SS": [{"name": "Sky Saddle Ascendant", "items": ["magistuarmory:netherite_chivalrylance", "iceandfire:dragonsteel_fire_helmet", "iceandfire:dragonsteel_fire_chestplate", "iceandfire:dragonsteel_fire_leggings", "iceandfire:dragonsteel_fire_boots", "spartanweaponry:netherite_flanged_mace", "fantasy_weapons:weapon_dragons_doom", "minecraft:fire_charge", "minecraft:enchanted_golden_apple", "iceandfire:dragon_horn"]}, {"name": "Ash Harness Ascendant", "items": ["fantasy_weapons:weapon_dragonslayer_halberd", "iceandfire:dragonsteel_lightning_helmet", "iceandfire:dragonsteel_lightning_chestplate", "iceandfire:dragonsteel_lightning_leggings", "iceandfire:dragonsteel_lightning_boots", "spartanweaponry:netherite_spear", "fantasy_weapons:weapon_eclipse_soldier_spear", "minecraft:fire_charge", "minecraft:enchanted_golden_apple", "iceandfire:dragon_flute"]}]},
+  "sieger": {"D": [{"name": "Breach Crew", "items": ["magistuarmory:stone_lucernhammer", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:shield"]}, {"name": "Wall Sapper", "items": ["spartanweaponry:stone_warhammer", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:flint_and_steel"]}], "C": [{"name": "Bastion Sapper", "items": ["magistuarmory:iron_lucernhammer", "minecraft:iron_helmet", "magistuarmory:cuirassier_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:shield"]}, {"name": "Powder Guard", "items": ["spartanweaponry:iron_warhammer", "minecraft:leather_helmet", "magistuarmory:brigandine_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:flint_and_steel"]}]},
+  "sapper": {"B": [{"name": "Earthbreaker", "items": ["magistuarmory:steel_lucernhammer", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:flint_and_steel"]}, {"name": "Breach Forger", "items": ["spartanweaponry:steel_battleaxe", "fantasy_armor:old_knight_helmet", "fantasy_armor:old_knight_chestplate", "fantasy_armor:old_knight_leggings", "fantasy_armor:old_knight_boots"]}], "A": [{"name": "Earthbreaker Veteran", "items": ["magistuarmory:diamond_lucernhammer", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:flint_and_steel", "spartanweaponry:iron_flanged_mace"]}, {"name": "Breach Forger Veteran", "items": ["spartanweaponry:diamond_battleaxe", "fantasy_armor:old_knight_helmet", "fantasy_armor:old_knight_chestplate", "fantasy_armor:old_knight_leggings", "fantasy_armor:old_knight_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Earthbreaker Exalted", "items": ["magistuarmory:netherite_lucernhammer", "fantasy_armor:old_knight_helmet", "fantasy_armor:old_knight_chestplate", "fantasy_armor:old_knight_leggings", "fantasy_armor:old_knight_boots", "minecraft:flint_and_steel", "spartanweaponry:diamond_flanged_mace", "minecraft:fire_charge"]}, {"name": "Breach Forger Exalted", "items": ["spartanweaponry:netherite_battleaxe", "fantasy_armor:dead_gladiator_helmet", "fantasy_armor:dead_gladiator_chestplate", "fantasy_armor:dead_gladiator_leggings", "fantasy_armor:dead_gladiator_boots", "spartanweaponry:diamond_spear", "minecraft:fire_charge"]}], "SS": [{"name": "Earthbreaker Ascendant", "items": ["magistuarmory:netherite_lucernhammer", "cataclysm:ignitium_helmet", "cataclysm:ignitium_chestplate", "cataclysm:ignitium_leggings", "cataclysm:ignitium_boots", "minecraft:flint_and_steel", "spartanweaponry:netherite_flanged_mace", "minecraft:fire_charge", "minecraft:enchanted_golden_apple"]}, {"name": "Breach Forger Ascendant", "items": ["spartanweaponry:netherite_battleaxe", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots", "spartanweaponry:netherite_spear", "minecraft:fire_charge", "minecraft:enchanted_golden_apple"]}]},
+  "iron_engineer": {"B": [{"name": "Rivet Captain", "items": ["spartanweaponry:steel_warhammer", "magistuarmory:maximilian_helmet", "magistuarmory:maximilian_chestplate", "magistuarmory:maximilian_leggings", "magistuarmory:maximilian_boots", "magistuarmory:steel_pavese"]}, {"name": "Forge Guard", "items": ["fantasy_weapons:weapon_crucible_greatsword", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots"]}], "A": [{"name": "Rivet Captain Veteran", "items": ["spartanweaponry:diamond_warhammer", "magistuarmory:maximilian_helmet", "magistuarmory:maximilian_chestplate", "magistuarmory:maximilian_leggings", "magistuarmory:maximilian_boots", "magistuarmory:diamond_pavese", "spartanweaponry:iron_flanged_mace"]}, {"name": "Forge Guard Veteran", "items": ["fantasy_weapons:weapon_crucible_greatsword", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Rivet Captain Exalted", "items": ["spartanweaponry:netherite_warhammer", "fantasy_armor:chess_board_knight_helmet", "fantasy_armor:chess_board_knight_chestplate", "fantasy_armor:chess_board_knight_leggings", "fantasy_armor:chess_board_knight_boots", "magistuarmory:netherite_pavese", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Forge Guard Exalted", "items": ["fantasy_weapons:weapon_crucible_greatsword", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots", "spartanweaponry:diamond_spear", "minecraft:shield"]}], "SS": [{"name": "Rivet Captain Ascendant", "items": ["spartanweaponry:netherite_warhammer", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots", "magistuarmory:netherite_pavese", "spartanweaponry:netherite_flanged_mace", "simplyswords:runic_greathammer", "minecraft:enchanted_golden_apple"]}, {"name": "Forge Guard Ascendant", "items": ["fantasy_weapons:weapon_crucible_greatsword", "cataclysm:ignitium_helmet", "cataclysm:ignitium_chestplate", "cataclysm:ignitium_leggings", "cataclysm:ignitium_boots", "spartanweaponry:netherite_spear", "minecraft:shield", "minecraft:enchanted_golden_apple"]}]},
+  "berserker": {"D": [{"name": "Red Company", "items": ["spartanweaponry:stone_battleaxe", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots"]}, {"name": "Iron Brawler", "items": ["spartanweaponry:stone_battle_hammer", "minecraft:chainmail_helmet", "minecraft:chainmail_chestplate", "minecraft:chainmail_leggings", "minecraft:chainmail_boots"]}], "C": [{"name": "Red Butcher", "items": ["spartanweaponry:iron_battleaxe", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots"]}, {"name": "Iron Ring Champion", "items": ["spartanweaponry:iron_battle_hammer", "minecraft:chainmail_helmet", "minecraft:iron_chestplate", "minecraft:chainmail_leggings", "minecraft:chainmail_boots"]}]},
+  "blood_reaver": {"B": [{"name": "Sanguine Raider", "items": ["spartanweaponry:steel_scythe", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots"]}, {"name": "Scarlet Butcher", "items": ["fantasy_weapons:weapon_crimson_reaper", "fantasy_armor:golden_execution_helmet", "fantasy_armor:golden_execution_chestplate", "fantasy_armor:golden_execution_leggings", "fantasy_armor:golden_execution_boots"]}], "A": [{"name": "Sanguine Raider Veteran", "items": ["spartanweaponry:diamond_scythe", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Scarlet Butcher Veteran", "items": ["fantasy_weapons:weapon_crimson_reaper", "fantasy_armor:golden_execution_helmet", "fantasy_armor:golden_execution_chestplate", "fantasy_armor:golden_execution_leggings", "fantasy_armor:golden_execution_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Sanguine Raider Exalted", "items": ["spartanweaponry:netherite_scythe", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Scarlet Butcher Exalted", "items": ["fantasy_weapons:weapon_crimson_reaper", "fantasy_armor:golden_execution_helmet", "fantasy_armor:golden_execution_chestplate", "fantasy_armor:golden_execution_leggings", "fantasy_armor:golden_execution_boots", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "Sanguine Raider Ascendant", "items": ["spartanweaponry:netherite_scythe", "fantasy_armor:flesh_of_the_feaster_helmet", "fantasy_armor:flesh_of_the_feaster_chestplate", "fantasy_armor:flesh_of_the_feaster_leggings", "fantasy_armor:flesh_of_the_feaster_boots", "spartanweaponry:netherite_flanged_mace", "fantasy_weapons:weapon_crimson_reaper", "minecraft:enchanted_golden_apple"]}, {"name": "Scarlet Butcher Ascendant", "items": ["fantasy_weapons:weapon_crimson_reaper", "fantasy_armor:dead_gladiator_helmet", "fantasy_armor:dead_gladiator_chestplate", "fantasy_armor:dead_gladiator_leggings", "fantasy_armor:dead_gladiator_boots", "spartanweaponry:netherite_spear", "simplyswords:runic_scythe", "minecraft:enchanted_golden_apple"]}]},
+  "dread_breaker": {"B": [{"name": "Rampart Crusher", "items": ["spartanweaponry:steel_battle_hammer", "minecraft:iron_helmet", "magistuarmory:gothic_chestplate", "magistuarmory:gothic_leggings", "magistuarmory:gothic_boots"]}, {"name": "Gate Ruin", "items": ["fantasy_weapons:weapon_watchdog_greatsword", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots"]}], "A": [{"name": "Rampart Crusher Veteran", "items": ["spartanweaponry:diamond_battle_hammer", "minecraft:iron_helmet", "magistuarmory:gothic_chestplate", "magistuarmory:gothic_leggings", "magistuarmory:gothic_boots", "spartanweaponry:iron_flanged_mace"]}, {"name": "Gate Ruin Veteran", "items": ["fantasy_weapons:weapon_watchdog_greatsword", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots", "spartanweaponry:iron_spear"]}], "S": [{"name": "Rampart Crusher Exalted", "items": ["spartanweaponry:netherite_battle_hammer", "fantasy_armor:golden_horns_helmet", "fantasy_armor:golden_horns_chestplate", "fantasy_armor:golden_horns_leggings", "fantasy_armor:golden_horns_boots", "spartanweaponry:diamond_flanged_mace"]}, {"name": "Gate Ruin Exalted", "items": ["fantasy_weapons:weapon_watchdog_greatsword", "fantasy_armor:crucible_knight_helmet", "fantasy_armor:crucible_knight_chestplate", "fantasy_armor:crucible_knight_leggings", "fantasy_armor:crucible_knight_boots", "spartanweaponry:diamond_spear"]}], "SS": [{"name": "Rampart Crusher Ascendant", "items": ["spartanweaponry:netherite_battle_hammer", "cataclysm:cursium_helmet", "cataclysm:cursium_chestplate", "cataclysm:cursium_leggings", "cataclysm:cursium_boots", "spartanweaponry:netherite_flanged_mace", "simplyswords:runic_greathammer", "minecraft:enchanted_golden_apple"]}, {"name": "Gate Ruin Ascendant", "items": ["fantasy_weapons:weapon_watchdog_greatsword", "cataclysm:ignitium_helmet", "cataclysm:ignitium_chestplate", "cataclysm:ignitium_leggings", "cataclysm:ignitium_boots", "spartanweaponry:netherite_spear", "fantasy_weapons:weapon_crucible_greatsword", "minecraft:enchanted_golden_apple"]}]},
+  "ranger": {"D": [{"name": "Hedge Bow", "items": ["spartanweaponry:iron_longbow", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:arrow"]}, {"name": "Outrider Bow", "items": ["minecraft:bow", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:spectral_arrow"]}], "C": [{"name": "Canopy Marksman", "items": ["spartanweaponry:steel_longbow", "minecraft:leather_helmet", "magistuarmory:lamellar_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:arrow"]}, {"name": "Border Longbow", "items": ["spartanfire:desert_myrmex_chitin_longbow", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:spectral_arrow"]}]},
+  "sharpshooter": {"B": [{"name": "High Perch", "items": ["spartanfire:dragon_bone_longbow", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "iceandfire:dragonbone_arrow"]}, {"name": "Long Glass", "items": ["spartanweaponry:steel_longbow", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:arrow"]}], "A": [{"name": "High Perch Veteran", "items": ["spartanfire:dragon_bone_longbow", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "iceandfire:dragonbone_arrow", "spartanweaponry:iron_dagger"]}, {"name": "Long Glass Veteran", "items": ["spartanweaponry:diamond_longbow", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:arrow", "spartanweaponry:iron_throwing_knife"]}], "S": [{"name": "High Perch Exalted", "items": ["spartanfire:dragon_bone_longbow", "fantasy_armor:gilded_hunt_helmet", "fantasy_armor:gilded_hunt_chestplate", "fantasy_armor:gilded_hunt_leggings", "fantasy_armor:gilded_hunt_boots", "iceandfire:dragonbone_arrow", "spartanweaponry:diamond_dagger", "minecraft:spectral_arrow"]}, {"name": "Long Glass Exalted", "items": ["spartanweaponry:netherite_longbow", "fantasy_armor:thief_helmet", "fantasy_armor:thief_chestplate", "fantasy_armor:thief_leggings", "fantasy_armor:thief_boots", "minecraft:arrow", "spartanweaponry:diamond_throwing_knife", "minecraft:spectral_arrow"]}], "SS": [{"name": "High Perch Ascendant", "items": ["spartanfire:dragon_bone_longbow", "fantasy_armor:forgotten_trace_helmet", "fantasy_armor:forgotten_trace_chestplate", "fantasy_armor:forgotten_trace_leggings", "fantasy_armor:forgotten_trace_boots", "iceandfire:dragonbone_arrow", "spartanweaponry:netherite_dagger", "minecraft:spectral_arrow", "minecraft:enchanted_golden_apple"]}, {"name": "Long Glass Ascendant", "items": ["spartanweaponry:netherite_longbow", "fantasy_armor:wind_worshipper_helmet", "fantasy_armor:wind_worshipper_chestplate", "fantasy_armor:wind_worshipper_leggings", "fantasy_armor:wind_worshipper_boots", "minecraft:arrow", "spartanweaponry:netherite_throwing_knife", "minecraft:spectral_arrow", "minecraft:enchanted_golden_apple"]}]},
+  "volley_captain": {"B": [{"name": "Standard Flight", "items": ["spartanfire:desert_myrmex_chitin_longbow", "magistuarmory:cuirassier_helmet", "magistuarmory:cuirassier_chestplate", "magistuarmory:cuirassier_leggings", "magistuarmory:cuirassier_boots", "minecraft:arrow"]}, {"name": "Signal Corps", "items": ["spartanweaponry:steel_longbow", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:spectral_arrow"]}], "A": [{"name": "Standard Flight Veteran", "items": ["spartanfire:desert_myrmex_chitin_longbow", "magistuarmory:cuirassier_helmet", "magistuarmory:cuirassier_chestplate", "magistuarmory:cuirassier_leggings", "magistuarmory:cuirassier_boots", "minecraft:arrow", "spartanweaponry:iron_dagger"]}, {"name": "Signal Corps Veteran", "items": ["spartanweaponry:diamond_longbow", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:spectral_arrow", "spartanweaponry:iron_throwing_knife"]}], "S": [{"name": "Standard Flight Exalted", "items": ["spartanfire:desert_myrmex_chitin_longbow", "fantasy_armor:hero_helmet", "fantasy_armor:hero_chestplate", "fantasy_armor:hero_leggings", "fantasy_armor:hero_boots", "minecraft:arrow", "spartanweaponry:diamond_dagger", "minecraft:firework_rocket"]}, {"name": "Signal Corps Exalted", "items": ["spartanweaponry:netherite_longbow", "fantasy_armor:sunset_wings_helmet", "fantasy_armor:sunset_wings_chestplate", "fantasy_armor:sunset_wings_leggings", "fantasy_armor:sunset_wings_boots", "minecraft:spectral_arrow", "spartanweaponry:diamond_throwing_knife", "minecraft:spyglass"]}], "SS": [{"name": "Standard Flight Ascendant", "items": ["spartanfire:desert_myrmex_chitin_longbow", "fantasy_armor:silver_knight_helmet", "fantasy_armor:silver_knight_chestplate", "fantasy_armor:silver_knight_leggings", "fantasy_armor:silver_knight_boots", "minecraft:arrow", "spartanweaponry:netherite_dagger", "minecraft:firework_rocket", "minecraft:enchanted_golden_apple"]}, {"name": "Signal Corps Ascendant", "items": ["spartanweaponry:netherite_longbow", "fantasy_armor:spark_of_dawn_helmet", "fantasy_armor:spark_of_dawn_chestplate", "fantasy_armor:spark_of_dawn_leggings", "fantasy_armor:spark_of_dawn_boots", "minecraft:spectral_arrow", "spartanweaponry:netherite_throwing_knife", "minecraft:spyglass", "minecraft:enchanted_golden_apple"]}]},
+  "arbalist": {"D": [{"name": "Wall Arbalest", "items": ["spartanweaponry:iron_heavy_crossbow", "minecraft:chainmail_helmet", "minecraft:chainmail_chestplate", "minecraft:chainmail_leggings", "minecraft:chainmail_boots", "spartanweaponry:bolt"]}, {"name": "Survey Crossbow", "items": ["minecraft:crossbow", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:arrow"]}], "C": [{"name": "Castle Windlass", "items": ["spartanweaponry:steel_heavy_crossbow", "minecraft:chainmail_helmet", "magistuarmory:brigandine_chestplate", "minecraft:chainmail_leggings", "minecraft:chainmail_boots", "spartanweaponry:bolt"]}, {"name": "Farwatch Crossbow", "items": ["minecraft:crossbow", "minecraft:iron_helmet", "magistuarmory:cuirassier_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:arrow"]}]},
+  "siege_marksman": {"B": [{"name": "Wall Piercer", "items": ["spartanfire:dragon_bone_heavy_crossbow", "minecraft:iron_helmet", "magistuarmory:gothic_chestplate", "magistuarmory:gothic_leggings", "magistuarmory:gothic_boots", "spartanweaponry:bolt"]}, {"name": "Crank Battery", "items": ["spartanweaponry:steel_heavy_crossbow", "magistuarmory:cuirassier_helmet", "magistuarmory:cuirassier_chestplate", "magistuarmory:cuirassier_leggings", "magistuarmory:cuirassier_boots", "spartanweaponry:bolt"]}], "A": [{"name": "Wall Piercer Veteran", "items": ["spartanfire:dragon_bone_heavy_crossbow", "minecraft:iron_helmet", "magistuarmory:gothic_chestplate", "magistuarmory:gothic_leggings", "magistuarmory:gothic_boots", "spartanweaponry:bolt", "spartanweaponry:iron_dagger"]}, {"name": "Crank Battery Veteran", "items": ["spartanweaponry:diamond_heavy_crossbow", "magistuarmory:cuirassier_helmet", "magistuarmory:cuirassier_chestplate", "magistuarmory:cuirassier_leggings", "magistuarmory:cuirassier_boots", "spartanweaponry:bolt", "spartanweaponry:iron_throwing_knife"]}], "S": [{"name": "Wall Piercer Exalted", "items": ["spartanfire:dragon_bone_heavy_crossbow", "fantasy_armor:old_knight_helmet", "fantasy_armor:old_knight_chestplate", "fantasy_armor:old_knight_leggings", "fantasy_armor:old_knight_boots", "spartanweaponry:bolt", "spartanweaponry:diamond_dagger", "minecraft:firework_rocket"]}, {"name": "Crank Battery Exalted", "items": ["spartanweaponry:netherite_heavy_crossbow", "fantasy_armor:silver_knight_helmet", "fantasy_armor:silver_knight_chestplate", "fantasy_armor:silver_knight_leggings", "fantasy_armor:silver_knight_boots", "spartanweaponry:bolt", "spartanweaponry:diamond_throwing_knife", "minecraft:firework_rocket"]}], "SS": [{"name": "Wall Piercer Ascendant", "items": ["spartanfire:dragon_bone_heavy_crossbow", "fantasy_armor:chess_board_knight_helmet", "fantasy_armor:chess_board_knight_chestplate", "fantasy_armor:chess_board_knight_leggings", "fantasy_armor:chess_board_knight_boots", "spartanweaponry:bolt", "spartanweaponry:netherite_dagger", "minecraft:firework_rocket", "minecraft:enchanted_golden_apple"]}, {"name": "Crank Battery Ascendant", "items": ["spartanweaponry:netherite_heavy_crossbow", "fantasy_armor:ornstein_helmet", "fantasy_armor:ornstein_chestplate", "fantasy_armor:ornstein_leggings", "fantasy_armor:ornstein_boots", "spartanweaponry:bolt", "spartanweaponry:netherite_throwing_knife", "minecraft:firework_rocket", "minecraft:enchanted_golden_apple"]}]},
+  "arcane_artillerist": {"B": [{"name": "Frost Prism", "items": ["spartanfire:iced_dragon_bone_heavy_crossbow", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "spartanweaponry:bolt"]}, {"name": "Heat Prism", "items": ["spartanfire:flamed_dragon_bone_heavy_crossbow", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "spartanweaponry:bolt"]}], "A": [{"name": "Frost Prism Veteran", "items": ["spartanfire:iced_dragon_bone_heavy_crossbow", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "spartanweaponry:bolt", "spartanweaponry:iron_dagger"]}, {"name": "Heat Prism Veteran", "items": ["spartanfire:flamed_dragon_bone_heavy_crossbow", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "spartanweaponry:bolt", "spartanweaponry:iron_throwing_knife"]}], "S": [{"name": "Frost Prism Exalted", "items": ["spartanfire:iced_dragon_bone_heavy_crossbow", "iceandfire:armor_sapphire_helmet", "iceandfire:armor_sapphire_chestplate", "iceandfire:armor_sapphire_leggings", "iceandfire:armor_sapphire_boots", "spartanweaponry:bolt", "spartanweaponry:diamond_dagger", "minecraft:spectral_arrow"]}, {"name": "Heat Prism Exalted", "items": ["spartanfire:flamed_dragon_bone_heavy_crossbow", "iceandfire:armor_red_helmet", "iceandfire:armor_red_chestplate", "iceandfire:armor_red_leggings", "iceandfire:armor_red_boots", "spartanweaponry:bolt", "spartanweaponry:diamond_throwing_knife", "minecraft:firework_rocket"]}], "SS": [{"name": "Frost Prism Ascendant", "items": ["spartanfire:iced_dragon_bone_heavy_crossbow", "iceandfire:dragonsteel_ice_helmet", "iceandfire:dragonsteel_ice_chestplate", "iceandfire:dragonsteel_ice_leggings", "iceandfire:dragonsteel_ice_boots", "spartanweaponry:bolt", "spartanweaponry:netherite_dagger", "minecraft:spectral_arrow", "minecraft:enchanted_golden_apple"]}, {"name": "Heat Prism Ascendant", "items": ["spartanfire:flamed_dragon_bone_heavy_crossbow", "iceandfire:dragonsteel_fire_helmet", "iceandfire:dragonsteel_fire_chestplate", "iceandfire:dragonsteel_fire_leggings", "iceandfire:dragonsteel_fire_boots", "spartanweaponry:bolt", "spartanweaponry:netherite_throwing_knife", "minecraft:firework_rocket", "minecraft:enchanted_golden_apple"]}]},
+  "skirmisher": {"D": [{"name": "Briar Runner", "items": ["spartanweaponry:stone_javelin", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots"]}, {"name": "Ridge Hunter", "items": ["spartanweaponry:stone_boomerang", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots"]}], "C": [{"name": "Thorn Javelin", "items": ["spartanweaponry:iron_javelin", "minecraft:leather_helmet", "magistuarmory:lamellar_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots"]}, {"name": "Ridgetop Thrower", "items": ["spartanweaponry:iron_boomerang", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots"]}]},
+  "windblade": {"B": [{"name": "Gale Runner", "items": ["spartanweaponry:steel_boomerang", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots"]}, {"name": "Sky Javelin", "items": ["spartanweaponry:steel_javelin", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots"]}], "A": [{"name": "Gale Runner Veteran", "items": ["spartanweaponry:diamond_boomerang", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "spartanweaponry:iron_dagger"]}, {"name": "Sky Javelin Veteran", "items": ["spartanweaponry:diamond_javelin", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "spartanweaponry:iron_throwing_knife"]}], "S": [{"name": "Gale Runner Exalted", "items": ["spartanweaponry:netherite_boomerang", "fantasy_armor:wind_worshipper_helmet", "fantasy_armor:wind_worshipper_chestplate", "fantasy_armor:wind_worshipper_leggings", "fantasy_armor:wind_worshipper_boots", "spartanweaponry:diamond_dagger", "minecraft:ender_pearl"]}, {"name": "Sky Javelin Exalted", "items": ["spartanweaponry:netherite_javelin", "fantasy_armor:evening_ghost_helmet", "fantasy_armor:evening_ghost_chestplate", "fantasy_armor:evening_ghost_leggings", "fantasy_armor:evening_ghost_boots", "spartanweaponry:diamond_throwing_knife", "minecraft:feather"]}], "SS": [{"name": "Gale Runner Ascendant", "items": ["spartanweaponry:netherite_boomerang", "fantasy_armor:sunset_wings_helmet", "fantasy_armor:sunset_wings_chestplate", "fantasy_armor:sunset_wings_leggings", "fantasy_armor:sunset_wings_boots", "spartanweaponry:netherite_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Sky Javelin Ascendant", "items": ["spartanweaponry:netherite_javelin", "fantasy_armor:wind_worshipper_helmet", "fantasy_armor:wind_worshipper_chestplate", "fantasy_armor:wind_worshipper_leggings", "fantasy_armor:wind_worshipper_boots", "spartanweaponry:netherite_throwing_knife", "minecraft:feather", "minecraft:enchanted_golden_apple"]}]},
+  "trailwarden": {"B": [{"name": "Oakline Hunter", "items": ["spartanfire:jungle_myrmex_chitin_longbow", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:arrow"]}, {"name": "Briar Keeper", "items": ["spartanweaponry:steel_javelin", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:cobweb"]}], "A": [{"name": "Oakline Hunter Veteran", "items": ["spartanfire:jungle_myrmex_chitin_longbow", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:arrow", "spartanweaponry:iron_dagger"]}, {"name": "Briar Keeper Veteran", "items": ["spartanweaponry:diamond_javelin", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:cobweb", "spartanweaponry:iron_throwing_knife"]}], "S": [{"name": "Oakline Hunter Exalted", "items": ["spartanfire:jungle_myrmex_chitin_longbow", "fantasy_armor:gilded_hunt_helmet", "fantasy_armor:gilded_hunt_chestplate", "fantasy_armor:gilded_hunt_leggings", "fantasy_armor:gilded_hunt_boots", "minecraft:arrow", "spartanweaponry:diamond_dagger", "minecraft:spyglass"]}, {"name": "Briar Keeper Exalted", "items": ["spartanweaponry:netherite_javelin", "fantasy_armor:forgotten_trace_helmet", "fantasy_armor:forgotten_trace_chestplate", "fantasy_armor:forgotten_trace_leggings", "fantasy_armor:forgotten_trace_boots", "minecraft:cobweb", "spartanweaponry:diamond_throwing_knife"]}], "SS": [{"name": "Oakline Hunter Ascendant", "items": ["spartanfire:jungle_myrmex_chitin_longbow", "iceandfire:myrmex_jungle_helmet", "iceandfire:myrmex_jungle_chestplate", "iceandfire:myrmex_jungle_leggings", "iceandfire:myrmex_jungle_boots", "minecraft:arrow", "spartanweaponry:netherite_dagger", "minecraft:spyglass", "minecraft:enchanted_golden_apple"]}, {"name": "Briar Keeper Ascendant", "items": ["spartanweaponry:netherite_javelin", "fantasy_armor:gilded_hunt_helmet", "fantasy_armor:gilded_hunt_chestplate", "fantasy_armor:gilded_hunt_leggings", "fantasy_armor:gilded_hunt_boots", "minecraft:cobweb", "spartanweaponry:netherite_throwing_knife", "minecraft:enchanted_golden_apple"]}]},
+  "elementalist": {"D": [{"name": "Emberglass Caster", "items": ["spartanweaponry:stone_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Stormglass Adept", "items": ["spartanweaponry:stone_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Field Conduit", "items": ["spartanweaponry:stone_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "C": [{"name": "Glassfire Adept", "items": ["spartanweaponry:iron_quarterstaff", "irons_spellbooks:wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Tempest Channeler", "items": ["spartanweaponry:iron_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "minecraft:leather_boots"]}, {"name": "Warded Conduit", "items": ["spartanweaponry:iron_parrying_dagger", "irons_spellbooks:wandering_magician_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}]},
+  "pyrostorm": {"B": [{"name": "Wildfire Scribe", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Thunder Crucible", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Storm Ward", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Wildfire Scribe Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Thunder Crucible Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Storm Ward Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Wildfire Scribe Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Thunder Crucible Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Storm Ward Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Wildfire Scribe Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Thunder Crucible Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Storm Ward Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "tidefrost": {"B": [{"name": "Glacier Adept", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Tide Carver", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Rime Ward", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Glacier Adept Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Tide Carver Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Rime Ward Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Glacier Adept Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Tide Carver Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Rime Ward Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Glacier Adept Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Tide Carver Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Rime Ward Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "mystic": {"D": [{"name": "Pilgrim Keeper", "items": ["spartanweaponry:stone_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Reliquary Scribe", "items": ["spartanweaponry:stone_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Sanctum Ward", "items": ["spartanweaponry:stone_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "C": [{"name": "Pilgrim Cantor", "items": ["spartanweaponry:iron_quarterstaff", "irons_spellbooks:wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Reliquary Keeper", "items": ["spartanweaponry:iron_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "minecraft:leather_boots"]}, {"name": "Sanctum Guardian", "items": ["spartanweaponry:iron_parrying_dagger", "irons_spellbooks:wandering_magician_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}]},
+  "lightweaver": {"B": [{"name": "Dawn Cantor", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Beacon Knight", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Sun Reliquary", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Dawn Cantor Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Beacon Knight Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Sun Reliquary Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Dawn Cantor Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Beacon Knight Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Sun Reliquary Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Dawn Cantor Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Beacon Knight Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Sun Reliquary Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "wildspeaker": {"B": [{"name": "Thorn Channeler", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Root Sentinel", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Grove Ward", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Thorn Channeler Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Root Sentinel Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Grove Ward Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Thorn Channeler Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Root Sentinel Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Grove Ward Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Thorn Channeler Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Root Sentinel Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Grove Ward Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "warlock": {"D": [{"name": "Hex Librarian", "items": ["spartanweaponry:stone_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Coven Blade", "items": ["spartanweaponry:stone_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Pact Warden", "items": ["spartanweaponry:stone_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "C": [{"name": "Hex Archivist", "items": ["spartanweaponry:iron_quarterstaff", "irons_spellbooks:wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Coven Fencer", "items": ["spartanweaponry:iron_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "minecraft:leather_boots"]}, {"name": "Pact Keeper", "items": ["spartanweaponry:iron_parrying_dagger", "irons_spellbooks:wandering_magician_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}]},
+  "bloodmancer": {"B": [{"name": "Scarlet Scribe", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Bloodletter", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Sanguine Ward", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Scarlet Scribe Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Bloodletter Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Sanguine Ward Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Scarlet Scribe Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Bloodletter Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Sanguine Ward Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Scarlet Scribe Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Bloodletter Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Sanguine Ward Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "necromancer": {"B": [{"name": "Grave Archivist", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Bone Harvester", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Ossuary Guard", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Grave Archivist Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Bone Harvester Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Ossuary Guard Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Grave Archivist Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Bone Harvester Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Ossuary Guard Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Grave Archivist Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Bone Harvester Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Ossuary Guard Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "abyss_warlock": {"B": [{"name": "Abyss Scribe", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Maw Blade", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Rift Reliquary", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Abyss Scribe Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Maw Blade Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Rift Reliquary Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Abyss Scribe Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Maw Blade Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Rift Reliquary Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Abyss Scribe Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Maw Blade Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Rift Reliquary Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "voidcaller": {"B": [{"name": "Horizon Reader", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Null Fencer", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Singularity Ward", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Horizon Reader Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Null Fencer Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Singularity Ward Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Horizon Reader Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Null Fencer Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Singularity Ward Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Horizon Reader Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Null Fencer Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Singularity Ward Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "artificer": {"D": [{"name": "Copperwright", "items": ["spartanweaponry:stone_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Runic Technician", "items": ["spartanweaponry:stone_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Field Mechanic", "items": ["spartanweaponry:stone_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "C": [{"name": "Bronze Machinist", "items": ["spartanweaponry:iron_quarterstaff", "irons_spellbooks:wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Runic Fabricator", "items": ["spartanweaponry:iron_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "minecraft:leather_boots"]}, {"name": "Workshop Warden", "items": ["spartanweaponry:iron_parrying_dagger", "irons_spellbooks:wandering_magician_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}]},
+  "machinist": {"B": [{"name": "Field Welder", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Rivet Lancer", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Siege Technician", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Field Welder Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Rivet Lancer Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Siege Technician Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Field Welder Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Rivet Lancer Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Siege Technician Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Field Welder Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Rivet Lancer Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Siege Technician Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "arc_artillerist": {"B": [{"name": "Coil Operator", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Rail Mechanic", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Circuit Warden", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Coil Operator Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Rail Mechanic Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Circuit Warden Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Coil Operator Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Rail Mechanic Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Circuit Warden Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Coil Operator Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Rail Mechanic Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Circuit Warden Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "battlemage": {"D": [{"name": "Arcblade", "items": ["spartanweaponry:stone_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Rune Lancer", "items": ["spartanweaponry:stone_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Ward Duelist", "items": ["spartanweaponry:stone_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "C": [{"name": "Runeblade Adept", "items": ["spartanweaponry:iron_quarterstaff", "irons_spellbooks:wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Aether Fencer", "items": ["spartanweaponry:iron_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "minecraft:leather_boots"]}, {"name": "Ward Captain", "items": ["spartanweaponry:iron_parrying_dagger", "irons_spellbooks:wandering_magician_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}]},
+  "spellblade": {"B": [{"name": "Rune Weaver", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Spellsteel Fencer", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Forge Ward", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Rune Weaver Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Spellsteel Fencer Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Forge Ward Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Rune Weaver Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Spellsteel Fencer Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Forge Ward Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Rune Weaver Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Spellsteel Fencer Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Forge Ward Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "invoker": {"B": [{"name": "Conclave Scribe", "items": ["spartanweaponry:steel_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots"]}, {"name": "Glyph Duelist", "items": ["spartanweaponry:steel_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots"]}, {"name": "Court Ward", "items": ["spartanweaponry:steel_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield"]}], "A": [{"name": "Conclave Scribe Veteran", "items": ["spartanweaponry:diamond_quarterstaff", "irons_spellbooks:wizard_helmet", "irons_spellbooks:wizard_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Glyph Duelist Veteran", "items": ["spartanweaponry:diamond_rapier", "@affinity_helmet", "@affinity_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "spartanweaponry:iron_quarterstaff"]}, {"name": "Court Ward Veteran", "items": ["spartanweaponry:diamond_parrying_dagger", "minecraft:iron_helmet", "@affinity_chestplate", "minecraft:chainmail_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:iron_rapier"]}], "S": [{"name": "Conclave Scribe Exalted", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl"]}, {"name": "Glyph Duelist Exalted", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "fantasy_armor:wandering_wizard_boots", "spartanweaponry:diamond_quarterstaff", "minecraft:experience_bottle"]}, {"name": "Court Ward Exalted", "items": ["spartanweaponry:netherite_parrying_dagger", "fantasy_armor:wandering_wizard_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:diamond_rapier"]}], "SS": [{"name": "Conclave Scribe Ascendant", "items": ["spartanweaponry:netherite_quarterstaff", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Glyph Duelist Ascendant", "items": ["spartanweaponry:netherite_rapier", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "spartanweaponry:netherite_quarterstaff", "minecraft:experience_bottle", "minecraft:enchanted_golden_apple"]}, {"name": "Court Ward Ascendant", "items": ["spartanweaponry:netherite_parrying_dagger", "@affinity_helmet", "@affinity_chestplate", "@affinity_leggings", "@affinity_boots", "minecraft:shield", "spartanweaponry:netherite_rapier", "minecraft:enchanted_golden_apple"]}]},
+  "infiltrator": {"D": [{"name": "Alley Knives", "items": ["spartanweaponry:stone_dagger", "samurai_dynasty:iron_ninja_helmet", "samurai_dynasty:iron_ninja_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_ninja_boots", "spartanweaponry:stone_throwing_knife"]}, {"name": "Lantern Snuffer", "items": ["magistuarmory:stone_stylet", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:ender_pearl"]}], "C": [{"name": "Silent Blades", "items": ["spartanweaponry:iron_dagger", "samurai_dynasty:iron_ninja_helmet", "samurai_dynasty:iron_ninja_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_ninja_boots", "spartanweaponry:iron_throwing_knife", "minecraft:ender_pearl"]}, {"name": "Lampblack Cutpurse", "items": ["magistuarmory:iron_stylet", "minecraft:leather_helmet", "magistuarmory:brigandine_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:ender_pearl"]}]},
+  "assassin": {"B": [{"name": "Quiet Hand", "items": ["fantasy_weapons:weapon_misericorde", "fantasy_armor:thief_helmet", "fantasy_armor:thief_chestplate", "fantasy_armor:thief_leggings", "fantasy_armor:thief_boots"]}, {"name": "Black Ledger", "items": ["spartanweaponry:steel_throwing_knife", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots", "spartanweaponry:steel_dagger"]}], "A": [{"name": "Quiet Hand Veteran", "items": ["fantasy_weapons:weapon_misericorde", "fantasy_armor:thief_helmet", "fantasy_armor:thief_chestplate", "fantasy_armor:thief_leggings", "fantasy_armor:thief_boots", "spartanweaponry:iron_throwing_knife"]}, {"name": "Black Ledger Veteran", "items": ["spartanweaponry:diamond_throwing_knife", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots", "spartanweaponry:diamond_dagger", "spartanweaponry:iron_parrying_dagger"]}], "S": [{"name": "Quiet Hand Exalted", "items": ["fantasy_weapons:weapon_misericorde", "fantasy_armor:thief_helmet", "fantasy_armor:thief_chestplate", "fantasy_armor:thief_leggings", "fantasy_armor:thief_boots", "spartanweaponry:diamond_throwing_knife", "minecraft:ender_pearl"]}, {"name": "Black Ledger Exalted", "items": ["spartanweaponry:netherite_throwing_knife", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots", "spartanweaponry:netherite_dagger", "spartanweaponry:diamond_parrying_dagger", "minecraft:ender_pearl", "minecraft:cobweb"]}], "SS": [{"name": "Quiet Hand Ascendant", "items": ["fantasy_weapons:weapon_misericorde", "samurai_dynasty:netherite_ninja_helmet", "samurai_dynasty:netherite_ninja_chestplate", "samurai_dynasty:netherite_samurai_leggings", "samurai_dynasty:netherite_ninja_boots", "spartanweaponry:netherite_throwing_knife", "fantasy_weapons:weapon_fog_guard_dagger", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Black Ledger Ascendant", "items": ["spartanweaponry:netherite_throwing_knife", "fantasy_armor:evening_ghost_helmet", "fantasy_armor:evening_ghost_chestplate", "fantasy_armor:evening_ghost_leggings", "fantasy_armor:evening_ghost_boots", "spartanweaponry:netherite_dagger", "spartanweaponry:netherite_parrying_dagger", "minecraft:ender_pearl", "minecraft:cobweb", "minecraft:enchanted_golden_apple"]}]},
+  "shadow_shinobi": {"B": [{"name": "Ink Runner", "items": ["fantasy_weapons:weapon_wakizashi", "fantasy_armor:evening_ghost_helmet", "fantasy_armor:evening_ghost_chestplate", "fantasy_armor:evening_ghost_leggings", "fantasy_armor:evening_ghost_boots"]}, {"name": "Midnight Courier", "items": ["spartanweaponry:steel_katana", "samurai_dynasty:iron_ninja_helmet", "samurai_dynasty:iron_ninja_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_ninja_boots", "minecraft:ender_pearl"]}], "A": [{"name": "Ink Runner Veteran", "items": ["fantasy_weapons:weapon_wakizashi", "fantasy_armor:evening_ghost_helmet", "fantasy_armor:evening_ghost_chestplate", "fantasy_armor:evening_ghost_leggings", "fantasy_armor:evening_ghost_boots", "spartanweaponry:iron_throwing_knife"]}, {"name": "Midnight Courier Veteran", "items": ["spartanweaponry:diamond_katana", "samurai_dynasty:diamond_ninja_helmet", "samurai_dynasty:diamond_ninja_chestplate", "samurai_dynasty:diamond_samurai_leggings", "samurai_dynasty:diamond_ninja_boots", "minecraft:ender_pearl", "spartanweaponry:iron_parrying_dagger"]}], "S": [{"name": "Ink Runner Exalted", "items": ["fantasy_weapons:weapon_wakizashi", "fantasy_armor:evening_ghost_helmet", "fantasy_armor:evening_ghost_chestplate", "fantasy_armor:evening_ghost_leggings", "fantasy_armor:evening_ghost_boots", "spartanweaponry:diamond_throwing_knife", "minecraft:ender_pearl"]}, {"name": "Midnight Courier Exalted", "items": ["spartanweaponry:netherite_katana", "samurai_dynasty:netherite_ninja_helmet", "samurai_dynasty:netherite_ninja_chestplate", "samurai_dynasty:netherite_samurai_leggings", "samurai_dynasty:netherite_ninja_boots", "minecraft:ender_pearl", "spartanweaponry:diamond_parrying_dagger", "minecraft:cobweb"]}], "SS": [{"name": "Ink Runner Ascendant", "items": ["fantasy_weapons:weapon_wakizashi", "fantasy_armor:dark_cover_helmet", "fantasy_armor:dark_cover_chestplate", "fantasy_armor:dark_cover_leggings", "fantasy_armor:dark_cover_boots", "spartanweaponry:netherite_throwing_knife", "fantasy_weapons:weapon_black_katana", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Midnight Courier Ascendant", "items": ["spartanweaponry:netherite_katana", "samurai_dynasty:gray_samurai_helmet", "samurai_dynasty:gray_samurai_chestplate", "samurai_dynasty:gray_samurai_leggings", "samurai_dynasty:gray_samurai_boots", "minecraft:ender_pearl", "spartanweaponry:netherite_parrying_dagger", "minecraft:cobweb", "minecraft:enchanted_golden_apple"]}]},
+  "duelist": {"D": [{"name": "Guild Fencer", "items": ["spartanweaponry:stone_rapier", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "spartanweaponry:stone_parrying_dagger"]}, {"name": "Rooftop Fencer", "items": ["spartanweaponry:stone_saber", "samurai_dynasty:iron_ninja_helmet", "samurai_dynasty:iron_ninja_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_ninja_boots"]}], "C": [{"name": "Guild Champion", "items": ["spartanweaponry:iron_rapier", "minecraft:iron_helmet", "magistuarmory:cuirassier_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "spartanweaponry:iron_parrying_dagger"]}, {"name": "Roofline Champion", "items": ["spartanweaponry:iron_saber", "samurai_dynasty:iron_ninja_helmet", "samurai_dynasty:iron_ninja_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_ninja_boots", "spartanweaponry:iron_parrying_dagger"]}]},
+  "blade_dancer": {"B": [{"name": "Silk Court", "items": ["fantasy_weapons:weapon_dancing_blade_of_ranah", "fantasy_armor:lady_maria_helmet", "fantasy_armor:lady_maria_chestplate", "fantasy_armor:lady_maria_leggings", "fantasy_armor:lady_maria_boots"]}, {"name": "Ribbon Duelist", "items": ["spartanweaponry:steel_saber", "samurai_dynasty:iron_samurai_helmet", "samurai_dynasty:iron_samurai_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_samurai_boots"]}], "A": [{"name": "Silk Court Veteran", "items": ["fantasy_weapons:weapon_dancing_blade_of_ranah", "fantasy_armor:lady_maria_helmet", "fantasy_armor:lady_maria_chestplate", "fantasy_armor:lady_maria_leggings", "fantasy_armor:lady_maria_boots", "spartanweaponry:iron_throwing_knife"]}, {"name": "Ribbon Duelist Veteran", "items": ["spartanweaponry:diamond_saber", "samurai_dynasty:diamond_samurai_helmet", "samurai_dynasty:diamond_samurai_chestplate", "samurai_dynasty:diamond_samurai_leggings", "samurai_dynasty:diamond_samurai_boots", "spartanweaponry:iron_parrying_dagger"]}], "S": [{"name": "Silk Court Exalted", "items": ["fantasy_weapons:weapon_dancing_blade_of_ranah", "fantasy_armor:lady_maria_helmet", "fantasy_armor:lady_maria_chestplate", "fantasy_armor:lady_maria_leggings", "fantasy_armor:lady_maria_boots", "spartanweaponry:diamond_throwing_knife", "minecraft:ender_pearl"]}, {"name": "Ribbon Duelist Exalted", "items": ["spartanweaponry:netherite_saber", "samurai_dynasty:netherite_samurai_helmet", "samurai_dynasty:netherite_samurai_chestplate", "samurai_dynasty:netherite_samurai_leggings", "samurai_dynasty:netherite_samurai_boots", "spartanweaponry:diamond_parrying_dagger", "minecraft:cobweb"]}], "SS": [{"name": "Silk Court Ascendant", "items": ["fantasy_weapons:weapon_dancing_blade_of_ranah", "fantasy_armor:malenia_helmet", "fantasy_armor:malenia_chestplate", "fantasy_armor:malenia_leggings", "fantasy_armor:malenia_boots", "spartanweaponry:netherite_throwing_knife", "simplyswords:runic_twinblade", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Ribbon Duelist Ascendant", "items": ["spartanweaponry:netherite_saber", "samurai_dynasty:netherite_samurai_helmet_master", "samurai_dynasty:netherite_samurai_chestplate_master", "samurai_dynasty:netherite_samurai_leggings_master", "samurai_dynasty:netherite_samurai_boots_master", "spartanweaponry:netherite_parrying_dagger", "fantasy_weapons:weapon_dancing_blade_of_ranah", "minecraft:cobweb", "minecraft:enchanted_golden_apple"]}]},
+  "soul_duelist": {"B": [{"name": "Mirror Court", "items": ["fantasy_weapons:weapon_generic_rapier", "fantasy_armor:twinned_helmet", "fantasy_armor:twinned_chestplate", "fantasy_armor:twinned_leggings", "fantasy_armor:twinned_boots"]}, {"name": "Spirit Foil", "items": ["spartanweaponry:steel_rapier", "fantasy_armor:evening_ghost_helmet", "fantasy_armor:evening_ghost_chestplate", "fantasy_armor:evening_ghost_leggings", "fantasy_armor:evening_ghost_boots", "spartanweaponry:steel_parrying_dagger"]}], "A": [{"name": "Mirror Court Veteran", "items": ["fantasy_weapons:weapon_generic_rapier", "fantasy_armor:twinned_helmet", "fantasy_armor:twinned_chestplate", "fantasy_armor:twinned_leggings", "fantasy_armor:twinned_boots", "spartanweaponry:iron_throwing_knife"]}, {"name": "Spirit Foil Veteran", "items": ["spartanweaponry:diamond_rapier", "fantasy_armor:evening_ghost_helmet", "fantasy_armor:evening_ghost_chestplate", "fantasy_armor:evening_ghost_leggings", "fantasy_armor:evening_ghost_boots", "spartanweaponry:diamond_parrying_dagger", "spartanweaponry:iron_parrying_dagger"]}], "S": [{"name": "Mirror Court Exalted", "items": ["fantasy_weapons:weapon_generic_rapier", "fantasy_armor:twinned_helmet", "fantasy_armor:twinned_chestplate", "fantasy_armor:twinned_leggings", "fantasy_armor:twinned_boots", "spartanweaponry:diamond_throwing_knife", "minecraft:ender_pearl"]}, {"name": "Spirit Foil Exalted", "items": ["spartanweaponry:netherite_rapier", "fantasy_armor:evening_ghost_helmet", "fantasy_armor:evening_ghost_chestplate", "fantasy_armor:evening_ghost_leggings", "fantasy_armor:evening_ghost_boots", "spartanweaponry:netherite_parrying_dagger", "spartanweaponry:diamond_parrying_dagger", "minecraft:cobweb"]}], "SS": [{"name": "Mirror Court Ascendant", "items": ["fantasy_weapons:weapon_generic_rapier", "fantasy_armor:redeemer_helmet", "fantasy_armor:redeemer_chestplate", "fantasy_armor:redeemer_leggings", "fantasy_armor:redeemer_boots", "spartanweaponry:netherite_throwing_knife", "simplyswords:runic_rapier", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Spirit Foil Ascendant", "items": ["spartanweaponry:netherite_rapier", "fantasy_armor:twinned_helmet", "fantasy_armor:twinned_chestplate", "fantasy_armor:twinned_leggings", "fantasy_armor:twinned_boots", "spartanweaponry:netherite_parrying_dagger", "spartanweaponry:netherite_dagger", "fantasy_weapons:weapon_generic_rapier", "minecraft:cobweb", "minecraft:enchanted_golden_apple"]}]},
+  "saboteur": {"D": [{"name": "Wire Cutter", "items": ["spartanweaponry:stone_throwing_knife", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:cobweb"]}, {"name": "Ratcatcher", "items": ["magistuarmory:stone_katzbalger", "minecraft:iron_helmet", "magistuarmory:lamellar_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:fermented_spider_eye"]}], "C": [{"name": "Tripline Cutler", "items": ["spartanweaponry:iron_throwing_knife", "minecraft:leather_helmet", "magistuarmory:lamellar_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:cobweb"]}, {"name": "Plague Runner", "items": ["magistuarmory:iron_katzbalger", "minecraft:iron_helmet", "magistuarmory:brigandine_chestplate", "minecraft:iron_leggings", "magistuarmory:lamellar_boots", "minecraft:fermented_spider_eye"]}]},
+  "poisoner": {"B": [{"name": "Viper Alchemist", "items": ["fantasy_weapons:weapon_spider_fang", "fantasy_armor:fog_guard_helmet", "fantasy_armor:fog_guard_chestplate", "fantasy_armor:fog_guard_leggings", "fantasy_armor:fog_guard_boots"]}, {"name": "Black Vial", "items": ["spartanweaponry:steel_throwing_knife", "fantasy_armor:thief_helmet", "fantasy_armor:thief_chestplate", "fantasy_armor:thief_leggings", "fantasy_armor:thief_boots", "minecraft:fermented_spider_eye"]}], "A": [{"name": "Viper Alchemist Veteran", "items": ["fantasy_weapons:weapon_spider_fang", "fantasy_armor:fog_guard_helmet", "fantasy_armor:fog_guard_chestplate", "fantasy_armor:fog_guard_leggings", "fantasy_armor:fog_guard_boots", "spartanweaponry:iron_throwing_knife"]}, {"name": "Black Vial Veteran", "items": ["spartanweaponry:diamond_throwing_knife", "fantasy_armor:thief_helmet", "fantasy_armor:thief_chestplate", "fantasy_armor:thief_leggings", "fantasy_armor:thief_boots", "minecraft:fermented_spider_eye", "spartanweaponry:iron_parrying_dagger"]}], "S": [{"name": "Viper Alchemist Exalted", "items": ["fantasy_weapons:weapon_spider_fang", "fantasy_armor:fog_guard_helmet", "fantasy_armor:fog_guard_chestplate", "fantasy_armor:fog_guard_leggings", "fantasy_armor:fog_guard_boots", "spartanweaponry:diamond_throwing_knife", "minecraft:fermented_spider_eye", "minecraft:ender_pearl"]}, {"name": "Black Vial Exalted", "items": ["spartanweaponry:netherite_throwing_knife", "fantasy_armor:thief_helmet", "fantasy_armor:thief_chestplate", "fantasy_armor:thief_leggings", "fantasy_armor:thief_boots", "minecraft:fermented_spider_eye", "spartanweaponry:diamond_parrying_dagger", "minecraft:cobweb"]}], "SS": [{"name": "Viper Alchemist Ascendant", "items": ["fantasy_weapons:weapon_spider_fang", "iceandfire:myrmex_jungle_helmet", "iceandfire:myrmex_jungle_chestplate", "iceandfire:myrmex_jungle_leggings", "iceandfire:myrmex_jungle_boots", "spartanweaponry:netherite_throwing_knife", "minecraft:fermented_spider_eye", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Black Vial Ascendant", "items": ["spartanweaponry:netherite_throwing_knife", "iceandfire:deathworm_red_helmet", "iceandfire:deathworm_red_chestplate", "iceandfire:deathworm_red_leggings", "iceandfire:deathworm_red_boots", "minecraft:fermented_spider_eye", "spartanweaponry:netherite_parrying_dagger", "fantasy_weapons:weapon_spider_fang", "minecraft:cobweb", "minecraft:enchanted_golden_apple"]}]},
+  "trapmaster": {"B": [{"name": "Tripwire Runner", "items": ["spartanweaponry:steel_dagger", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:cobweb"]}, {"name": "Gear Snare", "items": ["magistuarmory:steel_stylet", "samurai_dynasty:iron_ninja_helmet", "samurai_dynasty:iron_ninja_chestplate", "samurai_dynasty:iron_samurai_leggings", "samurai_dynasty:iron_ninja_boots", "minecraft:tripwire_hook"]}], "A": [{"name": "Tripwire Runner Veteran", "items": ["spartanweaponry:diamond_dagger", "minecraft:leather_helmet", "magistuarmory:gambeson_chestplate", "minecraft:leather_leggings", "magistuarmory:gambeson_boots", "minecraft:cobweb", "spartanweaponry:iron_throwing_knife"]}, {"name": "Gear Snare Veteran", "items": ["magistuarmory:diamond_stylet", "samurai_dynasty:diamond_ninja_helmet", "samurai_dynasty:diamond_ninja_chestplate", "samurai_dynasty:diamond_samurai_leggings", "samurai_dynasty:diamond_ninja_boots", "minecraft:tripwire_hook", "spartanweaponry:iron_parrying_dagger"]}], "S": [{"name": "Tripwire Runner Exalted", "items": ["spartanweaponry:netherite_dagger", "fantasy_armor:thief_helmet", "fantasy_armor:thief_chestplate", "fantasy_armor:thief_leggings", "fantasy_armor:thief_boots", "minecraft:cobweb", "spartanweaponry:diamond_throwing_knife", "minecraft:tripwire_hook", "minecraft:ender_pearl"]}, {"name": "Gear Snare Exalted", "items": ["magistuarmory:netherite_stylet", "samurai_dynasty:netherite_ninja_helmet", "samurai_dynasty:netherite_ninja_chestplate", "samurai_dynasty:netherite_samurai_leggings", "samurai_dynasty:netherite_ninja_boots", "minecraft:tripwire_hook", "spartanweaponry:diamond_parrying_dagger", "minecraft:cobweb"]}], "SS": [{"name": "Tripwire Runner Ascendant", "items": ["spartanweaponry:netherite_dagger", "fantasy_armor:forgotten_trace_helmet", "fantasy_armor:forgotten_trace_chestplate", "fantasy_armor:forgotten_trace_leggings", "fantasy_armor:forgotten_trace_boots", "minecraft:cobweb", "spartanweaponry:netherite_throwing_knife", "minecraft:tripwire_hook", "minecraft:ender_pearl", "minecraft:enchanted_golden_apple"]}, {"name": "Gear Snare Ascendant", "items": ["magistuarmory:netherite_stylet", "fantasy_armor:fog_guard_helmet", "fantasy_armor:fog_guard_chestplate", "fantasy_armor:fog_guard_leggings", "fantasy_armor:fog_guard_boots", "minecraft:tripwire_hook", "spartanweaponry:netherite_parrying_dagger", "minecraft:cobweb", "minecraft:enchanted_golden_apple"]}]},
+  "creature_angel": {
+    "D": [
+      {
+        "name": "Pilgrim",
+        "items": [
+          "magistuarmory:stone_shortsword",
+          "magistuarmory:coif",
+          "magistuarmory:gambeson_chestplate",
+          "magistuarmory:pantyhose",
+          "magistuarmory:gambeson_boots"
+        ]
+      },
+      {
+        "name": "Dawn Spear",
+        "items": [
+          "spartanweaponry:stone_spear",
+          "minecraft:leather_helmet",
+          "minecraft:leather_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots",
+          "magistuarmory:stone_buckler"
+        ]
+      },
+      {
+        "name": "Lantern Acolyte",
+        "items": [
+          "spartanweaponry:wooden_quarterstaff",
+          "minecraft:leather_helmet",
+          "minecraft:leather_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots",
+          "irons_spellbooks:copper_spell_book"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "name": "Sentinel",
+        "items": [
+          "magistuarmory:iron_shortsword",
+          "magistuarmory:rustedchainmail_helmet",
+          "magistuarmory:rustedchainmail_chestplate",
+          "magistuarmory:rustedchainmail_leggings",
+          "magistuarmory:rustedchainmail_boots",
+          "magistuarmory:iron_buckler"
+        ]
+      },
+      {
+        "name": "Dawn Lancer",
+        "items": [
+          "spartanweaponry:iron_spear",
+          "minecraft:chainmail_helmet",
+          "minecraft:chainmail_chestplate",
+          "minecraft:chainmail_leggings",
+          "minecraft:chainmail_boots",
+          "magistuarmory:stone_heatershield"
+        ]
+      },
+      {
+        "name": "Beacon Keeper",
+        "items": [
+          "spartanweaponry:iron_quarterstaff",
+          "magistuarmory:coif",
+          "magistuarmory:gambeson_chestplate",
+          "minecraft:chainmail_leggings",
+          "minecraft:chainmail_boots",
+          "irons_spellbooks:iron_spell_book"
+        ]
+      }
+    ]
+  },
+  "creature_undead": {
+    "D": [
+      {
+        "name": "Grave Wrap",
+        "items": [
+          "spartanweaponry:stone_battleaxe",
+          "magistuarmory:rustedbarbute",
+          "minecraft:leather_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots"
+        ]
+      },
+      {
+        "name": "Ashbound",
+        "items": [
+          "magistuarmory:stone_ranseur",
+          "magistuarmory:coif",
+          "magistuarmory:gambeson_chestplate",
+          "magistuarmory:pantyhose",
+          "magistuarmory:gambeson_boots"
+        ]
+      },
+      {
+        "name": "Bone Acolyte",
+        "items": [
+          "spartanweaponry:stone_quarterstaff",
+          "minecraft:leather_helmet",
+          "minecraft:leather_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots",
+          "irons_spellbooks:copper_spell_book"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "name": "Grave Warden",
+        "items": [
+          "spartanweaponry:iron_battleaxe",
+          "magistuarmory:rustedchainmail_helmet",
+          "magistuarmory:rustedchainmail_chestplate",
+          "magistuarmory:rustedchainmail_leggings",
+          "magistuarmory:rustedchainmail_boots",
+          "magistuarmory:iron_roundshield"
+        ]
+      },
+      {
+        "name": "Eclipse Revenant",
+        "items": [
+          "magistuarmory:iron_ranseur",
+          "magistuarmory:rustednorman_helmet",
+          "magistuarmory:rustedcrusader_chestplate",
+          "minecraft:chainmail_leggings",
+          "minecraft:chainmail_boots"
+        ]
+      },
+      {
+        "name": "Crypt Scribe",
+        "items": [
+          "spartanweaponry:iron_quarterstaff",
+          "magistuarmory:coif",
+          "magistuarmory:gambeson_chestplate",
+          "minecraft:chainmail_leggings",
+          "minecraft:iron_boots",
+          "irons_spellbooks:iron_spell_book"
+        ]
+      }
+    ]
+  },
+  "creature_archangel": {
+    "B": [
+      {
+        "name": "Lightbrand B",
+        "items": [
+          "fantasy_weapons:weapon_hero_claymore",
+          "fantasy_armor:hero_helmet",
+          "fantasy_armor:hero_chestplate",
+          "fantasy_armor:hero_leggings",
+          "fantasy_armor:hero_boots",
+          "irons_spellbooks:villager_spell_book"
+        ]
+      },
+      {
+        "name": "Aureole B",
+        "items": [
+          "irons_spellbooks:amethyst_rapier",
+          "irons_spellbooks:priest_helmet",
+          "irons_spellbooks:priest_chestplate",
+          "irons_spellbooks:priest_leggings",
+          "irons_spellbooks:priest_boots",
+          "irons_spellbooks:iron_spell_book"
+        ]
+      },
+      {
+        "name": "Seraph Lancer B",
+        "items": [
+          "spartanweaponry:steel_halberd",
+          "fantasy_armor:eclipse_soldier_helmet",
+          "fantasy_armor:eclipse_soldier_chestplate",
+          "fantasy_armor:eclipse_soldier_leggings",
+          "fantasy_armor:eclipse_soldier_boots"
+        ]
+      },
+      {
+        "name": "Gilded Intercessor B",
+        "items": [
+          "fantasy_weapons:weapon_golden_halberd",
+          "fantasy_armor:golden_horns_helmet",
+          "fantasy_armor:golden_horns_chestplate",
+          "fantasy_armor:golden_horns_leggings",
+          "fantasy_armor:golden_horns_boots",
+          "magistuarmory:steel_heatershield"
+        ]
+      },
+      {
+        "name": "Celestial Sentinel B",
+        "items": [
+          "spartanweaponry:steel_warhammer",
+          "fantasy_armor:twinned_helmet",
+          "fantasy_armor:twinned_chestplate",
+          "fantasy_armor:twinned_leggings",
+          "fantasy_armor:twinned_boots"
+        ]
+      }
+    ],
+    "A": [
+      {
+        "name": "Lightbrand A",
+        "items": [
+          "fantasy_weapons:weapon_sunset_wings_claymore",
+          "fantasy_armor:sunset_wings_helmet",
+          "fantasy_armor:sunset_wings_chestplate",
+          "fantasy_armor:sunset_wings_leggings",
+          "fantasy_armor:sunset_wings_boots",
+          "irons_spellbooks:diamond_spell_book"
+        ]
+      },
+      {
+        "name": "Aureole A",
+        "items": [
+          "fantasy_weapons:weapon_wandering_wizard_sword",
+          "irons_spellbooks:priest_helmet",
+          "irons_spellbooks:priest_chestplate",
+          "irons_spellbooks:priest_leggings",
+          "irons_spellbooks:priest_boots",
+          "irons_spellbooks:diamond_spell_book"
+        ]
+      },
+      {
+        "name": "Seraph Lancer A",
+        "items": [
+          "spartanweaponry:diamond_halberd",
+          "fantasy_armor:silver_knight_helmet",
+          "fantasy_armor:silver_knight_chestplate",
+          "fantasy_armor:silver_knight_leggings",
+          "fantasy_armor:silver_knight_boots",
+          "fantasy_weapons:weapon_soldier_greatspear"
+        ]
+      },
+      {
+        "name": "Gilded Intercessor A",
+        "items": [
+          "fantasy_weapons:weapon_golden_horns_battleaxe",
+          "fantasy_armor:redeemer_helmet",
+          "fantasy_armor:redeemer_chestplate",
+          "fantasy_armor:redeemer_leggings",
+          "fantasy_armor:redeemer_boots",
+          "magistuarmory:diamond_heatershield"
+        ]
+      },
+      {
+        "name": "Celestial Sentinel A",
+        "items": [
+          "spartanweaponry:diamond_warhammer",
+          "fantasy_armor:old_knight_helmet",
+          "fantasy_armor:old_knight_chestplate",
+          "fantasy_armor:old_knight_leggings",
+          "fantasy_armor:old_knight_boots",
+          "magistuarmory:diamond_heatershield"
+        ]
+      }
+    ],
+    "S": [
+      {
+        "name": "Lightbrand S",
+        "items": [
+          "fantasy_weapons:weapon_royal_greatsword",
+          "fantasy_armor:silver_knight_helmet",
+          "fantasy_armor:silver_knight_chestplate",
+          "fantasy_armor:silver_knight_leggings",
+          "fantasy_armor:silver_knight_boots",
+          "irons_spellbooks:netherite_spell_book",
+          "minecraft:ender_pearl"
+        ]
+      },
+      {
+        "name": "Aureole S",
+        "items": [
+          "fantasy_weapons:weapon_fates_beacon",
+          "irons_spellbooks:netherite_mage_helmet",
+          "irons_spellbooks:paladin_chestplate",
+          "irons_spellbooks:netherite_mage_leggings",
+          "irons_spellbooks:netherite_mage_boots",
+          "irons_spellbooks:netherite_spell_book",
+          "minecraft:ender_pearl"
+        ]
+      },
+      {
+        "name": "Seraph Lancer S",
+        "items": [
+          "spartanweaponry:netherite_halberd",
+          "fantasy_armor:spark_of_dawn_helmet",
+          "fantasy_armor:spark_of_dawn_chestplate",
+          "fantasy_armor:spark_of_dawn_leggings",
+          "fantasy_armor:spark_of_dawn_boots",
+          "spartanweaponry:diamond_spear",
+          "minecraft:ender_pearl"
+        ]
+      },
+      {
+        "name": "Gilded Intercessor S",
+        "items": [
+          "fantasy_weapons:weapon_marika_hammer",
+          "fantasy_armor:golden_execution_helmet",
+          "fantasy_armor:golden_execution_chestplate",
+          "fantasy_armor:golden_execution_leggings",
+          "fantasy_armor:golden_execution_boots",
+          "magistuarmory:netherite_heatershield",
+          "minecraft:ender_pearl"
+        ]
+      },
+      {
+        "name": "Celestial Sentinel S",
+        "items": [
+          "spartanweaponry:netherite_warhammer",
+          "fantasy_armor:silver_knight_helmet",
+          "fantasy_armor:silver_knight_chestplate",
+          "fantasy_armor:silver_knight_leggings",
+          "fantasy_armor:silver_knight_boots",
+          "magistuarmory:netherite_heatershield",
+          "minecraft:ender_pearl"
+        ]
+      }
+    ],
+    "SS": [
+      {
+        "name": "Lightbrand SS",
+        "items": [
+          "fantasy_weapons:weapon_spark_of_dawn_polearm",
+          "fantasy_armor:spark_of_dawn_helmet",
+          "fantasy_armor:spark_of_dawn_chestplate",
+          "fantasy_armor:spark_of_dawn_leggings",
+          "fantasy_armor:spark_of_dawn_boots",
+          "irons_spellbooks:dragonskin_spell_book",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      },
+      {
+        "name": "Aureole SS",
+        "items": [
+          "fantasy_weapons:weapon_marika_hammer",
+          "irons_spellbooks:netherite_mage_helmet",
+          "irons_spellbooks:paladin_chestplate",
+          "irons_spellbooks:netherite_mage_leggings",
+          "irons_spellbooks:netherite_mage_boots",
+          "irons_spellbooks:dragonskin_spell_book",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      },
+      {
+        "name": "Seraph Lancer SS",
+        "items": [
+          "fantasy_weapons:weapon_dragonslayer_halberd",
+          "fantasy_armor:ornstein_helmet",
+          "fantasy_armor:ornstein_chestplate",
+          "fantasy_armor:ornstein_leggings",
+          "fantasy_armor:ornstein_boots",
+          "spartanweaponry:netherite_spear",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      },
+      {
+        "name": "Gilded Intercessor SS",
+        "items": [
+          "fantasy_weapons:weapon_golden_execution_battleaxe",
+          "fantasy_armor:crucible_knight_helmet",
+          "fantasy_armor:crucible_knight_chestplate",
+          "fantasy_armor:crucible_knight_leggings",
+          "fantasy_armor:crucible_knight_boots",
+          "magistuarmory:netherite_pavese",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      },
+      {
+        "name": "Celestial Sentinel SS",
+        "items": [
+          "fantasy_weapons:weapon_fury_of_the_storm",
+          "fantasy_armor:ornstein_helmet",
+          "fantasy_armor:ornstein_chestplate",
+          "fantasy_armor:ornstein_leggings",
+          "fantasy_armor:ornstein_boots",
+          "irons_spellbooks:dragonskin_spell_book",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      }
+    ]
+  },
+  "creature_lich": {
+    "B": [
+      {
+        "name": "Bone Blade B",
+        "items": [
+          "fantasy_weapons:weapon_cursed_blade",
+          "fantasy_armor:fog_guard_helmet",
+          "fantasy_armor:fog_guard_chestplate",
+          "fantasy_armor:fog_guard_leggings",
+          "fantasy_armor:fog_guard_boots",
+          "irons_spellbooks:rotten_spell_book"
+        ]
+      },
+      {
+        "name": "Grave Ledger B",
+        "items": [
+          "irons_spellbooks:decrepit_scythe",
+          "irons_spellbooks:plagued_helmet",
+          "irons_spellbooks:plagued_chestplate",
+          "irons_spellbooks:plagued_leggings",
+          "irons_spellbooks:plagued_boots",
+          "irons_spellbooks:iron_spell_book"
+        ]
+      },
+      {
+        "name": "Blood Grimoire B",
+        "items": [
+          "irons_spellbooks:blood_staff",
+          "irons_spellbooks:cultist_helmet",
+          "irons_spellbooks:cultist_chestplate",
+          "irons_spellbooks:cultist_leggings",
+          "irons_spellbooks:cultist_boots",
+          "irons_spellbooks:rotten_spell_book"
+        ]
+      },
+      {
+        "name": "Deathless Vanguard B",
+        "items": [
+          "fantasy_weapons:weapon_infected_sharp_spear",
+          "fantasy_armor:dead_gladiator_helmet",
+          "fantasy_armor:dead_gladiator_chestplate",
+          "fantasy_armor:dead_gladiator_leggings",
+          "fantasy_armor:dead_gladiator_boots",
+          "magistuarmory:steel_heatershield"
+        ]
+      },
+      {
+        "name": "Frostbound Reliquary B",
+        "items": [
+          "spartanweaponry:steel_rapier",
+          "fantasy_armor:forgotten_trace_helmet",
+          "fantasy_armor:forgotten_trace_chestplate",
+          "fantasy_armor:forgotten_trace_leggings",
+          "fantasy_armor:forgotten_trace_boots",
+          "irons_spellbooks:rotten_spell_book"
+        ]
+      }
+    ],
+    "A": [
+      {
+        "name": "Bone Blade A",
+        "items": [
+          "fantasy_weapons:weapon_dark_cover_sword",
+          "fantasy_armor:dark_cover_helmet",
+          "fantasy_armor:dark_cover_chestplate",
+          "fantasy_armor:dark_cover_leggings",
+          "fantasy_armor:dark_cover_boots",
+          "irons_spellbooks:diamond_spell_book"
+        ]
+      },
+      {
+        "name": "Grave Ledger A",
+        "items": [
+          "fantasy_weapons:weapon_forgotten_trace_spear",
+          "irons_spellbooks:cultist_helmet",
+          "irons_spellbooks:cultist_chestplate",
+          "irons_spellbooks:cultist_leggings",
+          "irons_spellbooks:cultist_boots",
+          "irons_spellbooks:diamond_spell_book"
+        ]
+      },
+      {
+        "name": "Blood Grimoire A",
+        "items": [
+          "fantasy_weapons:weapon_rivers_of_blood",
+          "irons_spellbooks:cultist_helmet",
+          "irons_spellbooks:cultist_chestplate",
+          "irons_spellbooks:cultist_leggings",
+          "irons_spellbooks:cultist_boots",
+          "irons_spellbooks:diamond_spell_book"
+        ]
+      },
+      {
+        "name": "Deathless Vanguard A",
+        "items": [
+          "fantasy_weapons:weapon_eclipse_soldier_spear",
+          "fantasy_armor:eclipse_soldier_helmet",
+          "fantasy_armor:eclipse_soldier_chestplate",
+          "fantasy_armor:eclipse_soldier_leggings",
+          "fantasy_armor:eclipse_soldier_boots",
+          "magistuarmory:diamond_heatershield"
+        ]
+      },
+      {
+        "name": "Frostbound Reliquary A",
+        "items": [
+          "irons_spellbooks:ice_staff",
+          "irons_spellbooks:cryomancer_helmet",
+          "irons_spellbooks:cryomancer_chestplate",
+          "irons_spellbooks:cryomancer_leggings",
+          "irons_spellbooks:cryomancer_boots",
+          "irons_spellbooks:diamond_spell_book"
+        ]
+      }
+    ],
+    "S": [
+      {
+        "name": "Bone Blade S",
+        "items": [
+          "fantasy_weapons:weapon_dark_moon_greatsword",
+          "fantasy_armor:grave_sentinel_helmet",
+          "fantasy_armor:grave_sentinel_chestplate",
+          "fantasy_armor:grave_sentinel_leggings",
+          "fantasy_armor:grave_sentinel_boots",
+          "irons_spellbooks:necronomicon_spell_book",
+          "minecraft:ender_pearl"
+        ]
+      },
+      {
+        "name": "Grave Ledger S",
+        "items": [
+          "spartanweaponry:netherite_quarterstaff",
+          "irons_spellbooks:netherite_mage_helmet",
+          "irons_spellbooks:netherite_mage_chestplate",
+          "irons_spellbooks:netherite_mage_leggings",
+          "irons_spellbooks:netherite_mage_boots",
+          "irons_spellbooks:netherite_spell_book",
+          "minecraft:ender_pearl"
+        ]
+      },
+      {
+        "name": "Blood Grimoire S",
+        "items": [
+          "fantasy_weapons:weapon_marai_executioner_sword",
+          "fantasy_armor:flesh_of_the_feaster_helmet",
+          "fantasy_armor:flesh_of_the_feaster_chestplate",
+          "fantasy_armor:flesh_of_the_feaster_leggings",
+          "fantasy_armor:flesh_of_the_feaster_boots",
+          "irons_spellbooks:netherite_spell_book",
+          "minecraft:ender_pearl"
+        ]
+      },
+      {
+        "name": "Deathless Vanguard S",
+        "items": [
+          "fantasy_weapons:weapon_kingslayer",
+          "fantasy_armor:grave_sentinel_helmet",
+          "fantasy_armor:grave_sentinel_chestplate",
+          "fantasy_armor:grave_sentinel_leggings",
+          "fantasy_armor:grave_sentinel_boots",
+          "magistuarmory:netherite_heatershield",
+          "minecraft:ender_pearl"
+        ]
+      },
+      {
+        "name": "Frostbound Reliquary S",
+        "items": [
+          "spartanweaponry:netherite_rapier",
+          "fantasy_armor:dark_cover_helmet",
+          "fantasy_armor:dark_cover_chestplate",
+          "fantasy_armor:dark_cover_leggings",
+          "fantasy_armor:dark_cover_boots",
+          "irons_spellbooks:netherite_spell_book",
+          "minecraft:ender_pearl"
+        ]
+      }
+    ],
+    "SS": [
+      {
+        "name": "Bone Blade SS",
+        "items": [
+          "cataclysm:soul_render",
+          "fantasy_armor:dark_lord_helmet",
+          "fantasy_armor:dark_lord_chestplate",
+          "fantasy_armor:dark_lord_leggings",
+          "fantasy_armor:dark_lord_boots",
+          "irons_spellbooks:dragonskin_spell_book",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      },
+      {
+        "name": "Grave Ledger SS",
+        "items": [
+          "fantasy_weapons:weapon_dark_lord_sword",
+          "irons_spellbooks:netherite_mage_helmet",
+          "irons_spellbooks:netherite_mage_chestplate",
+          "irons_spellbooks:netherite_mage_leggings",
+          "irons_spellbooks:netherite_mage_boots",
+          "irons_spellbooks:dragonskin_spell_book",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      },
+      {
+        "name": "Blood Grimoire SS",
+        "items": [
+          "fantasy_weapons:weapon_crimson_reaper",
+          "irons_spellbooks:netherite_mage_helmet",
+          "irons_spellbooks:netherite_mage_chestplate",
+          "irons_spellbooks:netherite_mage_leggings",
+          "irons_spellbooks:netherite_mage_boots",
+          "irons_spellbooks:cursed_doll_spell_book",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      },
+      {
+        "name": "Deathless Vanguard SS",
+        "items": [
+          "fantasy_weapons:weapon_marai_executioner_sword",
+          "fantasy_armor:crucible_knight_helmet",
+          "fantasy_armor:crucible_knight_chestplate",
+          "fantasy_armor:crucible_knight_leggings",
+          "fantasy_armor:crucible_knight_boots",
+          "magistuarmory:netherite_pavese",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      },
+      {
+        "name": "Frostbound Reliquary SS",
+        "items": [
+          "fantasy_weapons:weapon_watchdog_greatsword",
+          "fantasy_armor:dark_lord_helmet",
+          "fantasy_armor:dark_lord_chestplate",
+          "fantasy_armor:dark_lord_leggings",
+          "fantasy_armor:dark_lord_boots",
+          "irons_spellbooks:ice_spell_book",
+          "minecraft:ender_pearl",
+          "minecraft:golden_carrot"
+        ]
+      }
+    ]
+  },
+  "creature_demon": {
+    "D": [
+      {
+        "name": "Ash Squire",
+        "items": [
+          "spartanweaponry:stone_battleaxe",
+          "magistuarmory:gambeson_chestplate",
+          "magistuarmory:rustedchainmail_leggings",
+          "magistuarmory:gambeson_boots"
+        ]
+      },
+      {
+        "name": "Ember Initiate",
+        "items": [
+          "magistuarmory:wood_lochaberaxe",
+          "magistuarmory:gambeson_chestplate",
+          "magistuarmory:rustedchainmail_leggings",
+          "magistuarmory:gambeson_boots",
+          "irons_spellbooks:copper_spell_book"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "name": "Hellgate Guard",
+        "items": [
+          "spartanweaponry:iron_battleaxe",
+          "magistuarmory:rustedchainmail_chestplate",
+          "magistuarmory:rustedchainmail_leggings",
+          "magistuarmory:rustedchainmail_boots",
+          "magistuarmory:iron_heatershield"
+        ]
+      },
+      {
+        "name": "Coal Binder",
+        "items": [
+          "magistuarmory:stone_lochaberaxe",
+          "magistuarmory:lamellar_chestplate",
+          "magistuarmory:rustedchainmail_leggings",
+          "magistuarmory:lamellar_boots",
+          "irons_spellbooks:iron_spell_book"
+        ]
+      }
+    ]
+  },
+  "creature_demon_lord": {
+    "B": [
+      {
+        "name": "Cinder Captain",
+        "items": [
+          "spartanweaponry:steel_battleaxe",
+          "fantasy_armor:eclipse_soldier_chestplate",
+          "fantasy_armor:eclipse_soldier_leggings",
+          "fantasy_armor:eclipse_soldier_boots",
+          "irons_spellbooks:iron_spell_book"
+        ]
+      },
+      {
+        "name": "Cinder Hexer",
+        "items": [
+          "fantasy_weapons:weapon_golden_horns_battleaxe",
+          "fantasy_armor:eclipse_soldier_chestplate",
+          "fantasy_armor:eclipse_soldier_leggings",
+          "fantasy_armor:eclipse_soldier_boots",
+          "irons_spellbooks:iron_spell_book"
+        ]
+      }
+    ],
+    "A": [
+      {
+        "name": "Ashen Warlord",
+        "items": [
+          "spartanweaponry:diamond_battleaxe",
+          "fantasy_armor:dark_cover_chestplate",
+          "fantasy_armor:dark_cover_leggings",
+          "fantasy_armor:dark_cover_boots",
+          "magistuarmory:diamond_heatershield",
+          "irons_spellbooks:gold_spell_book"
+        ]
+      },
+      {
+        "name": "Ashen Warlock",
+        "items": [
+          "fantasy_weapons:weapon_golden_execution_battleaxe",
+          "fantasy_armor:dark_cover_chestplate",
+          "fantasy_armor:dark_cover_leggings",
+          "fantasy_armor:dark_cover_boots",
+          "irons_spellbooks:gold_spell_book"
+        ]
+      }
+    ],
+    "S": [
+      {
+        "name": "Obsidian Legion",
+        "items": [
+          "spartanweaponry:netherite_battleaxe",
+          "fantasy_armor:grave_sentinel_helmet",
+          "fantasy_armor:grave_sentinel_chestplate",
+          "fantasy_armor:grave_sentinel_leggings",
+          "fantasy_armor:grave_sentinel_boots",
+          "irons_spellbooks:diamond_spell_book"
+        ]
+      },
+      {
+        "name": "Obsidian Infernalist",
+        "items": [
+          "fantasy_weapons:weapon_golden_execution_battleaxe",
+          "fantasy_armor:grave_sentinel_helmet",
+          "fantasy_armor:grave_sentinel_chestplate",
+          "fantasy_armor:grave_sentinel_leggings",
+          "fantasy_armor:grave_sentinel_boots",
+          "irons_spellbooks:diamond_spell_book"
+        ]
+      }
+    ],
+    "SS": [
+      {
+        "name": "Infernal Sovereign",
+        "items": [
+          "spartanweaponry:netherite_battleaxe",
+          "fantasy_armor:spark_of_dawn_helmet",
+          "fantasy_armor:spark_of_dawn_chestplate",
+          "fantasy_armor:spark_of_dawn_leggings",
+          "fantasy_armor:spark_of_dawn_boots",
+          "irons_spellbooks:netherite_spell_book"
+        ]
+      },
+      {
+        "name": "Infernal Crown",
+        "items": [
+          "fantasy_weapons:weapon_golden_execution_battleaxe",
+          "fantasy_armor:spark_of_dawn_helmet",
+          "fantasy_armor:spark_of_dawn_chestplate",
+          "fantasy_armor:spark_of_dawn_leggings",
+          "fantasy_armor:spark_of_dawn_boots",
+          "irons_spellbooks:netherite_spell_book"
+        ]
+      }
+    ]
+  },
+  "mage_elementalist": {
+    "D": [
+      {
+        "name": "First Sigil",
+        "items": [
+          "spartanweaponry:stone_quarterstaff",
+          "@affinity_helmet",
+          "irons_spellbooks:wizard_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots"
+        ]
+      },
+      {
+        "name": "Ember Thread",
+        "items": [
+          "spartanweaponry:stone_quarterstaff",
+          "irons_spellbooks:wizard_helmet",
+          "@affinity_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots"
+        ]
+      },
+      {
+        "name": "Field Conduit",
+        "items": [
+          "spartanweaponry:stone_parrying_dagger",
+          "irons_spellbooks:wizard_helmet",
+          "@affinity_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots",
+          "minecraft:shield"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "name": "Sigil Keeper",
+        "items": [
+          "spartanweaponry:iron_quarterstaff",
+          "@affinity_helmet",
+          "@affinity_chestplate",
+          "@affinity_leggings",
+          "@affinity_boots"
+        ]
+      },
+      {
+        "name": "Arcane Courier",
+        "items": [
+          "spartanweaponry:iron_quarterstaff",
+          "@affinity_helmet",
+          "@affinity_chestplate",
+          "minecraft:chainmail_leggings",
+          "minecraft:leather_boots"
+        ]
+      },
+      {
+        "name": "Warded Conduit",
+        "items": [
+          "spartanweaponry:iron_parrying_dagger",
+          "@affinity_helmet",
+          "@affinity_chestplate",
+          "minecraft:chainmail_leggings",
+          "@affinity_boots",
+          "minecraft:shield"
+        ]
+      }
+    ]
+  },
+  "mage_spellblade": {
+    "D": [
+      {
+        "name": "Runic Dagger",
+        "items": [
+          "spartanweaponry:stone_dagger",
+          "@affinity_helmet",
+          "irons_spellbooks:wizard_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots"
+        ]
+      },
+      {
+        "name": "Oathsteel Rapier",
+        "items": [
+          "spartanweaponry:stone_rapier",
+          "irons_spellbooks:wizard_helmet",
+          "@affinity_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots"
+        ]
+      },
+      {
+        "name": "Ward Duelist",
+        "items": [
+          "spartanweaponry:stone_parrying_dagger",
+          "irons_spellbooks:wizard_helmet",
+          "@affinity_chestplate",
+          "minecraft:leather_leggings",
+          "minecraft:leather_boots",
+          "minecraft:shield"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "name": "Runesteel Duelist",
+        "items": [
+          "spartanweaponry:iron_dagger",
+          "@affinity_helmet",
+          "@affinity_chestplate",
+          "@affinity_leggings",
+          "@affinity_boots"
+        ]
+      },
+      {
+        "name": "Glyph Fencer",
+        "items": [
+          "spartanweaponry:iron_rapier",
+          "@affinity_helmet",
+          "@affinity_chestplate",
+          "minecraft:chainmail_leggings",
+          "minecraft:leather_boots"
+        ]
+      },
+      {
+        "name": "Ward Captain",
+        "items": [
+          "spartanweaponry:iron_parrying_dagger",
+          "@affinity_helmet",
+          "@affinity_chestplate",
+          "minecraft:chainmail_leggings",
+          "@affinity_boots",
+          "minecraft:shield"
+        ]
+      }
+    ]
+  }
+}

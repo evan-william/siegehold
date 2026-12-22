@@ -1,0 +1,9 @@
+{
+  "ui.open": { "sounds": ["siege_event_card:ui/open"] },
+  "ui.select": { "sounds": ["siege_event_card:ui/select"] },
+  "ui.confirm": { "sounds": ["siege_event_card:ui/confirm"] },
+  "ui.error": { "sounds": ["siege_event_card:ui/error"] },
+  "ui.scroll": { "sounds": ["siege_event_card:ui/scroll"] },
+  "ui.close": { "sounds": ["siege_event_card:ui/close"] },
+  "ui.special": { "sounds": ["siege_event_card:ui/special"] }
+}

@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon specialmobs:babyghast ~ ~5 ~ {Tags:["PVEEnemy","PVESiege","PVESpecialMobs","PVEFlying"],CustomName:'{"text":"Baby Ghast","color":"gray"}',CustomNameVisible:0b,PersistenceRequired:1b}

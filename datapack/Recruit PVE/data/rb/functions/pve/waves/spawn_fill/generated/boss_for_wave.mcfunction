@@ -1,0 +1,12 @@
+execute if score #Wave PVE matches 41..45 run function rb:pve/waves/spawn_fill/generated/boss_t09
+execute if score #Wave PVE matches 46..50 run function rb:pve/waves/spawn_fill/generated/boss_t10
+execute if score #Wave PVE matches 51..55 run function rb:pve/waves/spawn_fill/generated/boss_t11
+execute if score #Wave PVE matches 56..60 run function rb:pve/waves/spawn_fill/generated/boss_t12
+execute if score #Wave PVE matches 61..65 run function rb:pve/waves/spawn_fill/generated/boss_t13
+execute if score #Wave PVE matches 66..70 run function rb:pve/waves/spawn_fill/generated/boss_t14
+execute if score #Wave PVE matches 71..75 run function rb:pve/waves/spawn_fill/generated/boss_t15
+execute if score #Wave PVE matches 76..80 run function rb:pve/waves/spawn_fill/generated/boss_t16
+execute if score #Wave PVE matches 81..85 run function rb:pve/waves/spawn_fill/generated/boss_t17
+execute if score #Wave PVE matches 86..90 run function rb:pve/waves/spawn_fill/generated/boss_t18
+execute if score #Wave PVE matches 91..95 run function rb:pve/waves/spawn_fill/generated/boss_t19
+execute if score #Wave PVE matches 96..100 run function rb:pve/waves/spawn_fill/generated/boss_t20

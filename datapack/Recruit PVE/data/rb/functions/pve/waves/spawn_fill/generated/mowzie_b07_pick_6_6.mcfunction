@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon mowziesmobs:baby_foliaath ~ ~ ~ {Tags:["PVEEnemy","PVEMelee","PVEMowzie","PVEMowzieEarly","PVEModdedVariety"],CustomName:'{"text":"Young Foliaath","color":"green"}',CustomNameVisible:0b,PersistenceRequired:1b}

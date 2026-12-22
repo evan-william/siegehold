@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon cataclysm_spellbooks:summoned_counterspell_watcher ~ ~ ~ {Tags:["PVEEnemy","PVERanged","PVECataclysmSpellbooks","PVEReferenceNew"],CustomName:'{"text":"DoS Watcher","color":"gold"}',CustomNameVisible:0b,PersistenceRequired:1b}

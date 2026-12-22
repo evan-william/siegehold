@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon themutantmobsmod:mutant_ghast ~ ~8 ~ {Tags:["PVEEnemy","PVEFlying","PVEBoss","PVERare","PVEMutantMore"],CustomName:'{"text":"Mutant Ghast","color":"white","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}

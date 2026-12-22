@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawn,sort=random,limit=1] run summon enemyexpansion:troll ~ ~ ~ {Tags:["PVEEnemy","PVESiege"],CustomName:'{"text":"Troll","color":"dark_green"}',CustomNameVisible:0b,PersistenceRequired:1b}

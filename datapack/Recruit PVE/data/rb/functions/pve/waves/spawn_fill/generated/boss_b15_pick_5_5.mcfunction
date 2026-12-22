@@ -1,0 +1,1 @@
+execute at @e[type=armor_stand,tag=PVEEnemySpawnC,sort=random,limit=1] run summon themutantmobsmod:mutant_ravager ~ ~ ~ {Tags:["PVEEnemy","PVESiege","PVEBoss","PVELord","PVERare","PVEEndgameMutant"],CustomName:'{"text":"Mutant Ravager","color":"dark_red","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b}
